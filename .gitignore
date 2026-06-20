@@ -1,0 +1,10 @@
+.myenv/
+.env
+__pycache__/
+
+# Large data files (exceed GitHub's 100 MB limit) -- readers supply these locally.
+# Small inputs under data/ (JSON/CSV) and outputs/ stay tracked.
+*.parquet
+
+# Local backup of outputs (not for version control)
+outputs-2/

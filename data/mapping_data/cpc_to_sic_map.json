@@ -1,0 +1,1206 @@
+{
+  "C05": {
+    "sic_code": "01",
+    "sic_label0": "Agriculture, Forestry, And Fishing",
+    "sic_label1": "Agricultural Production Crops",
+    "sic_label2": "Agricultural Production Crops",
+    "sic_label": "Agriculture, Forestry, And Fishing > Agricultural Production Crops > Agricultural Production Crops"
+  },
+  "A01D": {
+    "sic_code": "01",
+    "sic_label0": "Agriculture, Forestry, And Fishing",
+    "sic_label1": "Agricultural Production Crops",
+    "sic_label2": "Agricultural Production Crops",
+    "sic_label": "Agriculture, Forestry, And Fishing > Agricultural Production Crops > Agricultural Production Crops"
+  },
+  "A01F": {
+    "sic_code": "01",
+    "sic_label0": "Agriculture, Forestry, And Fishing",
+    "sic_label1": "Agricultural Production Crops",
+    "sic_label2": "Agricultural Production Crops",
+    "sic_label": "Agriculture, Forestry, And Fishing > Agricultural Production Crops > Agricultural Production Crops"
+  },
+  "A01H": {
+    "sic_code": "01",
+    "sic_label0": "Agriculture, Forestry, And Fishing",
+    "sic_label1": "Agricultural Production Crops",
+    "sic_label2": "Agricultural Production Crops",
+    "sic_label": "Agriculture, Forestry, And Fishing > Agricultural Production Crops > Agricultural Production Crops"
+  },
+  "A23K": {
+    "sic_code": "013",
+    "sic_label0": "Agriculture, Forestry, And Fishing",
+    "sic_label1": "Agricultural Production Crops",
+    "sic_label2": "Field Crops, Except Cash Grains",
+    "sic_label": "Agriculture, Forestry, And Fishing > Agricultural Production Crops > Field Crops, Except Cash Grains"
+  },
+  "A01G": {
+    "sic_code": "A",
+    "sic_label0": "Agriculture, Forestry, And Fishing",
+    "sic_label1": "Agriculture, Forestry, And Fishing",
+    "sic_label2": "Agriculture, Forestry, And Fishing",
+    "sic_label": "Agriculture, Forestry, And Fishing > Agriculture, Forestry, And Fishing > Agriculture, Forestry, And Fishing"
+  },
+  "A01K": {
+    "sic_code": "A",
+    "sic_label0": "Agriculture, Forestry, And Fishing",
+    "sic_label1": "Agriculture, Forestry, And Fishing",
+    "sic_label2": "Agriculture, Forestry, And Fishing",
+    "sic_label": "Agriculture, Forestry, And Fishing > Agriculture, Forestry, And Fishing > Agriculture, Forestry, And Fishing"
+  },
+  "A01J": {
+    "sic_code": "02",
+    "sic_label0": "Agriculture, Forestry, And Fishing",
+    "sic_label1": "Agriculture production livestock and animal specialties",
+    "sic_label2": "Agriculture production livestock and animal specialties",
+    "sic_label": "Agriculture, Forestry, And Fishing > Agriculture production livestock and animal specialties > Agriculture production livestock and animal specialties"
+  },
+  "A01N": {
+    "sic_code": "A",
+    "sic_label0": "Agriculture, Forestry, And Fishing",
+    "sic_label1": "Agriculture, Forestry, And Fishing",
+    "sic_label2": "Agriculture, Forestry, And Fishing",
+    "sic_label": "Agriculture, Forestry, And Fishing > Agriculture, Forestry, And Fishing > Agriculture, Forestry, And Fishing"
+  },
+  "A01L": {
+    "sic_code": "021",
+    "sic_label0": "Agriculture, Forestry, And Fishing",
+    "sic_label1": "Agriculture production livestock and animal specialties",
+    "sic_label2": "Livestock, Except Dairy And Poultry",
+    "sic_label": "Agriculture, Forestry, And Fishing > Agriculture production livestock and animal specialties > Livestock, Except Dairy And Poultry"
+  },
+  "A22B": {
+    "sic_code": "027",
+    "sic_label0": "Agriculture, Forestry, And Fishing",
+    "sic_label1": "Agriculture production livestock and animal specialties",
+    "sic_label2": "Animal Specialties",
+    "sic_label": "Agriculture, Forestry, And Fishing > Agriculture production livestock and animal specialties > Animal Specialties"
+  },
+  "Y02A": {
+    "sic_code": "A",
+    "sic_label0": "Agriculture, Forestry, And Fishing",
+    "sic_label1": "Agriculture, Forestry, And Fishing",
+    "sic_label2": "Agriculture, Forestry, And Fishing",
+    "sic_label": "Agriculture, Forestry, And Fishing > Agriculture, Forestry, And Fishing > Agriculture, Forestry, And Fishing"
+  },
+  "A01B": {
+    "sic_code": "07",
+    "sic_label0": "Agriculture, Forestry, And Fishing",
+    "sic_label1": "Agricultural Services",
+    "sic_label2": "Agricultural Services",
+    "sic_label": "Agriculture, Forestry, And Fishing > Agricultural Services > Agricultural Services"
+  },
+  "B09C": {
+    "sic_code": "071",
+    "sic_label0": "Agriculture, Forestry, And Fishing",
+    "sic_label1": "Agricultural Services",
+    "sic_label2": "Soil Preparation Services",
+    "sic_label": "Agriculture, Forestry, And Fishing > Agricultural Services > Soil Preparation Services"
+  },
+  "A61D": {
+    "sic_code": "074",
+    "sic_label0": "Agriculture, Forestry, And Fishing",
+    "sic_label1": "Agricultural Services",
+    "sic_label2": "Veterinary Services",
+    "sic_label": "Agriculture, Forestry, And Fishing > Agricultural Services > Veterinary Services"
+  },
+  "B27L": {
+    "sic_code": "08",
+    "sic_label0": "Agriculture, Forestry, And Fishing",
+    "sic_label1": "Forestry",
+    "sic_label2": "Forestry",
+    "sic_label": "Agriculture, Forestry, And Fishing > Forestry > Forestry"
+  },
+  "B27": {
+    "sic_code": "085",
+    "sic_label0": "Agriculture, Forestry, And Fishing",
+    "sic_label1": "Forestry",
+    "sic_label2": "Forestry Services",
+    "sic_label": "Agriculture, Forestry, And Fishing > Forestry > Forestry Services"
+  },
+  "D21": {
+    "sic_code": "085",
+    "sic_label0": "Agriculture, Forestry, And Fishing",
+    "sic_label1": "Forestry",
+    "sic_label2": "Forestry Services",
+    "sic_label": "Agriculture, Forestry, And Fishing > Forestry > Forestry Services"
+  },
+  "A01M": {
+    "sic_code": "09",
+    "sic_label0": "Agriculture, Forestry, And Fishing",
+    "sic_label1": "Fishing hunting and trapping",
+    "sic_label2": "Fishing hunting and trapping",
+    "sic_label": "Agriculture, Forestry, And Fishing > Fishing hunting and trapping > Fishing hunting and trapping"
+  },
+  "F41B": {
+    "sic_code": "09",
+    "sic_label0": "Agriculture, Forestry, And Fishing",
+    "sic_label1": "Fishing hunting and trapping",
+    "sic_label2": "Fishing hunting and trapping",
+    "sic_label": "Agriculture, Forestry, And Fishing > Fishing hunting and trapping > Fishing hunting and trapping"
+  },
+  "E21": {
+    "sic_code": "B",
+    "sic_label0": "Mining",
+    "sic_label1": "Mining",
+    "sic_label2": "Mining",
+    "sic_label": "Mining > Mining > Mining"
+  },
+  "C22B": {
+    "sic_code": "10",
+    "sic_label0": "Mining",
+    "sic_label1": "Metal Mining",
+    "sic_label2": "Metal Mining",
+    "sic_label": "Mining > Metal Mining > Metal Mining"
+  },
+  "C22": {
+    "sic_code": "10",
+    "sic_label0": "Mining",
+    "sic_label1": "Metal Mining",
+    "sic_label2": "Metal Mining",
+    "sic_label": "Mining > Metal Mining > Metal Mining"
+  },
+  "C10B": {
+    "sic_code": "131",
+    "sic_label0": "Mining",
+    "sic_label1": "Oil And Gas Extraction",
+    "sic_label2": "Crude Petroleum And Natural Gas",
+    "sic_label": "Mining > Oil And Gas Extraction > Crude Petroleum And Natural Gas"
+  },
+  "F02M": {
+    "sic_code": "132",
+    "sic_label0": "Mining",
+    "sic_label1": "Oil And Gas Extraction",
+    "sic_label2": "Natural Gas Liquids",
+    "sic_label": "Mining > Oil And Gas Extraction > Natural Gas Liquids"
+  },
+  "B28": {
+    "sic_code": "14",
+    "sic_label0": "Mining",
+    "sic_label1": "Mining And Quarrying Of Nonmetallic Minerals, Except Fuels",
+    "sic_label2": "Mining And Quarrying Of Nonmetallic Minerals, Except Fuels",
+    "sic_label": "Mining > Mining And Quarrying Of Nonmetallic Minerals, Except Fuels > Mining And Quarrying Of Nonmetallic Minerals, Except Fuels"
+  },
+  "C04": {
+    "sic_code": "14",
+    "sic_label0": "Mining",
+    "sic_label1": "Mining And Quarrying Of Nonmetallic Minerals, Except Fuels",
+    "sic_label2": "Mining And Quarrying Of Nonmetallic Minerals, Except Fuels",
+    "sic_label": "Mining > Mining And Quarrying Of Nonmetallic Minerals, Except Fuels > Mining And Quarrying Of Nonmetallic Minerals, Except Fuels"
+  },
+  "B22C": {
+    "sic_code": "145",
+    "sic_label0": "Mining",
+    "sic_label1": "Mining And Quarrying Of Nonmetallic Minerals, Except Fuels",
+    "sic_label2": "Clay, Ceramic, And Refractory Minerals",
+    "sic_label": "Mining > Mining And Quarrying Of Nonmetallic Minerals, Except Fuels > Clay, Ceramic, And Refractory Minerals"
+  },
+  "C03": {
+    "sic_code": "149",
+    "sic_label0": "Mining",
+    "sic_label1": "Mining And Quarrying Of Nonmetallic Minerals, Except Fuels",
+    "sic_label2": "Miscellaneous Nonmetallic Minerals, Except",
+    "sic_label": "Mining > Mining And Quarrying Of Nonmetallic Minerals, Except Fuels > Miscellaneous Nonmetallic Minerals, Except"
+  },
+  "E": {
+    "sic_code": "C",
+    "sic_label0": "Construction",
+    "sic_label1": "Construction",
+    "sic_label2": "Construction",
+    "sic_label": "Construction > Construction > Construction"
+  },
+  "B66": {
+    "sic_code": "16",
+    "sic_label0": "Construction",
+    "sic_label1": "Heavy Construction Other Than Building Construction Contractors",
+    "sic_label2": "Heavy Construction Other Than Building Construction Contractors",
+    "sic_label": "Construction > Heavy Construction Other Than Building Construction Contractors > Heavy Construction Other Than Building Construction Contractors"
+  },
+  "F16S": {
+    "sic_code": "C",
+    "sic_label0": "Construction",
+    "sic_label1": "Construction",
+    "sic_label2": "Construction",
+    "sic_label": "Construction > Construction > Construction"
+  },
+  "F24": {
+    "sic_code": "171",
+    "sic_label0": "Construction",
+    "sic_label1": "Construction Special Trade Contractors",
+    "sic_label2": "Plumbing, Heating And Air-conditioning",
+    "sic_label": "Construction > Construction Special Trade Contractors > Plumbing, Heating And Air-conditioning"
+  },
+  "F25B": {
+    "sic_code": "171",
+    "sic_label0": "Construction",
+    "sic_label1": "Construction Special Trade Contractors",
+    "sic_label2": "Plumbing, Heating And Air-conditioning",
+    "sic_label": "Construction > Construction Special Trade Contractors > Plumbing, Heating And Air-conditioning"
+  },
+  "F28C": {
+    "sic_code": "171",
+    "sic_label0": "Construction",
+    "sic_label1": "Construction Special Trade Contractors",
+    "sic_label2": "Plumbing, Heating And Air-conditioning",
+    "sic_label": "Construction > Construction Special Trade Contractors > Plumbing, Heating And Air-conditioning"
+  },
+  "F28D": {
+    "sic_code": "171",
+    "sic_label0": "Construction",
+    "sic_label1": "Construction Special Trade Contractors",
+    "sic_label2": "Plumbing, Heating And Air-conditioning",
+    "sic_label": "Construction > Construction Special Trade Contractors > Plumbing, Heating And Air-conditioning"
+  },
+  "F28F": {
+    "sic_code": "171",
+    "sic_label0": "Construction",
+    "sic_label1": "Construction Special Trade Contractors",
+    "sic_label2": "Plumbing, Heating And Air-conditioning",
+    "sic_label": "Construction > Construction Special Trade Contractors > Plumbing, Heating And Air-conditioning"
+  },
+  "F28G": {
+    "sic_code": "171",
+    "sic_label0": "Construction",
+    "sic_label1": "Construction Special Trade Contractors",
+    "sic_label2": "Plumbing, Heating And Air-conditioning",
+    "sic_label": "Construction > Construction Special Trade Contractors > Plumbing, Heating And Air-conditioning"
+  },
+  "H02G": {
+    "sic_code": "173",
+    "sic_label0": "Construction",
+    "sic_label1": "Construction Special Trade Contractors",
+    "sic_label2": "Electrical Work",
+    "sic_label": "Construction > Construction Special Trade Contractors > Electrical Work"
+  },
+  "A47B": {
+    "sic_code": "175",
+    "sic_label0": "Construction",
+    "sic_label1": "Construction Special Trade Contractors",
+    "sic_label2": "Carpentry And Floor Work",
+    "sic_label": "Construction > Construction Special Trade Contractors > Carpentry And Floor Work"
+  },
+  "C13": {
+    "sic_code": "20",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Food And Kindred Products",
+    "sic_label2": "Food And Kindred Products",
+    "sic_label": "Manufacturing > Food And Kindred Products > Food And Kindred Products"
+  },
+  "A21": {
+    "sic_code": "20",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Food And Kindred Products",
+    "sic_label2": "Food And Kindred Products",
+    "sic_label": "Manufacturing > Food And Kindred Products > Food And Kindred Products"
+  },
+  "A22": {
+    "sic_code": "20",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Food And Kindred Products",
+    "sic_label2": "Food And Kindred Products",
+    "sic_label": "Manufacturing > Food And Kindred Products > Food And Kindred Products"
+  },
+  "A23C": {
+    "sic_code": "202",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Food And Kindred Products",
+    "sic_label2": "Dairy Products",
+    "sic_label": "Manufacturing > Food And Kindred Products > Dairy Products"
+  },
+  "A23": {
+    "sic_code": "20",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Food And Kindred Products",
+    "sic_label2": "Food And Kindred Products",
+    "sic_label": "Manufacturing > Food And Kindred Products > Food And Kindred Products"
+  },
+  "F26": {
+    "sic_code": "203",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Food And Kindred Products",
+    "sic_label2": "Canned, Frozen, And Preserved Fruits, Vegetables, and Food Specialties",
+    "sic_label": "Manufacturing > Food And Kindred Products > Canned, Frozen, And Preserved Fruits, Vegetables, and Food Specialties"
+  },
+  "B02": {
+    "sic_code": "204",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Food And Kindred Products",
+    "sic_label2": "Grain Mill Products",
+    "sic_label": "Manufacturing > Food And Kindred Products > Grain Mill Products"
+  },
+  "C11": {
+    "sic_code": "20",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Food And Kindred Products",
+    "sic_label2": "Food And Kindred Products",
+    "sic_label": "Manufacturing > Food And Kindred Products > Food And Kindred Products"
+  },
+  "A24": {
+    "sic_code": "D",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Manufacturing",
+    "sic_label2": "Manufacturing",
+    "sic_label": "Manufacturing > Manufacturing > Manufacturing"
+  },
+  "F23Q": {
+    "sic_code": "21",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Tobacco Products",
+    "sic_label2": "Tobacco Products",
+    "sic_label": "Manufacturing > Tobacco Products > Tobacco Products"
+  },
+  "D": {
+    "sic_code": "D",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Manufacturing",
+    "sic_label2": "Manufacturing",
+    "sic_label": "Manufacturing > Manufacturing > Manufacturing"
+  },
+  "A41": {
+    "sic_code": "23",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Apparel And Other Finished Products Made From Fabrics And Similar Materials",
+    "sic_label2": "Apparel And Other Finished Products Made From Fabrics And Similar Materials",
+    "sic_label": "Manufacturing > Apparel And Other Finished Products Made From Fabrics And Similar Materials > Apparel And Other Finished Products Made From Fabrics And Similar Materials"
+  },
+  "A42B": {
+    "sic_code": "23",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Apparel And Other Finished Products Made From Fabrics And Similar Materials",
+    "sic_label2": "Apparel And Other Finished Products Made From Fabrics And Similar Materials",
+    "sic_label": "Manufacturing > Apparel And Other Finished Products Made From Fabrics And Similar Materials > Apparel And Other Finished Products Made From Fabrics And Similar Materials"
+  },
+  "A43": {
+    "sic_code": "232",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Apparel And Other Finished Products Made From Fabrics And Similar Materials",
+    "sic_label2": "Men's And Boys' Furnishings, Work Clothing, And Allied Garments",
+    "sic_label": "Manufacturing > Apparel And Other Finished Products Made From Fabrics And Similar Materials > Men's And Boys' Furnishings, Work Clothing, And Allied Garments"
+  },
+  "A42C": {
+    "sic_code": "235",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Apparel And Other Finished Products Made From Fabrics And Similar Materials",
+    "sic_label2": "Hats, Caps, And Millinery",
+    "sic_label": "Manufacturing > Apparel And Other Finished Products Made From Fabrics And Similar Materials > Hats, Caps, And Millinery"
+  },
+  "A44B": {
+    "sic_code": "236",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Apparel And Other Finished Products Made From Fabrics And Similar Materials",
+    "sic_label2": "Girls', Children's, And Infants' Outerwear",
+    "sic_label": "Manufacturing > Apparel And Other Finished Products Made From Fabrics And Similar Materials > Girls', Children's, And Infants' Outerwear"
+  },
+  "C14": {
+    "sic_code": "23",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Apparel And Other Finished Products Made From Fabrics And Similar Materials",
+    "sic_label2": "Apparel And Other Finished Products Made From Fabrics And Similar Materials",
+    "sic_label": "Manufacturing > Apparel And Other Finished Products Made From Fabrics And Similar Materials > Apparel And Other Finished Products Made From Fabrics And Similar Materials"
+  },
+  "A45B": {
+    "sic_code": "238",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Apparel And Other Finished Products Made From Fabrics And Similar Materials",
+    "sic_label2": "Miscellaneous Apparel And Accessories",
+    "sic_label": "Manufacturing > Apparel And Other Finished Products Made From Fabrics And Similar Materials > Miscellaneous Apparel And Accessories"
+  },
+  "A47": {
+    "sic_code": "D",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Manufacturing",
+    "sic_label2": "Manufacturing",
+    "sic_label": "Manufacturing > Manufacturing > Manufacturing"
+  },
+  "A63J": {
+    "sic_code": "253",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Furniture And Fixtures",
+    "sic_label2": "Public Building And Related Furniture",
+    "sic_label": "Manufacturing > Furniture And Fixtures > Public Building And Related Furniture"
+  },
+  "C09K": {
+    "sic_code": "D",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Manufacturing",
+    "sic_label2": "Manufacturing",
+    "sic_label": "Manufacturing > Manufacturing > Manufacturing"
+  },
+  "F16H": {
+    "sic_code": "262",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Paper And Allied Products",
+    "sic_label2": "Paper Mills",
+    "sic_label": "Manufacturing > Paper And Allied Products > Paper Mills"
+  },
+  "B31F": {
+    "sic_code": "263",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Paper And Allied Products",
+    "sic_label2": "Paperboard Mills",
+    "sic_label": "Manufacturing > Paper And Allied Products > Paperboard Mills"
+  },
+  "B65": {
+    "sic_code": "D",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Manufacturing",
+    "sic_label2": "Manufacturing",
+    "sic_label": "Manufacturing > Manufacturing > Manufacturing"
+  },
+  "B31B": {
+    "sic_code": "265",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Paper And Allied Products",
+    "sic_label2": "Paperboard Containers And Boxes",
+    "sic_label": "Manufacturing > Paper And Allied Products > Paperboard Containers And Boxes"
+  },
+  "B31D": {
+    "sic_code": "267",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Paper And Allied Products",
+    "sic_label2": "Converted Paper And Paperboard Products, Except",
+    "sic_label": "Manufacturing > Paper And Allied Products > Converted Paper And Paperboard Products, Except"
+  },
+  "B41": {
+    "sic_code": "27",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Printing, Publishing, And Allied Industries",
+    "sic_label2": "Printing, Publishing, And Allied Industries",
+    "sic_label": "Manufacturing > Printing, Publishing, And Allied Industries > Printing, Publishing, And Allied Industries"
+  },
+  "G03": {
+    "sic_code": "27",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Printing, Publishing, And Allied Industries",
+    "sic_label2": "Printing, Publishing, And Allied Industries",
+    "sic_label": "Manufacturing > Printing, Publishing, And Allied Industries > Printing, Publishing, And Allied Industries"
+  },
+  "B42": {
+    "sic_code": "27",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Printing, Publishing, And Allied Industries",
+    "sic_label2": "Printing, Publishing, And Allied Industries",
+    "sic_label": "Manufacturing > Printing, Publishing, And Allied Industries > Printing, Publishing, And Allied Industries"
+  },
+  "C": {
+    "sic_code": "D",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Manufacturing",
+    "sic_label2": "Manufacturing",
+    "sic_label": "Manufacturing > Manufacturing > Manufacturing"
+  },
+  "A62C": {
+    "sic_code": "28",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Chemicals And Allied Products",
+    "sic_label2": "Chemicals And Allied Products",
+    "sic_label": "Manufacturing > Chemicals And Allied Products > Chemicals And Allied Products"
+  },
+  "A62D": {
+    "sic_code": "28",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Chemicals And Allied Products",
+    "sic_label2": "Chemicals And Allied Products",
+    "sic_label": "Manufacturing > Chemicals And Allied Products > Chemicals And Allied Products"
+  },
+  "B29": {
+    "sic_code": "28",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Chemicals And Allied Products",
+    "sic_label2": "Chemicals And Allied Products",
+    "sic_label": "Manufacturing > Chemicals And Allied Products > Chemicals And Allied Products"
+  },
+  "A61P": {
+    "sic_code": "283",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Chemicals And Allied Products",
+    "sic_label2": "Drugs",
+    "sic_label": "Manufacturing > Chemicals And Allied Products > Drugs"
+  },
+  "A61Q": {
+    "sic_code": "284",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Chemicals And Allied Products",
+    "sic_label2": "Soap, Detergents, And Cleaning Preparations; Perfumes, Cosmetics, and Other Toilet Preparations",
+    "sic_label": "Manufacturing > Chemicals And Allied Products > Soap, Detergents, And Cleaning Preparations; Perfumes, Cosmetics, and Other Toilet Preparations"
+  },
+  "B44D": {
+    "sic_code": "285",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Chemicals And Allied Products",
+    "sic_label2": "Paints, Varnishes, Lacquers, Enamels, And Allied",
+    "sic_label": "Manufacturing > Chemicals And Allied Products > Paints, Varnishes, Lacquers, Enamels, And Allied"
+  },
+  "A01P": {
+    "sic_code": "287",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Chemicals And Allied Products",
+    "sic_label2": "Agricultural Chemicals",
+    "sic_label": "Manufacturing > Chemicals And Allied Products > Agricultural Chemicals"
+  },
+  "F02": {
+    "sic_code": "299",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Petroleum Refining And Related Industries",
+    "sic_label2": "Miscellaneous Products Of Petroleum And Coal",
+    "sic_label": "Manufacturing > Petroleum Refining And Related Industries > Miscellaneous Products Of Petroleum And Coal"
+  },
+  "F03H": {
+    "sic_code": "299",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Petroleum Refining And Related Industries",
+    "sic_label2": "Miscellaneous Products Of Petroleum And Coal",
+    "sic_label": "Manufacturing > Petroleum Refining And Related Industries > Miscellaneous Products Of Petroleum And Coal"
+  },
+  "F23B": {
+    "sic_code": "299",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Petroleum Refining And Related Industries",
+    "sic_label2": "Miscellaneous Products Of Petroleum And Coal",
+    "sic_label": "Manufacturing > Petroleum Refining And Related Industries > Miscellaneous Products Of Petroleum And Coal"
+  },
+  "F23C": {
+    "sic_code": "299",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Petroleum Refining And Related Industries",
+    "sic_label2": "Miscellaneous Products Of Petroleum And Coal",
+    "sic_label": "Manufacturing > Petroleum Refining And Related Industries > Miscellaneous Products Of Petroleum And Coal"
+  },
+  "F23K": {
+    "sic_code": "299",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Petroleum Refining And Related Industries",
+    "sic_label2": "Miscellaneous Products Of Petroleum And Coal",
+    "sic_label": "Manufacturing > Petroleum Refining And Related Industries > Miscellaneous Products Of Petroleum And Coal"
+  },
+  "B60C": {
+    "sic_code": "30",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Rubber And Miscellaneous Plastics Products",
+    "sic_label2": "Rubber And Miscellaneous Plastics Products",
+    "sic_label": "Manufacturing > Rubber And Miscellaneous Plastics Products > Rubber And Miscellaneous Plastics Products"
+  },
+  "B68F": {
+    "sic_code": "31",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Leather And Leather Products",
+    "sic_label2": "Leather And Leather Products",
+    "sic_label": "Manufacturing > Leather And Leather Products > Leather And Leather Products"
+  },
+  "A45F": {
+    "sic_code": "316",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Leather And Leather Products",
+    "sic_label2": "Luggage",
+    "sic_label": "Manufacturing > Leather And Leather Products > Luggage"
+  },
+  "F27": {
+    "sic_code": "326",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Stone, Clay, Glass, And Concrete Products",
+    "sic_label2": "Pottery And Related Products",
+    "sic_label": "Manufacturing > Stone, Clay, Glass, And Concrete Products > Pottery And Related Products"
+  },
+  "B24C": {
+    "sic_code": "329",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Stone, Clay, Glass, And Concrete Products",
+    "sic_label2": "Abrasive, Asbestos, And Miscellaneous",
+    "sic_label": "Manufacturing > Stone, Clay, Glass, And Concrete Products > Abrasive, Asbestos, And Miscellaneous"
+  },
+  "B22": {
+    "sic_code": "33",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Primary Metal Industries",
+    "sic_label2": "Primary Metal Industries",
+    "sic_label": "Manufacturing > Primary Metal Industries > Primary Metal Industries"
+  },
+  "B21H": {
+    "sic_code": "331",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Primary Metal Industries",
+    "sic_label2": "Steel Works, Blast Furnaces, And Rolling And Finishing Mills",
+    "sic_label": "Manufacturing > Primary Metal Industries > Steel Works, Blast Furnaces, And Rolling And Finishing Mills"
+  },
+  "F23N": {
+    "sic_code": "331",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Primary Metal Industries",
+    "sic_label2": "Steel Works, Blast Furnaces, And Rolling And Finishing Mills",
+    "sic_label": "Manufacturing > Primary Metal Industries > Steel Works, Blast Furnaces, And Rolling And Finishing Mills"
+  },
+  "F23J": {
+    "sic_code": "333",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Primary Metal Industries",
+    "sic_label2": "Primary Smelting And Refining Of Nonferrous",
+    "sic_label": "Manufacturing > Primary Metal Industries > Primary Smelting And Refining Of Nonferrous"
+  },
+  "B23P": {
+    "sic_code": "34",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Fabricated Metal Products, Except Machinery And Transportation Equipment",
+    "sic_label2": "Fabricated Metal Products, Except Machinery And Transportation Equipment",
+    "sic_label": "Manufacturing > Fabricated Metal Products, Except Machinery And Transportation Equipment > Fabricated Metal Products, Except Machinery And Transportation Equipment"
+  },
+  "F16B": {
+    "sic_code": "34",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Fabricated Metal Products, Except Machinery And Transportation Equipment",
+    "sic_label2": "Fabricated Metal Products, Except Machinery And Transportation Equipment",
+    "sic_label": "Manufacturing > Fabricated Metal Products, Except Machinery And Transportation Equipment > Fabricated Metal Products, Except Machinery And Transportation Equipment"
+  },
+  "F23M": {
+    "sic_code": "34",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Fabricated Metal Products, Except Machinery And Transportation Equipment",
+    "sic_label2": "Fabricated Metal Products, Except Machinery And Transportation Equipment",
+    "sic_label": "Manufacturing > Fabricated Metal Products, Except Machinery And Transportation Equipment > Fabricated Metal Products, Except Machinery And Transportation Equipment"
+  },
+  "F41C": {
+    "sic_code": "34",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Fabricated Metal Products, Except Machinery And Transportation Equipment",
+    "sic_label2": "Fabricated Metal Products, Except Machinery And Transportation Equipment",
+    "sic_label": "Manufacturing > Fabricated Metal Products, Except Machinery And Transportation Equipment > Fabricated Metal Products, Except Machinery And Transportation Equipment"
+  },
+  "B25": {
+    "sic_code": "342",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Fabricated Metal Products, Except Machinery And Transportation Equipment",
+    "sic_label2": "Cutlery, Handtools, And General Hardware",
+    "sic_label": "Manufacturing > Fabricated Metal Products, Except Machinery And Transportation Equipment > Cutlery, Handtools, And General Hardware"
+  },
+  "A45D": {
+    "sic_code": "342",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Fabricated Metal Products, Except Machinery And Transportation Equipment",
+    "sic_label2": "Cutlery, Handtools, And General Hardware",
+    "sic_label": "Manufacturing > Fabricated Metal Products, Except Machinery And Transportation Equipment > Cutlery, Handtools, And General Hardware"
+  },
+  "F": {
+    "sic_code": "D",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Manufacturing",
+    "sic_label2": "Manufacturing",
+    "sic_label": "Manufacturing > Manufacturing > Manufacturing"
+  },
+  "B21C": {
+    "sic_code": "34",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Fabricated Metal Products, Except Machinery And Transportation Equipment",
+    "sic_label2": "Fabricated Metal Products, Except Machinery And Transportation Equipment",
+    "sic_label": "Manufacturing > Fabricated Metal Products, Except Machinery And Transportation Equipment > Fabricated Metal Products, Except Machinery And Transportation Equipment"
+  },
+  "B21K": {
+    "sic_code": "346",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Fabricated Metal Products, Except Machinery And Transportation Equipment",
+    "sic_label2": "Metal Forgings And Stampings",
+    "sic_label": "Manufacturing > Fabricated Metal Products, Except Machinery And Transportation Equipment > Metal Forgings And Stampings"
+  },
+  "B21G": {
+    "sic_code": "349",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Fabricated Metal Products, Except Machinery And Transportation Equipment",
+    "sic_label2": "Miscellaneous Fabricated Metal Products",
+    "sic_label": "Manufacturing > Fabricated Metal Products, Except Machinery And Transportation Equipment > Miscellaneous Fabricated Metal Products"
+  },
+  "B23": {
+    "sic_code": "35",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Industrial And Commercial Machinery And Computer Equipment",
+    "sic_label2": "Industrial And Commercial Machinery And Computer Equipment",
+    "sic_label": "Manufacturing > Industrial And Commercial Machinery And Computer Equipment > Industrial And Commercial Machinery And Computer Equipment"
+  },
+  "H02N": {
+    "sic_code": "35",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Industrial And Commercial Machinery And Computer Equipment",
+    "sic_label2": "Industrial And Commercial Machinery And Computer Equipment",
+    "sic_label": "Manufacturing > Industrial And Commercial Machinery And Computer Equipment > Industrial And Commercial Machinery And Computer Equipment"
+  },
+  "G07C": {
+    "sic_code": "35",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Industrial And Commercial Machinery And Computer Equipment",
+    "sic_label2": "Industrial And Commercial Machinery And Computer Equipment",
+    "sic_label": "Manufacturing > Industrial And Commercial Machinery And Computer Equipment > Industrial And Commercial Machinery And Computer Equipment"
+  },
+  "A01C": {
+    "sic_code": "352",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Industrial And Commercial Machinery And Computer Equipment",
+    "sic_label2": "Farm And Garden Machinery And Equipment",
+    "sic_label": "Manufacturing > Industrial And Commercial Machinery And Computer Equipment > Farm And Garden Machinery And Equipment"
+  },
+  "G06C": {
+    "sic_code": "357",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Industrial And Commercial Machinery And Computer Equipment",
+    "sic_label2": "Computer And Office Equipment",
+    "sic_label": "Manufacturing > Industrial And Commercial Machinery And Computer Equipment > Computer And Office Equipment"
+  },
+  "G06D": {
+    "sic_code": "357",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Industrial And Commercial Machinery And Computer Equipment",
+    "sic_label2": "Computer And Office Equipment",
+    "sic_label": "Manufacturing > Industrial And Commercial Machinery And Computer Equipment > Computer And Office Equipment"
+  },
+  "G06E": {
+    "sic_code": "357",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Industrial And Commercial Machinery And Computer Equipment",
+    "sic_label2": "Computer And Office Equipment",
+    "sic_label": "Manufacturing > Industrial And Commercial Machinery And Computer Equipment > Computer And Office Equipment"
+  },
+  "G06G": {
+    "sic_code": "357",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Industrial And Commercial Machinery And Computer Equipment",
+    "sic_label2": "Computer And Office Equipment",
+    "sic_label": "Manufacturing > Industrial And Commercial Machinery And Computer Equipment > Computer And Office Equipment"
+  },
+  "G06J": {
+    "sic_code": "357",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Industrial And Commercial Machinery And Computer Equipment",
+    "sic_label2": "Computer And Office Equipment",
+    "sic_label": "Manufacturing > Industrial And Commercial Machinery And Computer Equipment > Computer And Office Equipment"
+  },
+  "G09C": {
+    "sic_code": "357",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Industrial And Commercial Machinery And Computer Equipment",
+    "sic_label2": "Computer And Office Equipment",
+    "sic_label": "Manufacturing > Industrial And Commercial Machinery And Computer Equipment > Computer And Office Equipment"
+  },
+  "B04": {
+    "sic_code": "358",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Industrial And Commercial Machinery And Computer Equipment",
+    "sic_label2": "Refrigeration And Service Industry Machinery",
+    "sic_label": "Manufacturing > Industrial And Commercial Machinery And Computer Equipment > Refrigeration And Service Industry Machinery"
+  },
+  "H01": {
+    "sic_code": "36",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Electronic And Other Electrical Equipment And Components, Except Computer Equipment",
+    "sic_label2": "Electronic And Other Electrical Equipment And Components, Except Computer Equipment",
+    "sic_label": "Manufacturing > Electronic And Other Electrical Equipment And Components, Except Computer Equipment > Electronic And Other Electrical Equipment And Components, Except Computer Equipment"
+  },
+  "G07": {
+    "sic_code": "36",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Electronic And Other Electrical Equipment And Components, Except Computer Equipment",
+    "sic_label2": "Electronic And Other Electrical Equipment And Components, Except Computer Equipment",
+    "sic_label": "Manufacturing > Electronic And Other Electrical Equipment And Components, Except Computer Equipment > Electronic And Other Electrical Equipment And Components, Except Computer Equipment"
+  },
+  "H05K": {
+    "sic_code": "36",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Electronic And Other Electrical Equipment And Components, Except Computer Equipment",
+    "sic_label2": "Electronic And Other Electrical Equipment And Components, Except Computer Equipment",
+    "sic_label": "Manufacturing > Electronic And Other Electrical Equipment And Components, Except Computer Equipment > Electronic And Other Electrical Equipment And Components, Except Computer Equipment"
+  },
+  "G09B": {
+    "sic_code": "36",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Electronic And Other Electrical Equipment And Components, Except Computer Equipment",
+    "sic_label2": "Electronic And Other Electrical Equipment And Components, Except Computer Equipment",
+    "sic_label": "Manufacturing > Electronic And Other Electrical Equipment And Components, Except Computer Equipment > Electronic And Other Electrical Equipment And Components, Except Computer Equipment"
+  },
+  "H02": {
+    "sic_code": "36",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Electronic And Other Electrical Equipment And Components, Except Computer Equipment",
+    "sic_label2": "Electronic And Other Electrical Equipment And Components, Except Computer Equipment",
+    "sic_label": "Manufacturing > Electronic And Other Electrical Equipment And Components, Except Computer Equipment > Electronic And Other Electrical Equipment And Components, Except Computer Equipment"
+  },
+  "G08C": {
+    "sic_code": "36",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Electronic And Other Electrical Equipment And Components, Except Computer Equipment",
+    "sic_label2": "Electronic And Other Electrical Equipment And Components, Except Computer Equipment",
+    "sic_label": "Manufacturing > Electronic And Other Electrical Equipment And Components, Except Computer Equipment > Electronic And Other Electrical Equipment And Components, Except Computer Equipment"
+  },
+  "Y04S": {
+    "sic_code": "36",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Electronic And Other Electrical Equipment And Components, Except Computer Equipment",
+    "sic_label2": "Electronic And Other Electrical Equipment And Components, Except Computer Equipment",
+    "sic_label": "Manufacturing > Electronic And Other Electrical Equipment And Components, Except Computer Equipment > Electronic And Other Electrical Equipment And Components, Except Computer Equipment"
+  },
+  "H05B": {
+    "sic_code": "364",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Electronic And Other Electrical Equipment And Components, Except Computer Equipment",
+    "sic_label2": "Electric Lighting And Wiring Equipment",
+    "sic_label": "Manufacturing > Electronic And Other Electrical Equipment And Components, Except Computer Equipment > Electric Lighting And Wiring Equipment"
+  },
+  "H03F": {
+    "sic_code": "365",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Electronic And Other Electrical Equipment And Components, Except Computer Equipment",
+    "sic_label2": "Household Audio And Video Equipment, And Audio",
+    "sic_label": "Manufacturing > Electronic And Other Electrical Equipment And Components, Except Computer Equipment > Household Audio And Video Equipment, And Audio"
+  },
+  "H04": {
+    "sic_code": "36",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Electronic And Other Electrical Equipment And Components, Except Computer Equipment",
+    "sic_label2": "Electronic And Other Electrical Equipment And Components, Except Computer Equipment",
+    "sic_label": "Manufacturing > Electronic And Other Electrical Equipment And Components, Except Computer Equipment > Electronic And Other Electrical Equipment And Components, Except Computer Equipment"
+  },
+  "G08B": {
+    "sic_code": "366",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Electronic And Other Electrical Equipment And Components, Except Computer Equipment",
+    "sic_label2": "Communications Equipment",
+    "sic_label": "Manufacturing > Electronic And Other Electrical Equipment And Components, Except Computer Equipment > Communications Equipment"
+  },
+  "G04G": {
+    "sic_code": "367",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Electronic And Other Electrical Equipment And Components, Except Computer Equipment",
+    "sic_label2": "Electronic Components And Accessories",
+    "sic_label": "Manufacturing > Electronic And Other Electrical Equipment And Components, Except Computer Equipment > Electronic Components And Accessories"
+  },
+  "B64G": {
+    "sic_code": "37",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Transportation Equipment",
+    "sic_label2": "Transportation Equipment",
+    "sic_label": "Manufacturing > Transportation Equipment > Transportation Equipment"
+  },
+  "B60": {
+    "sic_code": "D",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Manufacturing",
+    "sic_label2": "Manufacturing",
+    "sic_label": "Manufacturing > Manufacturing > Manufacturing"
+  },
+  "B64": {
+    "sic_code": "37",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Transportation Equipment",
+    "sic_label2": "Transportation Equipment",
+    "sic_label": "Manufacturing > Transportation Equipment > Transportation Equipment"
+  },
+  "B63": {
+    "sic_code": "37",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Transportation Equipment",
+    "sic_label2": "Transportation Equipment",
+    "sic_label": "Manufacturing > Transportation Equipment > Transportation Equipment"
+  },
+  "B61": {
+    "sic_code": "37",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Transportation Equipment",
+    "sic_label2": "Transportation Equipment",
+    "sic_label": "Manufacturing > Transportation Equipment > Transportation Equipment"
+  },
+  "B62J": {
+    "sic_code": "375",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Transportation Equipment",
+    "sic_label2": "Motorcycles, Bicycles, And Parts",
+    "sic_label": "Manufacturing > Transportation Equipment > Motorcycles, Bicycles, And Parts"
+  },
+  "A45C": {
+    "sic_code": "379",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Transportation Equipment",
+    "sic_label2": "Miscellaneous Transportation Equipment",
+    "sic_label": "Manufacturing > Transportation Equipment > Miscellaneous Transportation Equipment"
+  },
+  "G01": {
+    "sic_code": "38",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Measuring, Analyzing, And Controlling Instruments; Photographic, Medical And Optical Goods; Watches And Clocks",
+    "sic_label2": "Measuring, Analyzing, And Controlling Instruments; Photographic, Medical And Optical Goods; Watches And Clocks",
+    "sic_label": "Manufacturing > Measuring, Analyzing, And Controlling Instruments; Photographic, Medical And Optical Goods; Watches And Clocks > Measuring, Analyzing, And Controlling Instruments; Photographic, Medical And Optical Goods; Watches And Clocks"
+  },
+  "G04D": {
+    "sic_code": "38",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Measuring, Analyzing, And Controlling Instruments; Photographic, Medical And Optical Goods; Watches And Clocks",
+    "sic_label2": "Measuring, Analyzing, And Controlling Instruments; Photographic, Medical And Optical Goods; Watches And Clocks",
+    "sic_label": "Manufacturing > Measuring, Analyzing, And Controlling Instruments; Photographic, Medical And Optical Goods; Watches And Clocks > Measuring, Analyzing, And Controlling Instruments; Photographic, Medical And Optical Goods; Watches And Clocks"
+  },
+  "G02B": {
+    "sic_code": "38",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Measuring, Analyzing, And Controlling Instruments; Photographic, Medical And Optical Goods; Watches And Clocks",
+    "sic_label2": "Measuring, Analyzing, And Controlling Instruments; Photographic, Medical And Optical Goods; Watches And Clocks",
+    "sic_label": "Manufacturing > Measuring, Analyzing, And Controlling Instruments; Photographic, Medical And Optical Goods; Watches And Clocks > Measuring, Analyzing, And Controlling Instruments; Photographic, Medical And Optical Goods; Watches And Clocks"
+  },
+  "G04F": {
+    "sic_code": "38",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Measuring, Analyzing, And Controlling Instruments; Photographic, Medical And Optical Goods; Watches And Clocks",
+    "sic_label2": "Measuring, Analyzing, And Controlling Instruments; Photographic, Medical And Optical Goods; Watches And Clocks",
+    "sic_label": "Manufacturing > Measuring, Analyzing, And Controlling Instruments; Photographic, Medical And Optical Goods; Watches And Clocks > Measuring, Analyzing, And Controlling Instruments; Photographic, Medical And Optical Goods; Watches And Clocks"
+  },
+  "G06M": {
+    "sic_code": "38",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Measuring, Analyzing, And Controlling Instruments; Photographic, Medical And Optical Goods; Watches And Clocks",
+    "sic_label2": "Measuring, Analyzing, And Controlling Instruments; Photographic, Medical And Optical Goods; Watches And Clocks",
+    "sic_label": "Manufacturing > Measuring, Analyzing, And Controlling Instruments; Photographic, Medical And Optical Goods; Watches And Clocks > Measuring, Analyzing, And Controlling Instruments; Photographic, Medical And Optical Goods; Watches And Clocks"
+  },
+  "G09G": {
+    "sic_code": "38",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Measuring, Analyzing, And Controlling Instruments; Photographic, Medical And Optical Goods; Watches And Clocks",
+    "sic_label2": "Measuring, Analyzing, And Controlling Instruments; Photographic, Medical And Optical Goods; Watches And Clocks",
+    "sic_label": "Manufacturing > Measuring, Analyzing, And Controlling Instruments; Photographic, Medical And Optical Goods; Watches And Clocks > Measuring, Analyzing, And Controlling Instruments; Photographic, Medical And Optical Goods; Watches And Clocks"
+  },
+  "B01L": {
+    "sic_code": "382",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Measuring, Analyzing, And Controlling Instruments; Photographic, Medical And Optical Goods; Watches And Clocks",
+    "sic_label2": "Laboratory Apparatus And Analytical, Optical, Measuring, and Controlling Instruments",
+    "sic_label": "Manufacturing > Measuring, Analyzing, And Controlling Instruments; Photographic, Medical And Optical Goods; Watches And Clocks > Laboratory Apparatus And Analytical, Optical, Measuring, and Controlling Instruments"
+  },
+  "A61": {
+    "sic_code": "D",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Manufacturing",
+    "sic_label2": "Manufacturing",
+    "sic_label": "Manufacturing > Manufacturing > Manufacturing"
+  },
+  "G12": {
+    "sic_code": "38",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Measuring, Analyzing, And Controlling Instruments; Photographic, Medical And Optical Goods; Watches And Clocks",
+    "sic_label2": "Measuring, Analyzing, And Controlling Instruments; Photographic, Medical And Optical Goods; Watches And Clocks",
+    "sic_label": "Manufacturing > Measuring, Analyzing, And Controlling Instruments; Photographic, Medical And Optical Goods; Watches And Clocks > Measuring, Analyzing, And Controlling Instruments; Photographic, Medical And Optical Goods; Watches And Clocks"
+  },
+  "G02": {
+    "sic_code": "38",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Measuring, Analyzing, And Controlling Instruments; Photographic, Medical And Optical Goods; Watches And Clocks",
+    "sic_label2": "Measuring, Analyzing, And Controlling Instruments; Photographic, Medical And Optical Goods; Watches And Clocks",
+    "sic_label": "Manufacturing > Measuring, Analyzing, And Controlling Instruments; Photographic, Medical And Optical Goods; Watches And Clocks > Measuring, Analyzing, And Controlling Instruments; Photographic, Medical And Optical Goods; Watches And Clocks"
+  },
+  "G04": {
+    "sic_code": "38",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Measuring, Analyzing, And Controlling Instruments; Photographic, Medical And Optical Goods; Watches And Clocks",
+    "sic_label2": "Measuring, Analyzing, And Controlling Instruments; Photographic, Medical And Optical Goods; Watches And Clocks",
+    "sic_label": "Manufacturing > Measuring, Analyzing, And Controlling Instruments; Photographic, Medical And Optical Goods; Watches And Clocks > Measuring, Analyzing, And Controlling Instruments; Photographic, Medical And Optical Goods; Watches And Clocks"
+  },
+  "B33": {
+    "sic_code": "39",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Miscellaneous Manufacturing Industries",
+    "sic_label2": "Miscellaneous Manufacturing Industries",
+    "sic_label": "Manufacturing > Miscellaneous Manufacturing Industries > Miscellaneous Manufacturing Industries"
+  },
+  "A44": {
+    "sic_code": "39",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Miscellaneous Manufacturing Industries",
+    "sic_label2": "Miscellaneous Manufacturing Industries",
+    "sic_label": "Manufacturing > Miscellaneous Manufacturing Industries > Miscellaneous Manufacturing Industries"
+  },
+  "G10": {
+    "sic_code": "39",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Miscellaneous Manufacturing Industries",
+    "sic_label2": "Miscellaneous Manufacturing Industries",
+    "sic_label": "Manufacturing > Miscellaneous Manufacturing Industries > Miscellaneous Manufacturing Industries"
+  },
+  "A63H": {
+    "sic_code": "394",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Miscellaneous Manufacturing Industries",
+    "sic_label2": "Dolls, Toys, Games And Sporting And Athletic",
+    "sic_label": "Manufacturing > Miscellaneous Manufacturing Industries > Dolls, Toys, Games And Sporting And Athletic"
+  },
+  "A63F": {
+    "sic_code": "394",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Miscellaneous Manufacturing Industries",
+    "sic_label2": "Dolls, Toys, Games And Sporting And Athletic",
+    "sic_label": "Manufacturing > Miscellaneous Manufacturing Industries > Dolls, Toys, Games And Sporting And Athletic"
+  },
+  "A46": {
+    "sic_code": "395",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Miscellaneous Manufacturing Industries",
+    "sic_label2": "Pens, Pencils, And Other Artists Materials",
+    "sic_label": "Manufacturing > Miscellaneous Manufacturing Industries > Pens, Pencils, And Other Artists Materials"
+  },
+  "B43": {
+    "sic_code": "39",
+    "sic_label0": "Manufacturing",
+    "sic_label1": "Miscellaneous Manufacturing Industries",
+    "sic_label2": "Miscellaneous Manufacturing Industries",
+    "sic_label": "Manufacturing > Miscellaneous Manufacturing Industries > Miscellaneous Manufacturing Industries"
+  },
+  "B": {
+    "sic_code": "E",
+    "sic_label0": "Transportation, Communications, Electric, Gas, And Sanitary Services",
+    "sic_label1": "Transportation, Communications, Electric, Gas, And Sanitary Services",
+    "sic_label2": "Transportation, Communications, Electric, Gas, And Sanitary Services",
+    "sic_label": "Transportation, Communications, Electric, Gas, And Sanitary Services > Transportation, Communications, Electric, Gas, And Sanitary Services > Transportation, Communications, Electric, Gas, And Sanitary Services"
+  },
+  "G08G": {
+    "sic_code": "40",
+    "sic_label0": "Transportation, Communications, Electric, Gas, And Sanitary Services",
+    "sic_label1": "Railroad Transportation",
+    "sic_label2": "Railroad Transportation",
+    "sic_label": "Transportation, Communications, Electric, Gas, And Sanitary Services > Railroad Transportation > Railroad Transportation"
+  },
+  "G09D": {
+    "sic_code": "40",
+    "sic_label0": "Transportation, Communications, Electric, Gas, And Sanitary Services",
+    "sic_label1": "Railroad Transportation",
+    "sic_label2": "Railroad Transportation",
+    "sic_label": "Transportation, Communications, Electric, Gas, And Sanitary Services > Railroad Transportation > Railroad Transportation"
+  },
+  "Y02T": {
+    "sic_code": "41",
+    "sic_label0": "Transportation, Communications, Electric, Gas, And Sanitary Services",
+    "sic_label1": "Local And Suburban Transit And Interurban Highway Passenger Transportation",
+    "sic_label2": "Local And Suburban Transit And Interurban Highway Passenger Transportation",
+    "sic_label": "Transportation, Communications, Electric, Gas, And Sanitary Services > Local And Suburban Transit And Interurban Highway Passenger Transportation > Local And Suburban Transit And Interurban Highway Passenger Transportation"
+  },
+  "G08": {
+    "sic_code": "48",
+    "sic_label0": "Transportation, Communications, Electric, Gas, And Sanitary Services",
+    "sic_label1": "Communications",
+    "sic_label2": "Communications",
+    "sic_label": "Transportation, Communications, Electric, Gas, And Sanitary Services > Communications > Communications"
+  },
+  "Y02D": {
+    "sic_code": "48",
+    "sic_label0": "Transportation, Communications, Electric, Gas, And Sanitary Services",
+    "sic_label1": "Communications",
+    "sic_label2": "Communications",
+    "sic_label": "Transportation, Communications, Electric, Gas, And Sanitary Services > Communications > Communications"
+  },
+  "H": {
+    "sic_code": "49",
+    "sic_label0": "Transportation, Communications, Electric, Gas, And Sanitary Services",
+    "sic_label1": "Electric, Gas, And Sanitary Services",
+    "sic_label2": "Electric, Gas, And Sanitary Services",
+    "sic_label": "Transportation, Communications, Electric, Gas, And Sanitary Services > Electric, Gas, And Sanitary Services > Electric, Gas, And Sanitary Services"
+  },
+  "Y02E": {
+    "sic_code": "492",
+    "sic_label0": "Transportation, Communications, Electric, Gas, And Sanitary Services",
+    "sic_label1": "Electric, Gas, And Sanitary Services",
+    "sic_label2": "Gas Production And Distribution",
+    "sic_label": "Transportation, Communications, Electric, Gas, And Sanitary Services > Electric, Gas, And Sanitary Services > Gas Production And Distribution"
+  },
+  "G09F": {
+    "sic_code": "73",
+    "sic_label0": "Services",
+    "sic_label1": "Business Services",
+    "sic_label2": "Business Services",
+    "sic_label": "Services > Business Services > Business Services"
+  },
+  "Y02B": {
+    "sic_code": "734",
+    "sic_label0": "Services",
+    "sic_label1": "Business Services",
+    "sic_label2": "Services To Dwellings And Other Buildings",
+    "sic_label": "Services > Business Services > Services To Dwellings And Other Buildings"
+  },
+  "G06F": {
+    "sic_code": "737",
+    "sic_label0": "Services",
+    "sic_label1": "Business Services",
+    "sic_label2": "Computer Programming, Data Processing, And Other Computer Related Services",
+    "sic_label": "Services > Business Services > Computer Programming, Data Processing, And Other Computer Related Services"
+  },
+  "G06K": {
+    "sic_code": "737",
+    "sic_label0": "Services",
+    "sic_label1": "Business Services",
+    "sic_label2": "Computer Programming, Data Processing, And Other Computer Related Services",
+    "sic_label": "Services > Business Services > Computer Programming, Data Processing, And Other Computer Related Services"
+  },
+  "G06N": {
+    "sic_code": "737",
+    "sic_label0": "Services",
+    "sic_label1": "Business Services",
+    "sic_label2": "Computer Programming, Data Processing, And Other Computer Related Services",
+    "sic_label": "Services > Business Services > Computer Programming, Data Processing, And Other Computer Related Services"
+  },
+  "G06Q": {
+    "sic_code": "737",
+    "sic_label0": "Services",
+    "sic_label1": "Business Services",
+    "sic_label2": "Computer Programming, Data Processing, And Other Computer Related Services",
+    "sic_label": "Services > Business Services > Computer Programming, Data Processing, And Other Computer Related Services"
+  },
+  "G06T": {
+    "sic_code": "737",
+    "sic_label0": "Services",
+    "sic_label1": "Business Services",
+    "sic_label2": "Computer Programming, Data Processing, And Other Computer Related Services",
+    "sic_label": "Services > Business Services > Computer Programming, Data Processing, And Other Computer Related Services"
+  },
+  "G06V": {
+    "sic_code": "78",
+    "sic_label0": "Services",
+    "sic_label1": "Motion Pictures",
+    "sic_label2": "Motion Pictures",
+    "sic_label": "Services > Motion Pictures > Motion Pictures"
+  },
+  "A63": {
+    "sic_code": "I",
+    "sic_label0": "Services",
+    "sic_label1": "Services",
+    "sic_label2": "Services",
+    "sic_label": "Services > Services > Services"
+  },
+  "G16H": {
+    "sic_code": "80",
+    "sic_label0": "Services",
+    "sic_label1": "Health Services",
+    "sic_label2": "Health Services",
+    "sic_label": "Services > Health Services > Health Services"
+  },
+  "G16": {
+    "sic_code": "I",
+    "sic_label0": "Services",
+    "sic_label1": "Services",
+    "sic_label2": "Services",
+    "sic_label": "Services > Services > Services"
+  },
+  "G11": {
+    "sic_code": "823",
+    "sic_label0": "Services",
+    "sic_label1": "Educational Services",
+    "sic_label2": "Libraries",
+    "sic_label": "Services > Educational Services > Libraries"
+  },
+  "Y02": {
+    "sic_code": "873",
+    "sic_label0": "Services",
+    "sic_label1": "Engineering, Accounting, Research, Management, And Related Services",
+    "sic_label2": "Research, Development, And Testing Services",
+    "sic_label": "Services > Engineering, Accounting, Research, Management, And Related Services > Research, Development, And Testing Services"
+  },
+  "G05": {
+    "sic_code": "963",
+    "sic_label0": "Public Administration",
+    "sic_label1": "Administration Of Economic Programs",
+    "sic_label2": "Regulation And Administration Of",
+    "sic_label": "Public Administration > Administration Of Economic Programs > Regulation And Administration Of"
+  },
+  "G21": {
+    "sic_code": "971",
+    "sic_label0": "Public Administration",
+    "sic_label1": "National Security And International Affairs",
+    "sic_label2": "National Security",
+    "sic_label": "Public Administration > National Security And International Affairs > National Security"
+  }
+}
