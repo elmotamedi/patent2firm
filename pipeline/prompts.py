@@ -1,14 +1,3 @@
-"""
-Prompt templates for synthetic company generation.
-
-V1: Original templates (single patent)
-V2: Improved templates (multiple patents, no generic names, no patent copying)
-"""
-
-# =============================================================================
-# VERSION 1 TEMPLATES (Original)
-# =============================================================================
-
 PROMPT_TEMPLATE = """You are an expert at creating realistic company descriptions for business classification datasets.
 
 ## Task
@@ -36,14 +25,6 @@ Output ONLY a JSON object in this exact format:
 
 Do not include any other text, explanations, or markdown formatting."""
 
-
-# =============================================================================
-# VERSION 2 TEMPLATES (Improved)
-# - Uses 2-3 patents instead of 1 to encourage generalization
-# - Explicit instructions to avoid generic company names
-# - Explicit instructions to NOT copy patent text verbatim
-# - Reframed from "company that filed this patent" to "company operating in this technology domain"
-# =============================================================================
 
 PROMPT_TEMPLATE_V2 = """You are an expert at creating realistic company descriptions for business classification datasets.
 
@@ -90,7 +71,6 @@ Output ONLY a JSON object in this exact format:
 Do not include any other text, explanations, or markdown formatting."""
 
 
-
 PROMPT_TEMPLATE_V3 = """You are an expert at creating realistic company descriptions for business classification datasets.
 
 ## Task
@@ -128,6 +108,72 @@ Study these real company descriptions for tone, vocabulary, and level of detail:
 2. Keep the same level of technical detail as reference examples
 3. Length: 100-300 words
 4. Write in English only
+
+Output ONLY a JSON object in this exact format:
+{{"company_name": "Your Company Name", "description": "The full company description WITHOUT the company name..."}}
+
+Do not include any other text, explanations, or markdown formatting."""
+
+
+PROMPT_TEMPLATE_V3_SICONLY = """You are an expert at creating realistic company descriptions for business classification datasets.
+
+## Task
+Create a description of a **company** that belongs to the "{sic_label}" industry sector.
+
+## Reference: How Company Descriptions Are Written
+Study these real company descriptions for tone, vocabulary, and level of detail:
+
+{sic_examples}
+
+## CRITICAL Requirements
+
+### Company Name Rules:
+- **AVOID generic words:** Do NOT use "Innovation", "Innovative", "Solutions", "Technologies", "Systems", "Global", "Advanced", "Smart", "Tech", "Pro", "Plus", "Labs", "Group", "International".
+- **BANNED words in company names (automatic rejection):** Solutions, Innovation, Innovative, Technologies, Systems, Global, Advanced, Smart, Tech, Pro, Plus, Labs, Group, International. Names containing these words are INVALID.
+- **DO use:** Specific technical terms, founder-style names, geographic references, product-focused names, or creative coined words
+- **Good examples:** "Meridian Optics", "Blackwell Manufacturing", "CryoVault", "Precision Castings Inc.", "Harbor Freight Tools"
+- **Bad examples:** "TechInnovations Global", "Smart Solutions Inc.", "Advanced Systems Technologies", "AquaGuard Signal Technologies"
+
+### Description Rules:
+- **DO NOT include the company name in the description** - use "our company", "we", or "the company" instead. The company name must ONLY appear in the "company_name" field, NEVER in the "description" field.
+- **DO NOT copy or paraphrase the reference descriptions** - they show the writing style only; describe a new, different company
+- **Write as a company profile**, not a technology description
+- **Match the writing style** of the reference examples
+
+### Content Guidelines:
+1. Describe what the company DOES (products/services)
+2. Keep the same level of technical detail as reference examples
+3. Length: 100-300 words
+4. Write in English only
+
+Output ONLY a JSON object in this exact format:
+{{"company_name": "Your Company Name", "description": "The full company description WITHOUT the company name..."}}
+
+Do not include any other text, explanations, or markdown formatting."""
+
+
+PROMPT_TEMPLATE_V3_LABELONLY = """You are an expert at creating realistic company descriptions for business classification datasets.
+
+## Task
+Create a description of a **company** that belongs to the "{sic_label}" industry sector.
+
+## CRITICAL Requirements
+
+### Company Name Rules:
+- **AVOID generic words:** Do NOT use "Innovation", "Innovative", "Solutions", "Technologies", "Systems", "Global", "Advanced", "Smart", "Tech", "Pro", "Plus", "Labs", "Group", "International".
+- **BANNED words in company names (automatic rejection):** Solutions, Innovation, Innovative, Technologies, Systems, Global, Advanced, Smart, Tech, Pro, Plus, Labs, Group, International. Names containing these words are INVALID.
+- **DO use:** Specific technical terms, founder-style names, geographic references, product-focused names, or creative coined words
+- **Good examples:** "Meridian Optics", "Blackwell Manufacturing", "CryoVault", "Precision Castings Inc.", "Harbor Freight Tools"
+- **Bad examples:** "TechInnovations Global", "Smart Solutions Inc.", "Advanced Systems Technologies", "AquaGuard Signal Technologies"
+
+### Description Rules:
+- **DO NOT include the company name in the description** - use "our company", "we", or "the company" instead. The company name must ONLY appear in the "company_name" field, NEVER in the "description" field.
+- **Write as a company profile**, not a technology description
+
+### Content Guidelines:
+1. Describe what the company DOES (products/services)
+2. Length: 100-300 words
+3. Write in English only
 
 Output ONLY a JSON object in this exact format:
 {{"company_name": "Your Company Name", "description": "The full company description WITHOUT the company name..."}}

@@ -1,24 +1,3 @@
-"""
-Analyze low-performing (underperforming) SIC classes.
-
-For each underperforming class listed in the s1 mapping, this script reports:
-- the class metadata from the mapping (f1_score, sic_codes, cpc_codes, ...)
-- the number of REAL training samples that belong to that class, counted
-  from the training parquet.
-
-This makes it easy to decide an augmentation strategy: classes that are both
-weak (low F1) and small (few train samples) are the augmentation targets.
-
-Input:
-- Underperforming mapping:
-  underperforming_sic_cpc_mapping.json
-- Training dataset:
-  train_dataset.parquet
-
-Output:
-- CSV report: low_performing_classes_analysis.csv
-"""
-
 import json
 import os
 from typing import Dict, List
@@ -27,26 +6,18 @@ import pandas as pd
 import numpy as np
 
 
-# Configuration
 UNDERPERFORMING_JSON = "outputs/1_targets/underperforming_sic_cpc_mapping.json"
 TRAIN_PATH = "data/classification_data/train_dataset.parquet"
 OUTPUT_CSV = "outputs/3_analysis/low_performing_classes_analysis.csv"
 
 
 def normalize_label(sic_label_col) -> str:
-    """Extract normalized SIC label from a train-row column.
-
-    The train `sic_label` column holds a numpy array / list (multi-label
-    format); we take the first element, lowercased and stripped, to match the
-    `sic_label_normalized` field used in the s1 mapping.
-    """
     if isinstance(sic_label_col, (list, np.ndarray)):
         return str(sic_label_col[0]).lower().strip() if len(sic_label_col) > 0 else ""
     return str(sic_label_col).lower().strip()
 
 
 def load_underperforming(path: str) -> List[Dict]:
-    """Load the underperforming classes list from the s1 mapping JSON."""
     print(f"Loading underperforming mapping from: {path}")
     with open(path, "r", encoding="utf-8") as f:
         data = json.load(f)
@@ -56,7 +27,6 @@ def load_underperforming(path: str) -> List[Dict]:
 
 
 def count_train_per_label(train_path: str) -> Dict[str, int]:
-    """Count training rows grouped by normalized SIC label."""
     print(f"Loading training data from: {train_path}")
     df = pd.read_parquet(train_path, columns=["sic_label"])
     print(f"  Loaded {len(df)} training rows")
@@ -96,18 +66,18 @@ def main():
         ["f1_score", "train_sample_count"], ascending=[True, True]
     ).reset_index(drop=True)
 
-    # Save the report
     os.makedirs(os.path.dirname(OUTPUT_CSV), exist_ok=True)
     report.to_csv(OUTPUT_CSV, index=False)
 
-    # Console summary
     print("\n" + "=" * 70)
     print("LOW-PERFORMING CLASSES (sorted by F1, then train size)")
     print("=" * 70)
     for _, r in report.iterrows():
         label = r["sic_label"]
         label = label if len(label) <= 55 else label[:52] + "..."
-        print(f"  F1={r['f1_score']:.4f} | train={r['train_sample_count']:>6} | {label}")
+        f1 = r['f1_score']
+        f1_str = "n/a" if f1 is None or pd.isna(f1) else f"{f1:.4f}"
+        print(f"  F1={f1_str} | train={r['train_sample_count']:>6} | {label}")
 
     matched = int((report["train_sample_count"] > 0).sum())
     print("\n" + "=" * 70)

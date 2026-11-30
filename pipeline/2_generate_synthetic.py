@@ -1,26 +1,4 @@
-#!/usr/bin/env python3
-"""
-Generate Synthetic Company Profiles using LLM 
-
-- Samples 2-3 CPC patents instead of 1 to encourage generalization
-- Uses improved prompt templates that avoid generic names and patent copying
-- Stores multiple CPC codes/texts in output
-
-This script uses OpenAI's GPT to generate synthetic company descriptions by:
-1. Loading the SIC-CPC mapping from Step 2 (underperforming classes)
-2. For each generation, randomly sampling SIC examples from source data
-3. For each generation, randomly sampling 2-3 CPC patents from source data
-4. Using LLM to generate a company description based on the technology domain
-
-Input:
-  - sic_cpc_f1_mapping.json: Mapping of underperforming SIC classes to CPC codes
-  - SIC source data (parquet): Real company descriptions
-  - CPC source data (parquet): Patent texts
-
-Output:
-  - synthetic_companies.csv: Generated synthetic company data
-"""
-
+import argparse
 import json
 import os
 import time
@@ -33,54 +11,54 @@ from typing import Dict, List, Optional, Tuple, Set
 from difflib import SequenceMatcher
 from openai import OpenAI
 from dotenv import load_dotenv
-from prompts import PROMPT_TEMPLATE_V3, PROMPT_RENAME_COMPANY
+from prompts import (
+    PROMPT_TEMPLATE_V3,
+    PROMPT_TEMPLATE_V3_SICONLY,
+    PROMPT_TEMPLATE_V3_LABELONLY,
+    PROMPT_RENAME_COMPANY,
+)
 
-# Load environment variables from .env file
 load_dotenv()
 
-# =========================== CONFIG ===========================
-# Input: mapping
 MAPPING_JSON = "outputs/1_targets/sic_cpc_f1_mapping.json"
 
-# Input - Source data
 SIC_DATA_PATH = "data/classification_data/train_dataset.parquet"
 CPC_DATA_PATH = "data/classification_data/train_CPC_dataset_commons.parquet"
 
-# Output
 OUTPUT_DIR = "outputs/2_synthetic"
 OUTPUT_CSV = os.path.join(OUTPUT_DIR, "synthetic_companies.csv")
 
-# LLM Config
-MODEL_NAME = "openai/gpt-4o-mini"  # OpenRouter format: provider/model
+MODEL_NAME = "openai/gpt-4o-mini"
 TEMPERATURE = 0.8
 MAX_TOKENS = 500
 
-# Generation Config
-NUM_SYNTHETIC_PER_CLASS = 250  # Number of synthetic companies to generate per weak class
-NUM_SIC_STYLE_EXAMPLES = 2  # Number of SIC examples for style reference
-NUM_CPC_PATENTS = 3  # Number of CPC patents to sample (v2: use multiple for generalization)
-RATE_LIMIT_DELAY = 0.2  # Seconds between API calls to avoid rate limiting
+NUM_SYNTHETIC_PER_CLASS = 250
+NUM_SIC_STYLE_EXAMPLES = 2
+NUM_CPC_PATENTS = 3
+RATE_LIMIT_DELAY = 0.2
 
-# Append mode: if True, adds to existing data; if False, overwrites
 APPEND_MODE = True
 
-# Checkpoint: save every N rows to avoid data loss
 CHECKPOINT_INTERVAL = 20
 
-# Test mode
 TEST_MODE = False
-TEST_NUM_CLASSES = 2  # Only process first N classes in test mode
-# ===============================================================
+TEST_NUM_CLASSES = 2
+
+CONDITIONS = {
+    "full":      {"template": PROMPT_TEMPLATE_V3,           "use_cpc": True,  "use_sic_examples": True,  "output_dir": "outputs/2_synthetic"},
+    "siconly":   {"template": PROMPT_TEMPLATE_V3_SICONLY,   "use_cpc": False, "use_sic_examples": True,  "output_dir": "outputs/2_synthetic_siconly"},
+    "labelonly": {"template": PROMPT_TEMPLATE_V3_LABELONLY, "use_cpc": False, "use_sic_examples": False, "output_dir": "outputs/2_synthetic_labelonly"},
+}
+CONDITION = "full"
+REAL_CUTOFF = 1000
 
 
 def load_json(path: str) -> Dict:
-    """Load JSON file."""
     with open(path, "r", encoding="utf-8") as f:
         return json.load(f)
 
 
 def load_existing_data(csv_path: str) -> Tuple[pd.DataFrame, int]:
-    """Load existing generated data if it exists."""
     if os.path.exists(csv_path):
         existing_df = pd.read_csv(csv_path)
         next_id = existing_df['id'].max() + 1 if len(existing_df) > 0 else 0
@@ -90,14 +68,12 @@ def load_existing_data(csv_path: str) -> Tuple[pd.DataFrame, int]:
 
 
 def count_existing_per_class(existing_df: pd.DataFrame) -> Dict[str, int]:
-    """Count how many synthetic examples exist per SIC label."""
     if existing_df.empty:
         return {}
     return existing_df.groupby('sic_label').size().to_dict()
 
 
 def parse_json_response(response_text: str) -> Dict[str, Optional[str]]:
-    """Parse the JSON response from LLM. Returns dict with company_name and description."""
     result = {'company_name': None, 'description': None}
 
     def extract_fields(data: dict) -> Dict[str, Optional[str]]:
@@ -110,7 +86,6 @@ def parse_json_response(response_text: str) -> Dict[str, Optional[str]]:
         data = json.loads(response_text)
         return extract_fields(data)
     except json.JSONDecodeError:
-        # Try to extract JSON from markdown code block
         json_match = re.search(r'```(?:json)?\s*(\{.*?\})\s*```', response_text, re.DOTALL)
         if json_match:
             try:
@@ -118,7 +93,6 @@ def parse_json_response(response_text: str) -> Dict[str, Optional[str]]:
                 return extract_fields(data)
             except json.JSONDecodeError:
                 pass
-        # Try to find JSON object in the text
         json_match = re.search(r'\{[^{}]*"company_name"[^{}]*\}', response_text, re.DOTALL)
         if json_match:
             try:
@@ -130,19 +104,12 @@ def parse_json_response(response_text: str) -> Dict[str, Optional[str]]:
 
 
 def check_name_similarity(new_name: str, existing_names: Set[str], threshold: float = 0.5) -> str:
-    """
-    Check if new name is too similar to existing names.
-    Returns: 'exact' if exact match, 'sim' if similar, '' if unique.
-    """
     new_lower = new_name.lower().strip()
 
-    # Check exact match first
     if new_lower in existing_names:
         return 'exact'
 
-    # Check fuzzy similarity
     for existing in existing_names:
-        # Skip invalid entries (NaN values become floats)
         if not isinstance(existing, str):
             continue
         ratio = SequenceMatcher(None, new_lower, existing).ratio()
@@ -152,11 +119,6 @@ def check_name_similarity(new_name: str, existing_names: Set[str], threshold: fl
 
 
 def extract_location_from_description(description: str) -> Optional[str]:
-    """
-    Extract location information from company description.
-    Looks for patterns like "based in [City]", "headquartered in [City]", "[City], [State]", etc.
-    """
-    # Common location patterns
     patterns = [
         r'(?:based|headquartered|located|founded|established)\s+in\s+([A-Z][a-z]+(?:\s+[A-Z][a-z]+)?(?:,\s*[A-Z]{2})?)',
         r'(?:from|in)\s+([A-Z][a-z]+(?:,\s*[A-Z]{2}))',
@@ -168,12 +130,10 @@ def extract_location_from_description(description: str) -> Optional[str]:
         match = re.search(pattern, description)
         if match:
             location = match.group(1).strip()
-            # Clean up location (remove trailing punctuation)
             location = re.sub(r'[,.\s]+$', '', location)
-            if len(location) > 2:  # Avoid single letters or state codes alone
+            if len(location) > 2:
                 return location
 
-    # Fallback: look for common US states or cities
     us_locations = [
         'New York', 'Los Angeles', 'Chicago', 'Houston', 'Phoenix', 'Philadelphia',
         'San Antonio', 'San Diego', 'Dallas', 'San Jose', 'Austin', 'Jacksonville',
@@ -190,27 +150,22 @@ def extract_location_from_description(description: str) -> Optional[str]:
 
 
 def extract_year_from_description(description: str) -> Optional[str]:
-    """
-    Extract founding year or other significant year from company description.
-    """
-    # Look for founding year patterns
     patterns = [
         r'(?:founded|established|since|started)\s+(?:in\s+)?(\d{4})',
         r'(\d{4})\s+(?:founding|establishment)',
-        r'(?:over|more than)\s+(\d+)\s+years',  # Will convert to approximate year
+        r'(?:over|more than)\s+(\d+)\s+years',
     ]
 
     for i, pattern in enumerate(patterns):
         match = re.search(pattern, description, re.IGNORECASE)
         if match:
-            if i == 2:  # "over X years" pattern
+            if i == 2:
                 years_ago = int(match.group(1))
                 from datetime import datetime
                 approx_year = datetime.now().year - years_ago
                 return str(approx_year)
             else:
                 year = match.group(1)
-                # Validate it's a reasonable year (1800-2025)
                 if 1800 <= int(year) <= 2025:
                     return year
 
@@ -220,34 +175,23 @@ def extract_year_from_description(description: str) -> Optional[str]:
 def generate_alternative_names(client: OpenAI, original_name: str, sic_label: str,
                                location: Optional[str], year: Optional[str],
                                description: str) -> List[str]:
-    """
-    Use LLM to generate creative alternative names based on company context.
-    Returns list of up to 7 alternative name suggestions:
-    - names 1-3: Creative alternatives with natural location/year integration
-    - name 4: Original + Location appended
-    - name 5: Original + Year appended
-    - name 6: Original + Location + Year appended
-    - name 7: Original + Acronym from description
-    """
-    # Build the rename prompt
     prompt = PROMPT_RENAME_COMPANY.format(
         original_name=original_name,
         sic_label=sic_label,
         location=location or "Unknown",
         year_established=year or "Unknown",
-        description=description[:500]  # Truncate to avoid token limits
+        description=description[:500]
     )
 
     try:
         response = client.chat.completions.create(
             model=MODEL_NAME,
             messages=[{"role": "user", "content": prompt}],
-            temperature=0.8,  # Slightly lower for more consistent output format
-            max_tokens=350  # Increased for 7 names
+            temperature=0.8,
+            max_tokens=350
         )
         if response.choices and len(response.choices) > 0:
             response_text = response.choices[0].message.content.strip()
-            # Parse the JSON response
             try:
                 data = json.loads(response_text)
                 names = []
@@ -266,62 +210,46 @@ def generate_alternative_names(client: OpenAI, original_name: str, sic_label: st
 def make_name_unique(company_name: str, location: Optional[str], year: Optional[str],
                      description: str, existing_names: Set[str], threshold: float = 0.5,
                      client: Optional[OpenAI] = None, sic_label: str = "") -> Optional[str]:
-    """
-    Try to make a similar company name unique.
-    1. First tries LLM-generated creative alternatives (if client provided)
-    2. Falls back to simple location/year appending
-    Returns the modified name if successful, or None if all strategies failed.
-    """
-    # Use provided location/year, or try to extract from description as fallback
     loc = location if location else extract_location_from_description(description)
     yr = year if year else extract_year_from_description(description)
 
-    # Strategy 1: Use LLM to generate creative alternative names
     if client and (loc or yr):
         alternative_names = generate_alternative_names(
             client, company_name, sic_label, loc, yr, description
         )
-        # Check each alternative for uniqueness
         for alt_name in alternative_names:
             similarity = check_name_similarity(alt_name, existing_names, threshold)
             if not similarity:
                 return alt_name
 
-    # Strategy 2: Fallback to simple appending
-    # Try adding location
     if loc:
         new_name = f"{company_name} of {loc}"
         similarity = check_name_similarity(new_name, existing_names, threshold)
         if not similarity:
             return new_name
 
-    # Try adding year
     if yr:
         new_name = f"{company_name} ({yr})"
         similarity = check_name_similarity(new_name, existing_names, threshold)
         if not similarity:
             return new_name
 
-        # Try with both location and year
         if loc:
             new_name = f"{company_name} of {loc} ({yr})"
             similarity = check_name_similarity(new_name, existing_names, threshold)
             if not similarity:
                 return new_name
 
-    # Nothing worked, return None to indicate caller should use fallback (e.g., row number)
     return None
 
 
 def get_sic_label_normalized(sic_label_col):
-    """Extract normalized SIC label from column (handles list/array/string)."""
     if isinstance(sic_label_col, (list, np.ndarray)):
         return str(sic_label_col[0]).lower().strip() if len(sic_label_col) > 0 else ""
     return str(sic_label_col).lower().strip()
 
 
 def build_sic_index(sic_df: pd.DataFrame) -> Dict[str, List[int]]:
-    """Build index of SIC data by normalized label for fast lookup."""
     print("      Building SIC index by label...")
     index = {}
     for idx in range(len(sic_df)):
@@ -334,14 +262,11 @@ def build_sic_index(sic_df: pd.DataFrame) -> Dict[str, List[int]]:
 
 
 def get_cpc_prefix(cpc_code: str) -> str:
-    """Extract CPC prefix (e.g., 'A47D' from 'A47D9/057')."""
-    # Remove section after '/' and take first 4 chars
     code = cpc_code.split('/')[0]
     return code[:4] if len(code) >= 4 else code
 
 
 def build_cpc_index(cpc_df: pd.DataFrame, target_cpc_codes: set) -> Dict[str, List[int]]:
-    """Build index of CPC data by prefix for fast lookup."""
     print("      Building CPC index by prefix...")
     index = {}
 
@@ -350,12 +275,11 @@ def build_cpc_index(cpc_df: pd.DataFrame, target_cpc_codes: set) -> Dict[str, Li
         if isinstance(cpc_codes, (list, np.ndarray)):
             for code in cpc_codes:
                 prefix = get_cpc_prefix(str(code))
-                # Only index if this prefix matches a target CPC code
                 if prefix in target_cpc_codes or any(prefix.startswith(t) or t.startswith(prefix) for t in target_cpc_codes):
                     if prefix not in index:
                         index[prefix] = []
                     index[prefix].append(idx)
-                    break  # Only add once per row
+                    break
 
     print(f"      Indexed {len(index)} CPC prefixes")
     return index
@@ -363,7 +287,6 @@ def build_cpc_index(cpc_df: pd.DataFrame, target_cpc_codes: set) -> Dict[str, Li
 
 def sample_sic_examples(sic_df: pd.DataFrame, sic_index: Dict[str, List[int]],
                         sic_label_normalized: str, num_examples: int) -> List[Dict]:
-    """Randomly sample SIC examples for a given label."""
     if sic_label_normalized not in sic_index:
         return []
 
@@ -386,35 +309,24 @@ def sample_sic_examples(sic_df: pd.DataFrame, sic_index: Dict[str, List[int]],
 
 
 def is_english_text(text: str) -> bool:
-    """Check if text is primarily English (no significant non-ASCII characters)."""
     if not text:
         return False
-    # Count non-ASCII characters (excluding common punctuation)
     non_ascii_count = sum(1 for c in text if ord(c) > 127)
-    # If more than 5% non-ASCII, consider it non-English
     return non_ascii_count / len(text) < 0.05
 
 
 def sample_cpc_examples(cpc_df: pd.DataFrame, cpc_index: Dict[str, List[int]],
                         target_cpc_codes: List[str], num_patents: int = 3,
                         max_attempts_per_patent: int = 10) -> List[Dict]:
-    """
-    Randomly sample multiple English CPC patent examples for given CPC codes.
-
-    V2 improvement: Returns 2-3 patents instead of 1 to encourage generalization.
-    """
-    # Collect all available indices from all matching CPC codes
     all_available_indices = []
     matched_prefixes = {}
 
     for cpc_code in target_cpc_codes:
-        # Try exact match first
         if cpc_code in cpc_index:
             for idx in cpc_index[cpc_code]:
                 if idx not in matched_prefixes:
                     all_available_indices.append(idx)
                     matched_prefixes[idx] = cpc_code
-        # Try prefix match
         for prefix in cpc_index:
             if prefix.startswith(cpc_code) or cpc_code.startswith(prefix):
                 for idx in cpc_index[prefix]:
@@ -425,7 +337,6 @@ def sample_cpc_examples(cpc_df: pd.DataFrame, cpc_index: Dict[str, List[int]],
     if not all_available_indices:
         return []
 
-    # Shuffle and try to find English patents
     random.shuffle(all_available_indices)
 
     examples = []
@@ -442,7 +353,6 @@ def sample_cpc_examples(cpc_df: pd.DataFrame, cpc_index: Dict[str, List[int]],
         row = cpc_df.iloc[idx]
         text = str(row['text']).strip()
 
-        # Check if text is primarily English
         if is_english_text(text):
             cpc_code = row['cpc_code']
             if isinstance(cpc_code, (list, np.ndarray)):
@@ -457,7 +367,6 @@ def sample_cpc_examples(cpc_df: pd.DataFrame, cpc_index: Dict[str, List[int]],
 
 
 def format_sic_examples(examples: List[Dict]) -> str:
-    """Format SIC examples for the prompt."""
     if not examples:
         return "No examples available."
 
@@ -472,7 +381,6 @@ def format_sic_examples(examples: List[Dict]) -> str:
 
 
 def format_cpc_examples(cpc_examples: List[Dict]) -> str:
-    """Format multiple CPC patent examples for the prompt."""
     if not cpc_examples:
         return "No patent examples available."
 
@@ -481,7 +389,6 @@ def format_cpc_examples(cpc_examples: List[Dict]) -> str:
         text = ex.get('text', '').strip()
         cpc_code = ex.get('cpc_code', '')
 
-        # Shorter text per patent since we have multiple
         if len(text) > 600:
             text = text[:600] + "..."
 
@@ -491,11 +398,10 @@ def format_cpc_examples(cpc_examples: List[Dict]) -> str:
 
 
 def build_prompt(sic_label: str, sic_examples: List[Dict], cpc_examples: List[Dict]) -> str:
-    """Build the prompt for LLM generation using v2 template."""
     sic_text = format_sic_examples(sic_examples)
     cpc_text = format_cpc_examples(cpc_examples)
 
-    return PROMPT_TEMPLATE_V3.format(
+    return CONDITIONS[CONDITION]["template"].format(
         sic_label=sic_label,
         sic_examples=sic_text,
         cpc_examples=cpc_text
@@ -503,7 +409,6 @@ def build_prompt(sic_label: str, sic_examples: List[Dict], cpc_examples: List[Di
 
 
 def generate_synthetic_company(client: OpenAI, prompt: str) -> Optional[str]:
-    """Generate a synthetic company description using OpenAI."""
     try:
         response = client.chat.completions.create(
             model=MODEL_NAME,
@@ -519,33 +424,165 @@ def generate_synthetic_company(client: OpenAI, prompt: str) -> Optional[str]:
         return None
 
 
-def main():
+def parse_args():
+    parser = argparse.ArgumentParser(description="Generate synthetic company profiles")
+    parser.add_argument("--condition", choices=sorted(CONDITIONS), default=CONDITION,
+                        help="Grounding used in the prompt (default: full = paper method)")
+    parser.add_argument("--dry_run", action="store_true",
+                        help="Print the prompt for the first target class and exit (no API call)")
+    parser.add_argument("--workers", type=int, default=1,
+                        help="Concurrent API calls (default 1 = original sequential loop)")
+    parser.add_argument("--cpc_data", default=CPC_DATA_PATH,
+                        help="Path to train_CPC_dataset_commons.parquet (condition full only)")
+    return parser.parse_args()
+
+
+def generate_parallel(client, classes_to_process, to_generate, sample_examples,
+                      existing_df, global_id, csv_path, workers, max_retries):
+    import threading
+    from concurrent.futures import ThreadPoolExecutor, as_completed
+
+    use_cpc = CONDITIONS[CONDITION]["use_cpc"]
+    lock = threading.Lock()
+    used_names: Set[str] = set()
+    if not existing_df.empty and 'company_name' in existing_df.columns:
+        used_names = set(existing_df['company_name'].dropna().str.lower().str.strip())
+    hf_rows = []
+    state = {"global_id": global_id, "generated": 0, "failed": 0, "duplicates": 0}
+    total_jobs = sum(to_generate.values())
+    start_time = time.time()
+
+    def save():
+        os.makedirs(OUTPUT_DIR, exist_ok=True)
+        if APPEND_MODE and not existing_df.empty:
+            df = pd.concat([existing_df, pd.DataFrame(hf_rows)], ignore_index=True)
+        else:
+            df = pd.DataFrame(hf_rows)
+        df.to_csv(csv_path, index=False)
+        return df
+
+    def call_llm(cls):
+        with lock:
+            sic_examples, cpc_examples = sample_examples(cls['sic_label_normalized'], cls.get('cpc_codes', []))
+        if use_cpc and not cpc_examples:
+            return "no_cpc"
+        response_text = generate_synthetic_company(client, build_prompt(cls['sic_label'], sic_examples, cpc_examples))
+        time.sleep(RATE_LIMIT_DELAY)
+        if not response_text:
+            return None
+        parsed = parse_json_response(response_text)
+        return parsed['company_name'], parsed['description']
+
+    def job(cls):
+        result = call_llm(cls)
+        if not isinstance(result, tuple) or not result[0] or not result[1]:
+            return "failed"
+        company_name, description = result
+
+        retry_count = 0
+        while True:
+            with lock:
+                similar = check_name_similarity(company_name, used_names)
+                if similar and retry_count < max_retries:
+                    state["duplicates"] += 1
+                else:
+                    if similar:
+                        company_name = f"{company_name} {state['global_id']}"
+                    sic_codes = cls.get('sic_codes', [])
+                    hf_rows.append({
+                        'id': state['global_id'],
+                        'sic_code': sic_codes[0] if sic_codes else '',
+                        'sic_label': cls['sic_label'],
+                        'company_name': company_name,
+                        'company_description': description,
+                    })
+                    state['global_id'] += 1
+                    state['generated'] += 1
+                    used_names.add(company_name.lower().strip())
+                    if state['generated'] % CHECKPOINT_INTERVAL == 0:
+                        n_rows = len(save())
+                        elapsed = time.time() - start_time
+                        done = state['generated'] + state['failed']
+                        eta = timedelta(seconds=int(elapsed / done * (total_jobs - done))) if done else "?"
+                        print(f"  [CHECKPOINT {n_rows} total rows] new {state['generated']}/{total_jobs} "
+                              f"| failed {state['failed']} | ETA {eta}", flush=True)
+                    return "ok"
+
+            retry_count += 1
+            result = call_llm(cls)
+            if result == "no_cpc" or result is None:
+                retry_count = max_retries
+                continue
+            if not result[0] or not result[1]:
+                return "failed"
+            company_name, description = result
+
+    jobs = [cls for cls in classes_to_process for _ in range(to_generate[cls['sic_label']])]
+    print(f"      Parallel mode: {workers} concurrent calls, {len(jobs)} rows to generate")
     print("=" * 60)
-    print("Step 4 v2: Generate Synthetic Company Profiles")
+    pool = ThreadPoolExecutor(max_workers=workers)
+    try:
+        futures = [pool.submit(job, cls) for cls in jobs]
+        for future in as_completed(futures):
+            if future.result() != "ok":
+                with lock:
+                    state['failed'] += 1
+    except KeyboardInterrupt:
+        pool.shutdown(wait=False, cancel_futures=True)
+        with lock:
+            df = save()
+        print(f"\nInterrupted - saved {len(df)} rows. Re-run the same command to continue.")
+        return
+    pool.shutdown()
+
+    df = save()
+    print(f"\n{'='*60}\nSUMMARY\n{'='*60}")
+    print(f"New generated:         {state['generated']}")
+    print(f"Duplicate retries:     {state['duplicates']}")
+    print(f"Failed:                {state['failed']}  (re-run to fill the gaps)")
+    print(f"Total time:            {timedelta(seconds=int(time.time() - start_time))}")
+    print(f"Saved: {csv_path} ({len(df)} rows)")
+    print("Rows per class:", sorted(df.groupby('sic_label').size().tolist()))
+    print(f"\n{'='*60}\nDONE!\n{'='*60}")
+
+
+def main():
+    global CONDITION, OUTPUT_DIR, OUTPUT_CSV, CPC_DATA_PATH
+    args = parse_args()
+    CONDITION = args.condition
+    cond = CONDITIONS[CONDITION]
+    OUTPUT_DIR = cond["output_dir"]
+    OUTPUT_CSV = os.path.join(OUTPUT_DIR, "synthetic_companies.csv")
+    CPC_DATA_PATH = args.cpc_data
+
+    print("=" * 60)
+    print("Step 2: Generate Synthetic Company Profiles")
+    print(f"Condition: {CONDITION} (CPC patents: {cond['use_cpc']}, SIC examples: {cond['use_sic_examples']})")
+    print(f"Output: {OUTPUT_CSV}")
     print(f"Mode: {'APPEND' if APPEND_MODE else 'OVERWRITE'}")
     print(f"Target: {NUM_SYNTHETIC_PER_CLASS} examples per class")
     print(f"Model: {MODEL_NAME}")
-    print(f"CPC Patents per generation: {NUM_CPC_PATENTS}")
+    if cond["use_cpc"]:
+        print(f"CPC Patents per generation: {NUM_CPC_PATENTS}")
     if TEST_MODE:
         print(f"*** TEST MODE: Processing only {TEST_NUM_CLASSES} classes ***")
     print("=" * 60)
 
-    # Check for API key
-    api_key = os.environ.get("OPENROUTER_API_KEY")
-    if not api_key:
-        print("\nError: OPENROUTER_API_KEY environment variable not set.")
-        print("Please set it in your .env file: OPENROUTER_API_KEY=sk-or-v1-...")
-        print("Or with: $env:OPENROUTER_API_KEY='your-api-key' (PowerShell)")
-        return
+    client = None
+    if not args.dry_run:
+        api_key = os.environ.get("OPENROUTER_API_KEY")
+        if not api_key:
+            print("\nError: OPENROUTER_API_KEY environment variable not set.")
+            print("Please set it in your .env file: OPENROUTER_API_KEY=sk-or-v1-...")
+            print("Or with: $env:OPENROUTER_API_KEY='your-api-key' (PowerShell)")
+            return
 
-    # Initialize client (OpenRouter is OpenAI-API-compatible)
-    print(f"\nInitializing OpenRouter client...")
-    client = OpenAI(
-        api_key=api_key,
-        base_url="https://openrouter.ai/api/v1",
-    )
+        print(f"\nInitializing OpenRouter client...")
+        client = OpenAI(
+            api_key=api_key,
+            base_url="https://openrouter.ai/api/v1",
+        )
 
-    # Load mapping from Step 2
     print(f"\n[1/5] Loading SIC-CPC mapping from: {MAPPING_JSON}")
     if not os.path.exists(MAPPING_JSON):
         print(f"Error: Mapping file not found: {MAPPING_JSON}")
@@ -555,7 +592,6 @@ def main():
     underperforming = [c for c in all_classes if c.get('is_underperforming', False)]
     print(f"      Total classes: {len(all_classes)}, Underperforming: {len(underperforming)}")
 
-    # Load SIC source data
     print(f"\n[2/5] Loading SIC source data from: {SIC_DATA_PATH}")
     if not os.path.exists(SIC_DATA_PATH):
         print(f"Error: SIC data not found: {SIC_DATA_PATH}")
@@ -563,27 +599,50 @@ def main():
     sic_df = pd.read_parquet(SIC_DATA_PATH)
     print(f"      Loaded {len(sic_df)} SIC records")
 
-    # Build SIC index
     sic_index = build_sic_index(sic_df)
 
-    # Load CPC source data
-    print(f"\n[3/5] Loading CPC source data from: {CPC_DATA_PATH}")
-    if not os.path.exists(CPC_DATA_PATH):
-        print(f"Error: CPC data not found: {CPC_DATA_PATH}")
+    underperforming = [
+        c for c in underperforming
+        if 0 < len(sic_index.get(c['sic_label_normalized'], [])) < REAL_CUTOFF
+    ]
+    print(f"      Augmented classes (0 < real < {REAL_CUTOFF}): {len(underperforming)}")
+
+    cpc_df, cpc_index = None, {}
+    if cond["use_cpc"]:
+        print(f"\n[3/5] Loading CPC source data from: {CPC_DATA_PATH}")
+        if not os.path.exists(CPC_DATA_PATH):
+            print(f"Error: CPC data not found: {CPC_DATA_PATH}")
+            return
+        cpc_df = pd.read_parquet(CPC_DATA_PATH)
+        print(f"      Loaded {len(cpc_df)} CPC records")
+
+        target_cpc_codes = set()
+        for cls in underperforming:
+            target_cpc_codes.update(cls.get('cpc_codes', []))
+        print(f"      Target CPC codes: {len(target_cpc_codes)}")
+
+        cpc_index = build_cpc_index(cpc_df, target_cpc_codes)
+    else:
+        print(f"\n[3/5] Condition '{CONDITION}': CPC data not used")
+
+    def sample_examples(sic_label_normalized, cpc_codes):
+        sic_examples = (sample_sic_examples(sic_df, sic_index, sic_label_normalized, NUM_SIC_STYLE_EXAMPLES)
+                        if cond["use_sic_examples"] else [])
+        cpc_examples = (sample_cpc_examples(cpc_df, cpc_index, cpc_codes, NUM_CPC_PATENTS)
+                        if cond["use_cpc"] else [])
+        return sic_examples, cpc_examples
+
+    if args.dry_run:
+        cls = underperforming[0]
+        sic_examples, cpc_examples = sample_examples(cls['sic_label_normalized'], cls.get('cpc_codes', []))
+        print(f"\nDRY RUN - prompt for: {cls['sic_label']}\n" + "-" * 60)
+        print(build_prompt(cls['sic_label'], sic_examples, cpc_examples))
+        print("-" * 60)
+        print(f"Classes that would be generated: {len(underperforming)} "
+              f"(x {NUM_SYNTHETIC_PER_CLASS} = {len(underperforming) * NUM_SYNTHETIC_PER_CLASS} calls, "
+              f"minus rows already in {OUTPUT_CSV})")
         return
-    cpc_df = pd.read_parquet(CPC_DATA_PATH)
-    print(f"      Loaded {len(cpc_df)} CPC records")
 
-    # Collect all target CPC codes
-    target_cpc_codes = set()
-    for cls in underperforming:
-        target_cpc_codes.update(cls.get('cpc_codes', []))
-    print(f"      Target CPC codes: {len(target_cpc_codes)}")
-
-    # Build CPC index
-    cpc_index = build_cpc_index(cpc_df, target_cpc_codes)
-
-    # Load existing data if in append mode
     print(f"\n[4/5] Checking existing data...")
     csv_path = OUTPUT_CSV
     if TEST_MODE:
@@ -601,13 +660,11 @@ def main():
     else:
         print("      Overwrite mode - starting fresh")
 
-    # Limit classes in test mode
     classes_to_process = underperforming
     if TEST_MODE:
         classes_to_process = classes_to_process[:TEST_NUM_CLASSES]
         print(f"      (Test mode: processing {len(classes_to_process)} classes)")
 
-    # Calculate how many to generate per class
     to_generate = {}
     total_calls = 0
     for cls in classes_to_process:
@@ -617,10 +674,17 @@ def main():
         to_generate[sic_label] = needed
         total_calls += needed
 
+    MAX_RETRIES_FOR_DUPLICATE = 2
+
     print(f"\n[5/5] Generating synthetic companies...")
     print(f"      Total API calls needed: {total_calls}")
     if total_calls == 0:
         print("      All classes already have enough examples!")
+        return
+
+    if args.workers > 1:
+        generate_parallel(client, classes_to_process, to_generate, sample_examples,
+                          existing_df, global_id, csv_path, args.workers, MAX_RETRIES_FOR_DUPLICATE)
         return
     print("=" * 60)
 
@@ -633,20 +697,15 @@ def main():
     start_time = time.time()
     current_call = 0
 
-    # Track all generated company names to avoid duplicates
     used_names: Set[str] = set()
-    # Load existing names from previous runs (filter out NaN values)
     if not existing_df.empty and 'company_name' in existing_df.columns:
         valid_names = existing_df['company_name'].dropna().str.lower().str.strip()
         used_names = set(valid_names)
         print(f"      Loaded {len(used_names)} existing company names to avoid duplicates")
 
-    MAX_RETRIES_FOR_DUPLICATE = 2  # Retry up to 2 times if name is duplicate
-
     for i, cls in enumerate(classes_to_process, 1):
         sic_label = cls['sic_label']
         sic_label_normalized = cls['sic_label_normalized']
-        f1_score = cls['f1_score']
         sic_codes = cls.get('sic_codes', [])
         cpc_codes = cls.get('cpc_codes', [])
         num_to_generate = to_generate[sic_label]
@@ -657,13 +716,11 @@ def main():
 
         print(f"\n[Class {i}/{len(classes_to_process)}]")
         print(f"  SIC Label: {sic_label[:60]}{'...' if len(sic_label) > 60 else ''}")
-        print(f"  F1 Score: {f1_score:.4f}")
         print(f"  SIC codes: {sic_codes}, CPC codes: {cpc_codes}")
         print(f"  Existing: {existing_counts.get(sic_label, 0)}, To generate: {num_to_generate}")
 
         class_results = {
             'sic_label': sic_label,
-            'f1_score': f1_score,
             'synthetic_companies': []
         }
 
@@ -673,22 +730,15 @@ def main():
 
             print(f"  Generating {j+1}/{num_to_generate} (call {current_call}/{total_calls})...", end=" ", flush=True)
 
-            # Randomly sample SIC examples (fresh each time)
-            sic_examples = sample_sic_examples(sic_df, sic_index, sic_label_normalized, NUM_SIC_STYLE_EXAMPLES)
+            sic_examples, cpc_examples = sample_examples(sic_label_normalized, cpc_codes)
 
-            # Randomly sample multiple CPC examples (v2: 2-3 patents required)
-            cpc_examples = sample_cpc_examples(cpc_df, cpc_index, cpc_codes, NUM_CPC_PATENTS)
-
-            # Skip if no CPC patents found (v2 requires patents)
-            if not cpc_examples:
+            if cond["use_cpc"] and not cpc_examples:
                 total_failed += 1
                 print(f"SKIPPED (no CPC patents found)")
                 continue
 
-            # Build prompt
             prompt = build_prompt(sic_label, sic_examples, cpc_examples)
 
-            # Generate
             response_text = generate_synthetic_company(client, prompt)
             call_duration = time.time() - call_start
             call_times.append(call_duration)
@@ -699,7 +749,6 @@ def main():
                 description = parsed['description']
 
                 if company_name and description:
-                    # Check for duplicate/similar company names
                     retry_count = 0
                     similarity_type = check_name_similarity(company_name, used_names)
                     while similarity_type and retry_count < MAX_RETRIES_FOR_DUPLICATE:
@@ -707,10 +756,8 @@ def main():
                         total_duplicates += 1
                         print(f"DUPLICATE NAME '{company_name}', retrying ({retry_count}/{MAX_RETRIES_FOR_DUPLICATE})...", end=" ", flush=True)
 
-                        # Regenerate with fresh samples
-                        sic_examples = sample_sic_examples(sic_df, sic_index, sic_label_normalized, NUM_SIC_STYLE_EXAMPLES)
-                        cpc_examples = sample_cpc_examples(cpc_df, cpc_index, cpc_codes, NUM_CPC_PATENTS)
-                        if not cpc_examples:
+                        sic_examples, cpc_examples = sample_examples(sic_label_normalized, cpc_codes)
+                        if cond["use_cpc"] and not cpc_examples:
                             break
                         prompt = build_prompt(sic_label, sic_examples, cpc_examples)
                         response_text = generate_synthetic_company(client, prompt)
@@ -725,20 +772,17 @@ def main():
                         time.sleep(RATE_LIMIT_DELAY)
                         similarity_type = check_name_similarity(company_name, used_names)
 
-                    # If still duplicate after retries, append row number to make unique
                     if not company_name or not description:
                         print(f"SKIPPED (failed to generate valid response)")
                         continue
                     similarity_type = check_name_similarity(company_name, used_names)
                     if similarity_type:
-                        # Simple solution: append the global row ID to make the name unique
                         unique_name = f"{company_name} {global_id}"
                         print(f"MADE UNIQUE: '{company_name}' -> '{unique_name}'...", end=" ", flush=True)
                         company_name = unique_name
 
                     sic_code = sic_codes[0] if sic_codes else ''
 
-                    # Combine CPC info from all patents used
                     cpc_texts = [ex['text'] for ex in cpc_examples] if cpc_examples else []
                     cpc_codes_used = [ex['cpc_code'] for ex in cpc_examples] if cpc_examples else []
 
@@ -753,7 +797,6 @@ def main():
 
                     class_results['synthetic_companies'].append(synthetic_entry)
 
-                    # For CSV output
                     hf_rows.append({
                         'id': global_id,
                         'sic_code': sic_code,
@@ -764,10 +807,8 @@ def main():
                     global_id += 1
                     total_generated += 1
 
-                    # Add to used names set
                     used_names.add(company_name.lower().strip())
 
-                    # Checkpoint save every N rows
                     if total_generated % CHECKPOINT_INTERVAL == 0:
                         os.makedirs(OUTPUT_DIR, exist_ok=True)
                         if APPEND_MODE and not existing_df.empty:
@@ -777,7 +818,6 @@ def main():
                         checkpoint_df.to_csv(csv_path, index=False)
                         print(f"[CHECKPOINT SAVED: {len(checkpoint_df)} total rows]", end=" ", flush=True)
 
-                    # Calculate ETA
                     avg_time = sum(call_times) / len(call_times)
                     remaining_calls = total_calls - current_call
                     eta_seconds = remaining_calls * avg_time
@@ -797,11 +837,9 @@ def main():
         results.append(class_results)
         print(f"  -> Generated {len(class_results['synthetic_companies'])} companies")
 
-    # Total elapsed time
     total_elapsed = time.time() - start_time
     print(f"\n  Total time elapsed: {str(timedelta(seconds=int(total_elapsed)))}")
 
-    # Summary
     print(f"\n{'='*60}")
     print("SUMMARY")
     print(f"{'='*60}")
@@ -810,10 +848,8 @@ def main():
     print(f"Duplicate retries:     {total_duplicates}")
     print(f"Failed:                {total_failed}")
 
-    # Save results
     os.makedirs(OUTPUT_DIR, exist_ok=True)
 
-    # Combine with existing data if in append mode
     if APPEND_MODE and not existing_df.empty:
         new_df = pd.DataFrame(hf_rows)
         combined_df = pd.concat([existing_df, new_df], ignore_index=True)
@@ -821,12 +857,10 @@ def main():
     else:
         combined_df = pd.DataFrame(hf_rows)
 
-    # Save to CSV
     if not combined_df.empty:
         combined_df.to_csv(csv_path, index=False)
         print(f"Saved: {csv_path}")
 
-        # Show sample
         if hf_rows:
             print(f"\n{'='*60}")
             print("SAMPLE OUTPUT (first new generated company):")
@@ -837,7 +871,6 @@ def main():
             print(f"Company Name: {hf_rows[0]['company_name']}")
             print(f"Description: {hf_rows[0]['company_description'][:300]}...")
 
-        # Show final counts
         print(f"\n{'='*60}")
         print("EXAMPLES PER CLASS (after this run):")
         print(f"{'='*60}")
