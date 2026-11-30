@@ -1,99 +1,60 @@
 {
   "overall": {
+    "seeds": [
+      42,
+      43,
+      44
+    ],
     "baseline": {
-      "precision_micro": 0.5887291373416449,
-      "recall_micro": 0.5887291373416449,
-      "f1_micro": 0.5887291373416449,
-      "precision_macro": 0.6053156914194382,
-      "recall_macro": 0.48584533319372386,
-      "f1_macro": 0.5035628655945323,
-      "accuracy": 0.5887291373416449,
-      "hamming_loss": 0.010154836115021115,
-      "subset_accuracy": 0.5887291373416449,
-      "top3_accuracy": 0.7964508345063342
+      "f1_macro": 0.4314046134213041,
+      "f1_macro_sd": 0.0026388228689571335,
+      "f1_micro": 0.601996171725458,
+      "f1_micro_sd": 0.006968466075921781,
+      "accuracy": 0.601996171725458,
+      "top3_accuracy": 0.8000068362045393
     },
     "augmented": {
-      "precision_micro": 0.5893323949326362,
-      "recall_micro": 0.5893323949326362,
-      "f1_micro": 0.5893323949326362,
-      "precision_macro": 0.5665738389763059,
-      "recall_macro": 0.4969318429382964,
-      "f1_macro": 0.5402969747915266,
-      "accuracy": 0.5893323949326362,
-      "hamming_loss": 0.010139940865860834,
-      "subset_accuracy": 0.5893323949326362,
-      "top3_accuracy": 0.7953951337220994
+      "f1_macro": 0.4436377940760125,
+      "f1_macro_sd": 0.011313466615814073,
+      "f1_micro": 0.6047990155865464,
+      "f1_micro_sd": 0.0056649824925894396,
+      "accuracy": 0.6047990155865464,
+      "top3_accuracy": 0.8019380639868746
     },
     "delta": {
-      "f1_micro": 0.0006032575909913351,
-      "f1_macro": 0.03673410919699427,
-      "precision_macro": -0.03874185244313233,
-      "recall_macro": 0.011086509744572537,
-      "accuracy": 0.0006032575909913351,
-      "top3_accuracy": -0.001055700784234892
+      "f1_macro": 0.012233180654708409,
+      "f1_micro": 0.002802843861088311,
+      "accuracy": 0.002802843861088311,
+      "top3_accuracy": 0.001931227782335343
     }
   },
   "classes": [
     {
-      "sic_label": "agriculture, forestry, and fishing > agriculture, forestry, and fishing > agriculture, forestry, and fishing",
-      "train_real": 23252,
-      "val_real": 2906,
-      "test_real": 2907,
-      "total_real": 29065,
-      "synthetic_count": 0,
-      "augmented": false,
-      "size_group": "large",
-      "subgroup": "large / not-augmented",
-      "baseline_metrics": {
-        "precision": 0.5763975155279503,
-        "recall": 0.6384588923288613,
-        "f1": 0.6058429900440672,
-        "support": 2907,
-        "top3_accuracy": 0.891296869625043
-      },
-      "augmented_metrics": {
-        "precision": 0.5768394908413537,
-        "recall": 0.6391468868249054,
-        "f1": 0.606396866840731,
-        "support": 2907,
-        "top3_accuracy": 0.8826969384244926
-      },
-      "delta_metrics": {
-        "f1": 0.0005538767966638547,
-        "precision": 0.0004419753134033977,
-        "recall": 0.0006879944960440643,
-        "top3_accuracy": -0.00859993120055036
-      }
-    },
-    {
       "sic_label": "construction > construction > construction",
-      "train_real": 8915,
-      "val_real": 1114,
-      "test_real": 1115,
-      "total_real": 11144,
+      "train_real": 16166,
+      "val_real": 2021,
+      "test_real": 2021,
+      "total_real": 20208,
       "synthetic_count": 0,
       "augmented": false,
       "size_group": "large",
       "subgroup": "large / not-augmented",
       "baseline_metrics": {
-        "precision": 0.6114333057166529,
-        "recall": 0.6618834080717488,
-        "f1": 0.6356589147286822,
-        "support": 1115,
-        "top3_accuracy": 0.8349775784753363
+        "precision": 0.6772206499040206,
+        "recall": 0.7079003793501566,
+        "f1": 0.6919692579252316,
+        "support": 2021
       },
       "augmented_metrics": {
-        "precision": 0.6566523605150214,
-        "recall": 0.5488789237668161,
-        "f1": 0.5979482169027845,
-        "support": 1115,
-        "top3_accuracy": 0.831390134529148
+        "precision": 0.6953024929985946,
+        "recall": 0.6932211776348343,
+        "f1": 0.6942056262180051,
+        "support": 2021
       },
       "delta_metrics": {
-        "f1": -0.03771069782589764,
-        "precision": 0.04521905479836852,
-        "recall": -0.1130044843049327,
-        "top3_accuracy": -0.0035874439461882623
+        "f1": 0.0022363682927735162,
+        "precision": 0.018081843094573946,
+        "recall": -0.014679201715322332
       }
     },
     {
@@ -107,24 +68,21 @@
       "size_group": "small",
       "subgroup": "small / augmented",
       "baseline_metrics": {
-        "precision": 0.43243243243243246,
-        "recall": 0.1553398058252427,
-        "f1": 0.22857142857142856,
-        "support": 103,
-        "top3_accuracy": 0.5048543689320388
+        "precision": 0.4529002626019851,
+        "recall": 0.32038834951456313,
+        "f1": 0.3745497777953261,
+        "support": 103
       },
       "augmented_metrics": {
-        "precision": 0.3493975903614458,
-        "recall": 0.2815533980582524,
-        "f1": 0.3118279569892473,
-        "support": 103,
-        "top3_accuracy": 0.6407766990291263
+        "precision": 0.40332175804132026,
+        "recall": 0.284789644012945,
+        "f1": 0.3295570008679137,
+        "support": 103
       },
       "delta_metrics": {
-        "f1": 0.08325652841781875,
-        "precision": -0.08303484207098666,
-        "recall": 0.1262135922330097,
-        "top3_accuracy": 0.13592233009708743
+        "f1": -0.04499277692741244,
+        "precision": -0.04957850456066487,
+        "recall": -0.035598705501618144
       }
     },
     {
@@ -138,24 +96,21 @@
       "size_group": "large",
       "subgroup": "large / not-augmented",
       "baseline_metrics": {
-        "precision": 0.578125,
-        "recall": 0.598705501618123,
-        "f1": 0.5882352941176471,
-        "support": 309,
-        "top3_accuracy": 0.7055016181229773
+        "precision": 0.534363527293231,
+        "recall": 0.5900755124056095,
+        "f1": 0.5561885390332774,
+        "support": 309
       },
       "augmented_metrics": {
-        "precision": 0.59375,
-        "recall": 0.5533980582524272,
-        "f1": 0.5728643216080401,
-        "support": 309,
-        "top3_accuracy": 0.6796116504854369
+        "precision": 0.5380313145072732,
+        "recall": 0.5674217907227616,
+        "f1": 0.5504189272608268,
+        "support": 309
       },
       "delta_metrics": {
-        "f1": -0.01537097250960695,
-        "precision": 0.015625,
-        "recall": -0.04530744336569581,
-        "top3_accuracy": -0.025889967637540368
+        "f1": -0.005769611772450611,
+        "precision": 0.003667787214042151,
+        "recall": -0.02265372168284796
       }
     },
     {
@@ -169,24 +124,21 @@
       "size_group": "large",
       "subgroup": "large / not-augmented",
       "baseline_metrics": {
-        "precision": 0.6572668112798264,
-        "recall": 0.7112676056338029,
-        "f1": 0.6832018038331454,
-        "support": 426,
-        "top3_accuracy": 0.7934272300469484
+        "precision": 0.6895747618968574,
+        "recall": 0.7331768388106417,
+        "f1": 0.7104718270195346,
+        "support": 426
       },
       "augmented_metrics": {
-        "precision": 0.6867749419953596,
-        "recall": 0.6948356807511737,
-        "f1": 0.690781796966161,
-        "support": 426,
-        "top3_accuracy": 0.7863849765258216
+        "precision": 0.6812014957331912,
+        "recall": 0.7363067292644758,
+        "f1": 0.7049354960671165,
+        "support": 426
       },
       "delta_metrics": {
-        "f1": 0.007579993133015606,
-        "precision": 0.029508130715533154,
-        "recall": -0.016431924882629123,
-        "top3_accuracy": -0.007042253521126751
+        "f1": -0.0055363309524181226,
+        "precision": -0.008373266163666182,
+        "recall": 0.003129890453834161
       }
     },
     {
@@ -200,55 +152,49 @@
       "size_group": "large",
       "subgroup": "large / not-augmented",
       "baseline_metrics": {
-        "precision": 0.4150197628458498,
-        "recall": 0.2892561983471074,
-        "f1": 0.3409090909090909,
-        "support": 363,
-        "top3_accuracy": 0.6694214876033058
+        "precision": 0.5057220557220558,
+        "recall": 0.29476584022038566,
+        "f1": 0.3715053042817014,
+        "support": 363
       },
       "augmented_metrics": {
-        "precision": 0.4530612244897959,
-        "recall": 0.30578512396694213,
-        "f1": 0.3651315789473684,
-        "support": 363,
-        "top3_accuracy": 0.6418732782369146
+        "precision": 0.4251579124478642,
+        "recall": 0.36914600550964183,
+        "f1": 0.39421283503556,
+        "support": 363
       },
       "delta_metrics": {
-        "f1": 0.024222488038277534,
-        "precision": 0.03804146164394612,
-        "recall": 0.01652892561983471,
-        "top3_accuracy": -0.02754820936639113
+        "f1": 0.022707530753858562,
+        "precision": -0.08056414327419154,
+        "recall": 0.07438016528925617
       }
     },
     {
       "sic_label": "manufacturing > apparel and other finished products made from fabrics and similar materials > apparel and other finished products made from fabrics and similar materials",
-      "train_real": 523,
+      "train_real": 526,
       "val_real": 65,
       "test_real": 66,
-      "total_real": 654,
+      "total_real": 657,
       "synthetic_count": 250,
       "augmented": true,
       "size_group": "small",
       "subgroup": "small / augmented",
       "baseline_metrics": {
-        "precision": 0.35135135135135137,
-        "recall": 0.19696969696969696,
-        "f1": 0.2524271844660194,
-        "support": 66,
-        "top3_accuracy": 0.5
+        "precision": 0.17419451972297498,
+        "recall": 0.10101010101010101,
+        "f1": 0.12623962680291323,
+        "support": 66
       },
       "augmented_metrics": {
-        "precision": 0.2127659574468085,
-        "recall": 0.15151515151515152,
-        "f1": 0.17699115044247787,
-        "support": 66,
-        "top3_accuracy": 0.5
+        "precision": 0.22660756501182036,
+        "recall": 0.1414141414141414,
+        "f1": 0.17059415228472288,
+        "support": 66
       },
       "delta_metrics": {
-        "f1": -0.07543603402354154,
-        "precision": -0.13858539390454286,
-        "recall": -0.04545454545454544,
-        "top3_accuracy": 0.0
+        "f1": 0.044354525481809653,
+        "precision": 0.052413045288845383,
+        "recall": 0.0404040404040404
       }
     },
     {
@@ -262,24 +208,21 @@
       "size_group": "small",
       "subgroup": "small / augmented",
       "baseline_metrics": {
-        "precision": 0.3333333333333333,
-        "recall": 0.6410256410256411,
-        "f1": 0.43859649122807015,
-        "support": 39,
-        "top3_accuracy": 0.8205128205128205
+        "precision": 0.3355475040257649,
+        "recall": 0.36752136752136755,
+        "f1": 0.34937119675456385,
+        "support": 39
       },
       "augmented_metrics": {
-        "precision": 0.4318181818181818,
-        "recall": 0.48717948717948717,
-        "f1": 0.45783132530120485,
-        "support": 39,
-        "top3_accuracy": 0.6666666666666666
+        "precision": 0.37234432234432235,
+        "recall": 0.24786324786324787,
+        "f1": 0.2757572882293062,
+        "support": 39
       },
       "delta_metrics": {
-        "f1": 0.0192348340731347,
-        "precision": 0.09848484848484851,
-        "recall": -0.1538461538461539,
-        "top3_accuracy": -0.15384615384615385
+        "f1": -0.07361390852525768,
+        "precision": 0.03679681831855747,
+        "recall": -0.11965811965811968
       }
     },
     {
@@ -293,24 +236,21 @@
       "size_group": "small",
       "subgroup": "small / augmented",
       "baseline_metrics": {
-        "precision": 0.08333333333333333,
-        "recall": 0.041666666666666664,
-        "f1": 0.05555555555555555,
-        "support": 24,
-        "top3_accuracy": 0.375
+        "precision": 0.11428571428571428,
+        "recall": 0.027777777777777776,
+        "f1": 0.04449388209121246,
+        "support": 24
       },
       "augmented_metrics": {
-        "precision": 0.2857142857142857,
-        "recall": 0.16666666666666666,
-        "f1": 0.2105263157894737,
-        "support": 24,
-        "top3_accuracy": 0.4583333333333333
+        "precision": 0.21746031746031744,
+        "recall": 0.125,
+        "f1": 0.15849452691557955,
+        "support": 24
       },
       "delta_metrics": {
-        "f1": 0.15497076023391815,
-        "precision": 0.20238095238095238,
-        "recall": 0.125,
-        "top3_accuracy": 0.08333333333333331
+        "f1": 0.11400064482436709,
+        "precision": 0.10317460317460315,
+        "recall": 0.09722222222222222
       }
     },
     {
@@ -319,60 +259,54 @@
       "val_real": 29,
       "test_real": 29,
       "total_real": 289,
-      "synthetic_count": 0,
-      "augmented": false,
+      "synthetic_count": 250,
+      "augmented": true,
       "size_group": "small",
-      "subgroup": "small / not-augmented",
+      "subgroup": "small / augmented",
       "baseline_metrics": {
-        "precision": 0.6666666666666666,
-        "recall": 0.5517241379310345,
-        "f1": 0.6037735849056604,
-        "support": 29,
-        "top3_accuracy": 0.6206896551724138
+        "precision": 0.5821555166689102,
+        "recall": 0.5057471264367815,
+        "f1": 0.5333231583231584,
+        "support": 29
       },
       "augmented_metrics": {
-        "precision": 0.8,
-        "recall": 0.5517241379310345,
-        "f1": 0.6530612244897959,
-        "support": 29,
-        "top3_accuracy": 0.5517241379310345
+        "precision": 0.555050505050505,
+        "recall": 0.6091954022988505,
+        "f1": 0.5795427749481229,
+        "support": 29
       },
       "delta_metrics": {
-        "f1": 0.04928763958413551,
-        "precision": 0.13333333333333341,
-        "recall": 0.0,
-        "top3_accuracy": -0.06896551724137934
+        "f1": 0.046219616624964543,
+        "precision": -0.027105011618405173,
+        "recall": 0.10344827586206895
       }
     },
     {
       "sic_label": "manufacturing > chemicals and allied products > chemicals and allied products",
-      "train_real": 1872,
-      "val_real": 234,
-      "test_real": 234,
-      "total_real": 2340,
+      "train_real": 1099,
+      "val_real": 137,
+      "test_real": 138,
+      "total_real": 1374,
       "synthetic_count": 0,
       "augmented": false,
       "size_group": "large",
       "subgroup": "large / not-augmented",
       "baseline_metrics": {
-        "precision": 0.5435684647302904,
-        "recall": 0.5598290598290598,
-        "f1": 0.551578947368421,
-        "support": 234,
-        "top3_accuracy": 0.7222222222222222
+        "precision": 0.4559874719001793,
+        "recall": 0.44685990338164255,
+        "f1": 0.44262208850393914,
+        "support": 138
       },
       "augmented_metrics": {
-        "precision": 0.5462555066079295,
-        "recall": 0.5299145299145299,
-        "f1": 0.5379609544468547,
-        "support": 234,
-        "top3_accuracy": 0.7393162393162394
+        "precision": 0.520517150227424,
+        "recall": 0.36231884057971014,
+        "f1": 0.4266924564796905,
+        "support": 138
       },
       "delta_metrics": {
-        "f1": -0.013617992921566291,
-        "precision": 0.002687041877639129,
-        "recall": -0.02991452991452992,
-        "top3_accuracy": 0.017094017094017144
+        "f1": -0.01592963202424863,
+        "precision": 0.06452967832724466,
+        "recall": -0.08454106280193241
       }
     },
     {
@@ -386,24 +320,49 @@
       "size_group": "large",
       "subgroup": "large / not-augmented",
       "baseline_metrics": {
-        "precision": 0.6453900709219859,
-        "recall": 0.7,
-        "f1": 0.6715867158671587,
-        "support": 130,
-        "top3_accuracy": 0.8538461538461538
+        "precision": 0.6008928571428571,
+        "recall": 0.641025641025641,
+        "f1": 0.6182171136653896,
+        "support": 130
       },
       "augmented_metrics": {
-        "precision": 0.60625,
-        "recall": 0.7461538461538462,
-        "f1": 0.6689655172413793,
-        "support": 130,
-        "top3_accuracy": 0.8538461538461538
+        "precision": 0.5841120996479271,
+        "recall": 0.6794871794871794,
+        "f1": 0.624421889825392,
+        "support": 130
       },
       "delta_metrics": {
-        "f1": -0.002621198625779364,
-        "precision": -0.0391400709219859,
-        "recall": 0.04615384615384621,
-        "top3_accuracy": 0.0
+        "f1": 0.006204776160002479,
+        "precision": -0.01678075749493002,
+        "recall": 0.038461538461538436
+      }
+    },
+    {
+      "sic_label": "manufacturing > chemicals and allied products > miscellaneous chemical products",
+      "train_real": 773,
+      "val_real": 96,
+      "test_real": 97,
+      "total_real": 966,
+      "synthetic_count": 250,
+      "augmented": true,
+      "size_group": "small",
+      "subgroup": "small / augmented",
+      "baseline_metrics": {
+        "precision": 0.3408424908424908,
+        "recall": 0.2611683848797251,
+        "f1": 0.2926390253981947,
+        "support": 97
+      },
+      "augmented_metrics": {
+        "precision": 0.35311587328161914,
+        "recall": 0.3230240549828179,
+        "f1": 0.311694119502441,
+        "support": 97
+      },
+      "delta_metrics": {
+        "f1": 0.01905509410424633,
+        "precision": 0.012273382439128344,
+        "recall": 0.061855670103092786
       }
     },
     {
@@ -412,29 +371,26 @@
       "val_real": 51,
       "test_real": 52,
       "total_real": 515,
-      "synthetic_count": 0,
-      "augmented": false,
+      "synthetic_count": 250,
+      "augmented": true,
       "size_group": "small",
-      "subgroup": "small / not-augmented",
+      "subgroup": "small / augmented",
       "baseline_metrics": {
-        "precision": 0.8,
-        "recall": 0.46153846153846156,
-        "f1": 0.5853658536585367,
-        "support": 52,
-        "top3_accuracy": 0.6730769230769231
+        "precision": 0.6194136486819414,
+        "recall": 0.5448717948717948,
+        "f1": 0.5771699768582366,
+        "support": 52
       },
       "augmented_metrics": {
-        "precision": 0.6388888888888888,
-        "recall": 0.4423076923076923,
-        "f1": 0.5227272727272726,
-        "support": 52,
-        "top3_accuracy": 0.6730769230769231
+        "precision": 0.6544071544071544,
+        "recall": 0.4935897435897436,
+        "f1": 0.5623730799442012,
+        "support": 52
       },
       "delta_metrics": {
-        "f1": -0.06263858093126407,
-        "precision": -0.1611111111111112,
-        "recall": -0.019230769230769273,
-        "top3_accuracy": 0.0
+        "f1": -0.014796896914035407,
+        "precision": 0.03499350572521298,
+        "recall": -0.05128205128205121
       }
     },
     {
@@ -443,29 +399,26 @@
       "val_real": 71,
       "test_real": 71,
       "total_real": 712,
-      "synthetic_count": 0,
-      "augmented": false,
+      "synthetic_count": 250,
+      "augmented": true,
       "size_group": "small",
-      "subgroup": "small / not-augmented",
+      "subgroup": "small / augmented",
       "baseline_metrics": {
-        "precision": 0.5,
-        "recall": 0.5633802816901409,
-        "f1": 0.5298013245033112,
-        "support": 71,
-        "top3_accuracy": 0.676056338028169
+        "precision": 0.4491249491249491,
+        "recall": 0.5258215962441315,
+        "f1": 0.4763797036522372,
+        "support": 71
       },
       "augmented_metrics": {
-        "precision": 0.5,
+        "precision": 0.5311041651727274,
         "recall": 0.4647887323943662,
-        "f1": 0.4817518248175182,
-        "support": 71,
-        "top3_accuracy": 0.6338028169014085
+        "f1": 0.4939229341705828,
+        "support": 71
       },
       "delta_metrics": {
-        "f1": -0.048049499685792973,
-        "precision": 0.0,
-        "recall": -0.09859154929577468,
-        "top3_accuracy": -0.04225352112676051
+        "f1": 0.01754323051834561,
+        "precision": 0.0819792160477783,
+        "recall": -0.061032863849765306
       }
     },
     {
@@ -479,24 +432,21 @@
       "size_group": "small",
       "subgroup": "small / augmented",
       "baseline_metrics": {
-        "precision": 0.25,
-        "recall": 0.2391304347826087,
-        "f1": 0.24444444444444444,
-        "support": 46,
-        "top3_accuracy": 0.5
+        "precision": 0.20654202119719364,
+        "recall": 0.1884057971014493,
+        "f1": 0.1933769063180828,
+        "support": 46
       },
       "augmented_metrics": {
-        "precision": 0.29411764705882354,
-        "recall": 0.32608695652173914,
-        "f1": 0.30927835051546393,
-        "support": 46,
-        "top3_accuracy": 0.4782608695652174
+        "precision": 0.2508855604830837,
+        "recall": 0.19565217391304346,
+        "f1": 0.21971696309045707,
+        "support": 46
       },
       "delta_metrics": {
-        "f1": 0.06483390607101949,
-        "precision": 0.04411764705882354,
-        "recall": 0.08695652173913043,
-        "top3_accuracy": -0.021739130434782594
+        "f1": 0.026340056772374276,
+        "precision": 0.04434353928589005,
+        "recall": 0.007246376811594152
       }
     },
     {
@@ -505,60 +455,82 @@
       "val_real": 52,
       "test_real": 53,
       "total_real": 527,
-      "synthetic_count": 0,
-      "augmented": false,
+      "synthetic_count": 250,
+      "augmented": true,
       "size_group": "small",
-      "subgroup": "small / not-augmented",
+      "subgroup": "small / augmented",
       "baseline_metrics": {
-        "precision": 0.5555555555555556,
-        "recall": 0.5660377358490566,
-        "f1": 0.5607476635514018,
-        "support": 53,
-        "top3_accuracy": 0.6981132075471698
+        "precision": 0.46709435279741646,
+        "recall": 0.5031446540880503,
+        "f1": 0.48215321532153216,
+        "support": 53
       },
       "augmented_metrics": {
-        "precision": 0.6764705882352942,
-        "recall": 0.4339622641509434,
-        "f1": 0.5287356321839081,
-        "support": 53,
-        "top3_accuracy": 0.660377358490566
+        "precision": 0.5112360733767192,
+        "recall": 0.5031446540880503,
+        "f1": 0.5066479272361626,
+        "support": 53
       },
       "delta_metrics": {
-        "f1": -0.032012031367493754,
-        "precision": 0.12091503267973858,
-        "recall": -0.13207547169811318,
-        "top3_accuracy": -0.037735849056603765
+        "f1": 0.02449471191463043,
+        "precision": 0.04414172057930271,
+        "recall": 0.0
+      }
+    },
+    {
+      "sic_label": "manufacturing > electronic and other electrical equipment and components, except computer equipment > electric transmission and distribution equipment",
+      "train_real": 666,
+      "val_real": 83,
+      "test_real": 84,
+      "total_real": 833,
+      "synthetic_count": 250,
+      "augmented": true,
+      "size_group": "small",
+      "subgroup": "small / augmented",
+      "baseline_metrics": {
+        "precision": 0.3085155950700458,
+        "recall": 0.3849206349206349,
+        "f1": 0.34205926670015074,
+        "support": 84
+      },
+      "augmented_metrics": {
+        "precision": 0.38311969207408586,
+        "recall": 0.34920634920634924,
+        "f1": 0.3632626085762351,
+        "support": 84
+      },
+      "delta_metrics": {
+        "f1": 0.02120334187608436,
+        "precision": 0.07460409700404008,
+        "recall": -0.03571428571428564
       }
     },
     {
       "sic_label": "manufacturing > electronic and other electrical equipment and components, except computer equipment > electronic and other electrical equipment and components, except computer equipment",
-      "train_real": 1766,
-      "val_real": 220,
-      "test_real": 221,
-      "total_real": 2207,
-      "synthetic_count": 0,
-      "augmented": false,
-      "size_group": "large",
-      "subgroup": "large / not-augmented",
+      "train_real": 339,
+      "val_real": 42,
+      "test_real": 43,
+      "total_real": 424,
+      "synthetic_count": 250,
+      "augmented": true,
+      "size_group": "small",
+      "subgroup": "small / augmented",
       "baseline_metrics": {
-        "precision": 0.38738738738738737,
-        "recall": 0.3891402714932127,
-        "f1": 0.3882618510158013,
-        "support": 221,
-        "top3_accuracy": 0.6742081447963801
+        "precision": 0.1581217750257998,
+        "recall": 0.10077519379844962,
+        "f1": 0.11577060931899641,
+        "support": 43
       },
       "augmented_metrics": {
-        "precision": 0.3541666666666667,
-        "recall": 0.46153846153846156,
-        "f1": 0.400785854616896,
-        "support": 221,
-        "top3_accuracy": 0.6877828054298643
+        "precision": 0.21711366538952745,
+        "recall": 0.11627906976744186,
+        "f1": 0.1479780584258196,
+        "support": 43
       },
       "delta_metrics": {
-        "f1": 0.01252400360109468,
-        "precision": -0.03322072072072069,
-        "recall": 0.07239819004524889,
-        "top3_accuracy": 0.013574660633484115
+        "f1": 0.03220744910682319,
+        "precision": 0.05899189036372765,
+        "recall": 0.015503875968992234
       }
     },
     {
@@ -572,24 +544,21 @@
       "size_group": "large",
       "subgroup": "large / not-augmented",
       "baseline_metrics": {
-        "precision": 0.37362637362637363,
-        "recall": 0.4722222222222222,
-        "f1": 0.4171779141104295,
-        "support": 144,
-        "top3_accuracy": 0.6388888888888888
+        "precision": 0.404786180863382,
+        "recall": 0.513888888888889,
+        "f1": 0.4525551697982255,
+        "support": 144
       },
       "augmented_metrics": {
-        "precision": 0.4155844155844156,
-        "recall": 0.4444444444444444,
-        "f1": 0.42953020134228187,
-        "support": 144,
-        "top3_accuracy": 0.6597222222222222
+        "precision": 0.390910608021012,
+        "recall": 0.5092592592592592,
+        "f1": 0.44107604366699654,
+        "support": 144
       },
       "delta_metrics": {
-        "f1": 0.012352287231852388,
-        "precision": 0.04195804195804198,
-        "recall": -0.02777777777777779,
-        "top3_accuracy": 0.02083333333333337
+        "f1": -0.011479126131228978,
+        "precision": -0.013875572842369954,
+        "recall": -0.004629629629629761
       }
     },
     {
@@ -603,24 +572,49 @@
       "size_group": "small",
       "subgroup": "small / augmented",
       "baseline_metrics": {
-        "precision": 0.5,
-        "recall": 0.14285714285714285,
-        "f1": 0.22222222222222224,
-        "support": 7,
-        "top3_accuracy": 0.14285714285714285
+        "precision": 0.39999999999999997,
+        "recall": 0.047619047619047616,
+        "f1": 0.05555555555555555,
+        "support": 7
       },
       "augmented_metrics": {
-        "precision": 0.2,
-        "recall": 0.14285714285714285,
-        "f1": 0.16666666666666666,
-        "support": 7,
-        "top3_accuracy": 0.2857142857142857
+        "precision": 0.15873015873015872,
+        "recall": 0.09523809523809523,
+        "f1": 0.11428571428571428,
+        "support": 7
       },
       "delta_metrics": {
-        "f1": -0.05555555555555558,
-        "precision": -0.3,
-        "recall": 0.0,
-        "top3_accuracy": 0.14285714285714285
+        "f1": 0.05873015873015873,
+        "precision": -0.24126984126984125,
+        "recall": 0.047619047619047616
+      }
+    },
+    {
+      "sic_label": "manufacturing > electronic and other electrical equipment and components, except computer equipment > miscellaneous electrical machinery, equipment, and supplies",
+      "train_real": 760,
+      "val_real": 95,
+      "test_real": 95,
+      "total_real": 950,
+      "synthetic_count": 250,
+      "augmented": true,
+      "size_group": "small",
+      "subgroup": "small / augmented",
+      "baseline_metrics": {
+        "precision": 0.2896788333893725,
+        "recall": 0.18596491228070175,
+        "f1": 0.22557831700283862,
+        "support": 95
+      },
+      "augmented_metrics": {
+        "precision": 0.2967179025446438,
+        "recall": 0.24561403508771928,
+        "f1": 0.25109865360991873,
+        "support": 95
+      },
+      "delta_metrics": {
+        "f1": 0.025520336607080113,
+        "precision": 0.007039069155271305,
+        "recall": 0.059649122807017535
       }
     },
     {
@@ -634,24 +628,21 @@
       "size_group": "small",
       "subgroup": "small / augmented",
       "baseline_metrics": {
-        "precision": 0.3958333333333333,
-        "recall": 0.2753623188405797,
-        "f1": 0.32478632478632474,
-        "support": 69,
-        "top3_accuracy": 0.5652173913043478
+        "precision": 0.5143356643356644,
+        "recall": 0.37198067632850246,
+        "f1": 0.43079485588503835,
+        "support": 69
       },
       "augmented_metrics": {
-        "precision": 0.3924050632911392,
-        "recall": 0.4492753623188406,
-        "f1": 0.4189189189189189,
-        "support": 69,
-        "top3_accuracy": 0.6956521739130435
+        "precision": 0.5068483577917541,
+        "recall": 0.3768115942028985,
+        "f1": 0.43137724091649887,
+        "support": 69
       },
       "delta_metrics": {
-        "f1": 0.09413259413259417,
-        "precision": -0.0034282700421940926,
-        "recall": 0.17391304347826086,
-        "top3_accuracy": 0.13043478260869568
+        "f1": 0.0005823850314605195,
+        "precision": -0.007487306543910277,
+        "recall": 0.004830917874396046
       }
     },
     {
@@ -665,24 +656,21 @@
       "size_group": "large",
       "subgroup": "large / not-augmented",
       "baseline_metrics": {
-        "precision": 0.4526627218934911,
-        "recall": 0.3943298969072165,
-        "f1": 0.42148760330578516,
-        "support": 388,
-        "top3_accuracy": 0.6804123711340206
+        "precision": 0.4548285169177504,
+        "recall": 0.3994845360824743,
+        "f1": 0.42534933484221676,
+        "support": 388
       },
       "augmented_metrics": {
-        "precision": 0.4257142857142857,
-        "recall": 0.38402061855670105,
-        "f1": 0.40379403794037944,
-        "support": 388,
-        "top3_accuracy": 0.711340206185567
+        "precision": 0.3919230542846537,
+        "recall": 0.49226804123711343,
+        "f1": 0.4334455706038857,
+        "support": 388
       },
       "delta_metrics": {
-        "f1": -0.017693565365405728,
-        "precision": -0.026948436179205393,
-        "recall": -0.010309278350515427,
-        "top3_accuracy": 0.030927835051546393
+        "f1": 0.008096235761668957,
+        "precision": -0.06290546263309671,
+        "recall": 0.09278350515463912
       }
     },
     {
@@ -696,24 +684,21 @@
       "size_group": "small",
       "subgroup": "small / augmented",
       "baseline_metrics": {
-        "precision": 0.5454545454545454,
-        "recall": 0.20224719101123595,
-        "f1": 0.2950819672131147,
-        "support": 89,
-        "top3_accuracy": 0.39325842696629215
+        "precision": 0.41744881527490224,
+        "recall": 0.3295880149812734,
+        "f1": 0.36507103997897516,
+        "support": 89
       },
       "augmented_metrics": {
-        "precision": 0.39473684210526316,
-        "recall": 0.33707865168539325,
-        "f1": 0.36363636363636365,
-        "support": 89,
-        "top3_accuracy": 0.6179775280898876
+        "precision": 0.4536535755381778,
+        "recall": 0.36704119850187267,
+        "f1": 0.39979114452798664,
+        "support": 89
       },
       "delta_metrics": {
-        "f1": 0.06855439642324895,
-        "precision": -0.15071770334928225,
-        "recall": 0.1348314606741573,
-        "top3_accuracy": 0.22471910112359544
+        "f1": 0.03472010454901148,
+        "precision": 0.03620476026327557,
+        "recall": 0.03745318352059929
       }
     },
     {
@@ -727,117 +712,77 @@
       "size_group": "large",
       "subgroup": "large / not-augmented",
       "baseline_metrics": {
-        "precision": 0.4072948328267477,
-        "recall": 0.35733333333333334,
-        "f1": 0.3806818181818182,
-        "support": 375,
-        "top3_accuracy": 0.7173333333333334
+        "precision": 0.42373501162031135,
+        "recall": 0.3751111111111111,
+        "f1": 0.39524700466020235,
+        "support": 375
       },
       "augmented_metrics": {
-        "precision": 0.38663484486873506,
-        "recall": 0.432,
-        "f1": 0.4080604534005038,
-        "support": 375,
-        "top3_accuracy": 0.7706666666666667
+        "precision": 0.41128293440016145,
+        "recall": 0.3742222222222222,
+        "f1": 0.3918288556837808,
+        "support": 375
       },
       "delta_metrics": {
-        "f1": 0.02737863521868561,
-        "precision": -0.02065998795801266,
-        "recall": 0.07466666666666666,
-        "top3_accuracy": 0.053333333333333344
+        "f1": -0.0034181489764215645,
+        "precision": -0.012452077220149904,
+        "recall": -0.000888888888888939
       }
     },
     {
-      "sic_label": "manufacturing > food and kindred products > canned, frozen, and preserved fruits, vegetables, and food specialties",
-      "train_real": 763,
-      "val_real": 95,
-      "test_real": 96,
-      "total_real": 954,
-      "synthetic_count": 0,
-      "augmented": false,
+      "sic_label": "manufacturing > food and kindred products > fats and oils",
+      "train_real": 234,
+      "val_real": 29,
+      "test_real": 30,
+      "total_real": 293,
+      "synthetic_count": 250,
+      "augmented": true,
       "size_group": "small",
-      "subgroup": "small / not-augmented",
+      "subgroup": "small / augmented",
       "baseline_metrics": {
-        "precision": 0.6607142857142857,
-        "recall": 0.3854166666666667,
-        "f1": 0.4868421052631579,
-        "support": 96,
-        "top3_accuracy": 0.8541666666666666
+        "precision": 0.6380876068376068,
+        "recall": 0.5777777777777778,
+        "f1": 0.6042128918473004,
+        "support": 30
       },
       "augmented_metrics": {
-        "precision": 0.6527777777777778,
-        "recall": 0.4895833333333333,
-        "f1": 0.5595238095238094,
-        "support": 96,
-        "top3_accuracy": 0.84375
+        "precision": 0.7159090909090908,
+        "recall": 0.6,
+        "f1": 0.6500474833808166,
+        "support": 30
       },
       "delta_metrics": {
-        "f1": 0.07268170426065151,
-        "precision": -0.007936507936507908,
-        "recall": 0.10416666666666663,
-        "top3_accuracy": -0.01041666666666663
-      }
-    },
-    {
-      "sic_label": "manufacturing > food and kindred products > dairy products",
-      "train_real": 725,
-      "val_real": 90,
-      "test_real": 91,
-      "total_real": 906,
-      "synthetic_count": 0,
-      "augmented": false,
-      "size_group": "small",
-      "subgroup": "small / not-augmented",
-      "baseline_metrics": {
-        "precision": 0.8588235294117647,
-        "recall": 0.8021978021978022,
-        "f1": 0.8295454545454546,
-        "support": 91,
-        "top3_accuracy": 0.9010989010989011
-      },
-      "augmented_metrics": {
-        "precision": 0.7425742574257426,
-        "recall": 0.8241758241758241,
-        "f1": 0.78125,
-        "support": 91,
-        "top3_accuracy": 0.9010989010989011
-      },
-      "delta_metrics": {
-        "f1": -0.048295454545454586,
-        "precision": -0.11624927198602208,
-        "recall": 0.0219780219780219,
-        "top3_accuracy": 0.0
+        "f1": 0.04583459153351621,
+        "precision": 0.07782148407148404,
+        "recall": 0.022222222222222143
       }
     },
     {
       "sic_label": "manufacturing > food and kindred products > food and kindred products",
-      "train_real": 4387,
-      "val_real": 548,
-      "test_real": 549,
-      "total_real": 5484,
+      "train_real": 5641,
+      "val_real": 705,
+      "test_real": 705,
+      "total_real": 7051,
       "synthetic_count": 0,
       "augmented": false,
       "size_group": "large",
       "subgroup": "large / not-augmented",
       "baseline_metrics": {
-        "precision": 0.700162074554295,
-        "recall": 0.7868852459016393,
-        "f1": 0.7409948542024014,
-        "support": 549,
-        "top3_accuracy": 0.9162112932604736
+        "precision": 0.7881504300506905,
+        "recall": 0.7768321513002364,
+        "f1": 0.7821910155864643,
+        "support": 705
       },
       "augmented_metrics": {
-        "precision": 0.7250859106529209,
-        "recall": 0.7686703096539163,
-        "f1": 0.746242263483643,
-        "support": 549,
-        "top3_accuracy": 0.8925318761384335
+        "precision": 0.7751032317088248,
+        "recall": 0.7966903073286052,
+        "f1": 0.7857261686037962,
+        "support": 705
       },
       "delta_metrics": {
-        "f1": 0.005247409281241566,
-        "precision": 0.024923836098625918,
-        "recall": -0.01821493624772308,
-        "top3_accuracy": -0.023679417122040025
+        "f1": 0.0035351530173318713,
+        "precision": -0.01304719834186574,
+        "recall": 0.019858156028368823
       }
     },
     {
@@ -846,29 +791,26 @@
       "val_real": 91,
       "test_real": 92,
       "total_real": 914,
-      "synthetic_count": 0,
-      "augmented": false,
+      "synthetic_count": 250,
+      "augmented": true,
       "size_group": "small",
-      "subgroup": "small / not-augmented",
+      "subgroup": "small / augmented",
       "baseline_metrics": {
-        "precision": 0.7384615384615385,
-        "recall": 0.5217391304347826,
-        "f1": 0.6114649681528661,
-        "support": 92,
-        "top3_accuracy": 0.6956521739130435
+        "precision": 0.5403158194776064,
+        "recall": 0.6594202898550724,
+        "f1": 0.5827802165642376,
+        "support": 92
       },
       "augmented_metrics": {
-        "precision": 0.7222222222222222,
-        "recall": 0.5652173913043478,
-        "f1": 0.6341463414634146,
-        "support": 92,
-        "top3_accuracy": 0.7065217391304348
+        "precision": 0.5853894836623174,
+        "recall": 0.7028985507246377,
+        "f1": 0.6375043803387891,
+        "support": 92
       },
       "delta_metrics": {
-        "f1": 0.022681373310548536,
-        "precision": -0.016239316239316293,
-        "recall": 0.04347826086956519,
-        "top3_accuracy": 0.010869565217391353
+        "f1": 0.05472416377455147,
+        "precision": 0.045073664184710927,
+        "recall": 0.0434782608695653
       }
     },
     {
@@ -882,24 +824,21 @@
       "size_group": "small",
       "subgroup": "small / augmented",
       "baseline_metrics": {
-        "precision": 0.25,
-        "recall": 0.022222222222222223,
-        "f1": 0.04081632653061225,
-        "support": 45,
-        "top3_accuracy": 0.37777777777777777
+        "precision": 0.41050061050061054,
+        "recall": 0.14074074074074075,
+        "f1": 0.17789514866979658,
+        "support": 45
       },
       "augmented_metrics": {
-        "precision": 0.21621621621621623,
-        "recall": 0.17777777777777778,
-        "f1": 0.1951219512195122,
-        "support": 45,
-        "top3_accuracy": 0.5333333333333333
+        "precision": 0.24783216783216785,
+        "recall": 0.08888888888888889,
+        "f1": 0.1273399014778325,
+        "support": 45
       },
       "delta_metrics": {
-        "f1": 0.15430562468889997,
-        "precision": -0.03378378378378377,
-        "recall": 0.15555555555555556,
-        "top3_accuracy": 0.15555555555555556
+        "f1": -0.05055524719196408,
+        "precision": -0.1626684426684427,
+        "recall": -0.05185185185185186
       }
     },
     {
@@ -908,122 +847,82 @@
       "val_real": 54,
       "test_real": 54,
       "total_real": 539,
-      "synthetic_count": 0,
-      "augmented": false,
-      "size_group": "small",
-      "subgroup": "small / not-augmented",
-      "baseline_metrics": {
-        "precision": 0.6744186046511628,
-        "recall": 0.5370370370370371,
-        "f1": 0.597938144329897,
-        "support": 54,
-        "top3_accuracy": 0.6481481481481481
-      },
-      "augmented_metrics": {
-        "precision": 0.6666666666666666,
-        "recall": 0.48148148148148145,
-        "f1": 0.5591397849462365,
-        "support": 54,
-        "top3_accuracy": 0.6481481481481481
-      },
-      "delta_metrics": {
-        "f1": -0.0387983593836605,
-        "precision": -0.007751937984496138,
-        "recall": -0.055555555555555636,
-        "top3_accuracy": 0.0
-      }
-    },
-    {
-      "sic_label": "manufacturing > industrial and commercial machinery and computer equipment > industrial and commercial machinery and computer equipment",
-      "train_real": 6422,
-      "val_real": 802,
-      "test_real": 803,
-      "total_real": 8027,
-      "synthetic_count": 0,
-      "augmented": false,
-      "size_group": "large",
-      "subgroup": "large / not-augmented",
-      "baseline_metrics": {
-        "precision": 0.427022518765638,
-        "recall": 0.6376089663760897,
-        "f1": 0.5114885114885116,
-        "support": 803,
-        "top3_accuracy": 0.821917808219178
-      },
-      "augmented_metrics": {
-        "precision": 0.471,
-        "recall": 0.5865504358655044,
-        "f1": 0.5224625623960066,
-        "support": 803,
-        "top3_accuracy": 0.8268991282689913
-      },
-      "delta_metrics": {
-        "f1": 0.010974050907495037,
-        "precision": 0.04397748123436196,
-        "recall": -0.05105853051058529,
-        "top3_accuracy": 0.00498132004981322
-      }
-    },
-    {
-      "sic_label": "manufacturing > industrial and commercial machinery and computer equipment > refrigeration and service industry machinery",
-      "train_real": 153,
-      "val_real": 19,
-      "test_real": 19,
-      "total_real": 191,
       "synthetic_count": 250,
       "augmented": true,
       "size_group": "small",
       "subgroup": "small / augmented",
       "baseline_metrics": {
-        "precision": 1.0,
-        "recall": 0.05263157894736842,
-        "f1": 0.1,
-        "support": 19,
-        "top3_accuracy": 0.15789473684210525
+        "precision": 0.5222716746272978,
+        "recall": 0.4876543209876543,
+        "f1": 0.5036664831531698,
+        "support": 54
       },
       "augmented_metrics": {
-        "precision": 0.3333333333333333,
-        "recall": 0.3157894736842105,
-        "f1": 0.3243243243243243,
-        "support": 19,
-        "top3_accuracy": 0.5263157894736842
+        "precision": 0.47411862990810355,
+        "recall": 0.4753086419753087,
+        "f1": 0.46741452991453,
+        "support": 54
       },
       "delta_metrics": {
-        "f1": 0.22432432432432428,
-        "precision": -0.6666666666666667,
-        "recall": 0.2631578947368421,
-        "top3_accuracy": 0.3684210526315789
+        "f1": -0.03625195323863978,
+        "precision": -0.04815304471919429,
+        "recall": -0.012345679012345623
       }
     },
     {
-      "sic_label": "manufacturing > leather and leather products > leather and leather products",
-      "train_real": 178,
-      "val_real": 22,
-      "test_real": 23,
-      "total_real": 223,
+      "sic_label": "manufacturing > industrial and commercial machinery and computer equipment > industrial and commercial machinery and computer equipment",
+      "train_real": 5838,
+      "val_real": 730,
+      "test_real": 730,
+      "total_real": 7298,
       "synthetic_count": 0,
       "augmented": false,
-      "size_group": "small",
-      "subgroup": "small / not-augmented",
+      "size_group": "large",
+      "subgroup": "large / not-augmented",
       "baseline_metrics": {
-        "precision": 0.7142857142857143,
-        "recall": 0.43478260869565216,
-        "f1": 0.5405405405405405,
-        "support": 23,
-        "top3_accuracy": 0.5652173913043478
+        "precision": 0.5184481110810458,
+        "recall": 0.536986301369863,
+        "f1": 0.525493858631857,
+        "support": 730
       },
       "augmented_metrics": {
-        "precision": 1.0,
-        "recall": 0.4782608695652174,
-        "f1": 0.6470588235294118,
-        "support": 23,
-        "top3_accuracy": 0.6521739130434783
+        "precision": 0.48121250090675466,
+        "recall": 0.5684931506849316,
+        "f1": 0.5166910966574579,
+        "support": 730
       },
       "delta_metrics": {
-        "f1": 0.10651828298887134,
-        "precision": 0.2857142857142857,
-        "recall": 0.043478260869565244,
-        "top3_accuracy": 0.08695652173913049
+        "f1": -0.00880276197439911,
+        "precision": -0.03723561017429117,
+        "recall": 0.03150684931506853
+      }
+    },
+    {
+      "sic_label": "manufacturing > industrial and commercial machinery and computer equipment > metalworking machinery and equipment",
+      "train_real": 736,
+      "val_real": 92,
+      "test_real": 92,
+      "total_real": 920,
+      "synthetic_count": 250,
+      "augmented": true,
+      "size_group": "small",
+      "subgroup": "small / augmented",
+      "baseline_metrics": {
+        "precision": 0.3211361737677527,
+        "recall": 0.2318840579710145,
+        "f1": 0.26833406326322057,
+        "support": 92
+      },
+      "augmented_metrics": {
+        "precision": 0.3177534842091804,
+        "recall": 0.25,
+        "f1": 0.2742732270596047,
+        "support": 92
+      },
+      "delta_metrics": {
+        "f1": 0.00593916379638415,
+        "precision": -0.003382689558572294,
+        "recall": 0.018115942028985504
       }
     },
     {
@@ -1037,55 +936,77 @@
       "size_group": "small",
       "subgroup": "small / augmented",
       "baseline_metrics": {
-        "precision": 0.8333333333333334,
-        "recall": 0.38461538461538464,
-        "f1": 0.5263157894736842,
-        "support": 13,
-        "top3_accuracy": 0.5384615384615384
+        "precision": 0.08333333333333333,
+        "recall": 0.025641025641025644,
+        "f1": 0.0392156862745098,
+        "support": 13
       },
       "augmented_metrics": {
-        "precision": 0.7272727272727273,
-        "recall": 0.6153846153846154,
-        "f1": 0.6666666666666667,
-        "support": 13,
-        "top3_accuracy": 0.7692307692307693
+        "precision": 0.5238095238095238,
+        "recall": 0.2820512820512821,
+        "f1": 0.3603864734299517,
+        "support": 13
       },
       "delta_metrics": {
-        "f1": 0.14035087719298256,
-        "precision": -0.10606060606060608,
-        "recall": 0.23076923076923078,
-        "top3_accuracy": 0.23076923076923084
+        "f1": 0.3211707871554419,
+        "precision": 0.4404761904761905,
+        "recall": 0.25641025641025644
+      }
+    },
+    {
+      "sic_label": "manufacturing > lumber and wood products, except furniture > miscellaneous wood products",
+      "train_real": 198,
+      "val_real": 25,
+      "test_real": 25,
+      "total_real": 248,
+      "synthetic_count": 250,
+      "augmented": true,
+      "size_group": "small",
+      "subgroup": "small / augmented",
+      "baseline_metrics": {
+        "precision": 0.7229437229437229,
+        "recall": 0.16,
+        "f1": 0.24614197530864199,
+        "support": 25
+      },
+      "augmented_metrics": {
+        "precision": 0.6296296296296297,
+        "recall": 0.17333333333333334,
+        "f1": 0.225129516689619,
+        "support": 25
+      },
+      "delta_metrics": {
+        "f1": -0.021012458619022983,
+        "precision": -0.09331409331409324,
+        "recall": 0.013333333333333336
       }
     },
     {
       "sic_label": "manufacturing > manufacturing > manufacturing",
-      "train_real": 2876,
-      "val_real": 359,
-      "test_real": 360,
-      "total_real": 3595,
+      "train_real": 4306,
+      "val_real": 538,
+      "test_real": 539,
+      "total_real": 5383,
       "synthetic_count": 0,
       "augmented": false,
       "size_group": "large",
       "subgroup": "large / not-augmented",
       "baseline_metrics": {
-        "precision": 0.5575447570332481,
-        "recall": 0.6055555555555555,
-        "f1": 0.5805592543275632,
-        "support": 360,
-        "top3_accuracy": 0.7555555555555555
+        "precision": 0.5772272142583748,
+        "recall": 0.6406926406926406,
+        "f1": 0.6058014399883798,
+        "support": 539
       },
       "augmented_metrics": {
-        "precision": 0.6112676056338028,
-        "recall": 0.6027777777777777,
-        "f1": 0.606993006993007,
-        "support": 360,
-        "top3_accuracy": 0.7388888888888889
+        "precision": 0.5928447956895717,
+        "recall": 0.6079158936301794,
+        "f1": 0.5987768239949994,
+        "support": 539
       },
       "delta_metrics": {
-        "f1": 0.026433752665443788,
-        "precision": 0.05372284860055465,
-        "recall": -0.002777777777777768,
-        "top3_accuracy": -0.016666666666666607
+        "f1": -0.007024615993380334,
+        "precision": 0.015617581431196959,
+        "recall": -0.03277674706246125
       }
     },
     {
@@ -1099,55 +1020,77 @@
       "size_group": "small",
       "subgroup": "small / augmented",
       "baseline_metrics": {
-        "precision": 0.22727272727272727,
-        "recall": 0.11627906976744186,
-        "f1": 0.15384615384615383,
-        "support": 43,
-        "top3_accuracy": 0.46511627906976744
+        "precision": 0.2624591503267974,
+        "recall": 0.2558139534883721,
+        "f1": 0.25713252676957304,
+        "support": 43
       },
       "augmented_metrics": {
-        "precision": 0.2765957446808511,
-        "recall": 0.3023255813953488,
-        "f1": 0.2888888888888889,
-        "support": 43,
-        "top3_accuracy": 0.5581395348837209
+        "precision": 0.39395711500974656,
+        "recall": 0.13953488372093023,
+        "f1": 0.19902670609696682,
+        "support": 43
       },
       "delta_metrics": {
-        "f1": 0.1350427350427351,
-        "precision": 0.04932301740812381,
-        "recall": 0.18604651162790697,
-        "top3_accuracy": 0.09302325581395349
+        "f1": -0.05810582067260622,
+        "precision": 0.13149796468294916,
+        "recall": -0.11627906976744187
       }
     },
     {
       "sic_label": "manufacturing > measuring, analyzing, and controlling instruments; photographic, medical and optical goods; watches and clocks > measuring, analyzing, and controlling instruments; photographic, medical and optical goods; watches and clocks",
-      "train_real": 1494,
-      "val_real": 186,
-      "test_real": 187,
-      "total_real": 1867,
-      "synthetic_count": 0,
-      "augmented": false,
-      "size_group": "large",
-      "subgroup": "large / not-augmented",
+      "train_real": 835,
+      "val_real": 104,
+      "test_real": 105,
+      "total_real": 1044,
+      "synthetic_count": 250,
+      "augmented": true,
+      "size_group": "small",
+      "subgroup": "small / augmented",
       "baseline_metrics": {
-        "precision": 0.36466165413533835,
-        "recall": 0.5187165775401069,
-        "f1": 0.4282560706401766,
-        "support": 187,
-        "top3_accuracy": 0.6631016042780749
+        "precision": 0.5035960443512136,
+        "recall": 0.5682539682539683,
+        "f1": 0.5301882613947225,
+        "support": 105
       },
       "augmented_metrics": {
-        "precision": 0.3356164383561644,
-        "recall": 0.5240641711229946,
-        "f1": 0.4091858037578288,
-        "support": 187,
-        "top3_accuracy": 0.6631016042780749
+        "precision": 0.47850213246926243,
+        "recall": 0.6222222222222222,
+        "f1": 0.5409018109149675,
+        "support": 105
       },
       "delta_metrics": {
-        "f1": -0.01907026688234781,
-        "precision": -0.02904521577917396,
-        "recall": 0.005347593582887722,
-        "top3_accuracy": 0.0
+        "f1": 0.010713549520244947,
+        "precision": -0.025093911881951203,
+        "recall": 0.05396825396825389
+      }
+    },
+    {
+      "sic_label": "manufacturing > measuring, analyzing, and controlling instruments; photographic, medical and optical goods; watches and clocks > search, detection, navigation, guidance, aeronautical, and nautical systems, instruments, and equipment",
+      "train_real": 622,
+      "val_real": 77,
+      "test_real": 78,
+      "total_real": 777,
+      "synthetic_count": 250,
+      "augmented": true,
+      "size_group": "small",
+      "subgroup": "small / augmented",
+      "baseline_metrics": {
+        "precision": 0.3008935508935509,
+        "recall": 0.3461538461538462,
+        "f1": 0.3207923268164232,
+        "support": 78
+      },
+      "augmented_metrics": {
+        "precision": 0.2896557271557272,
+        "recall": 0.3547008547008547,
+        "f1": 0.3163071613459879,
+        "support": 78
+      },
+      "delta_metrics": {
+        "f1": -0.004485165470435315,
+        "precision": -0.011237823737823727,
+        "recall": 0.008547008547008517
       }
     },
     {
@@ -1161,148 +1104,77 @@
       "size_group": "small",
       "subgroup": "small / augmented",
       "baseline_metrics": {
-        "precision": 0.43478260869565216,
-        "recall": 0.37037037037037035,
-        "f1": 0.39999999999999997,
-        "support": 27,
-        "top3_accuracy": 0.5185185185185185
+        "precision": 0.5396825396825397,
+        "recall": 0.40740740740740744,
+        "f1": 0.4642434988179669,
+        "support": 27
       },
       "augmented_metrics": {
-        "precision": 0.47619047619047616,
-        "recall": 0.37037037037037035,
-        "f1": 0.4166666666666667,
-        "support": 27,
-        "top3_accuracy": 0.48148148148148145
+        "precision": 0.5193834900731452,
+        "recall": 0.4567901234567901,
+        "f1": 0.4831017513388334,
+        "support": 27
       },
       "delta_metrics": {
-        "f1": 0.01666666666666672,
-        "precision": 0.041407867494824,
-        "recall": 0.0,
-        "top3_accuracy": -0.037037037037037035
+        "f1": 0.01885825252086648,
+        "precision": -0.020299049609394437,
+        "recall": 0.04938271604938266
       }
     },
     {
       "sic_label": "manufacturing > miscellaneous manufacturing industries > miscellaneous manufacturing industries",
-      "train_real": 908,
-      "val_real": 113,
-      "test_real": 114,
-      "total_real": 1135,
+      "train_real": 915,
+      "val_real": 114,
+      "test_real": 115,
+      "total_real": 1144,
       "synthetic_count": 250,
       "augmented": true,
       "size_group": "small",
       "subgroup": "small / augmented",
       "baseline_metrics": {
-        "precision": 0.4098360655737705,
-        "recall": 0.21929824561403508,
-        "f1": 0.2857142857142857,
-        "support": 114,
-        "top3_accuracy": 0.30701754385964913
+        "precision": 0.3016734577781368,
+        "recall": 0.22028985507246376,
+        "f1": 0.2523038462359395,
+        "support": 115
       },
       "augmented_metrics": {
-        "precision": 0.3181818181818182,
-        "recall": 0.24561403508771928,
-        "f1": 0.2772277227722772,
-        "support": 114,
-        "top3_accuracy": 0.42105263157894735
+        "precision": 0.2847874537943031,
+        "recall": 0.21159420289855072,
+        "f1": 0.24045069088505308,
+        "support": 115
       },
       "delta_metrics": {
-        "f1": -0.008486562942008502,
-        "precision": -0.09165424739195233,
-        "recall": 0.02631578947368421,
-        "top3_accuracy": 0.11403508771929821
+        "f1": -0.011853155350886407,
+        "precision": -0.01688600398383372,
+        "recall": -0.008695652173913049
       }
     },
     {
-      "sic_label": "manufacturing > paper and allied products > converted paper and paperboard products, except",
-      "train_real": 861,
-      "val_real": 107,
-      "test_real": 108,
-      "total_real": 1076,
-      "synthetic_count": 250,
-      "augmented": true,
-      "size_group": "small",
-      "subgroup": "small / augmented",
-      "baseline_metrics": {
-        "precision": 0.3113207547169811,
-        "recall": 0.3055555555555556,
-        "f1": 0.308411214953271,
-        "support": 108,
-        "top3_accuracy": 0.6944444444444444
-      },
-      "augmented_metrics": {
-        "precision": 0.3007518796992481,
-        "recall": 0.37037037037037035,
-        "f1": 0.33195020746887965,
-        "support": 108,
-        "top3_accuracy": 0.7407407407407407
-      },
-      "delta_metrics": {
-        "f1": 0.023538992515608648,
-        "precision": -0.010568875017733015,
-        "recall": 0.06481481481481477,
-        "top3_accuracy": 0.04629629629629628
-      }
-    },
-    {
-      "sic_label": "manufacturing > paper and allied products > paper mills",
-      "train_real": 259,
-      "val_real": 32,
-      "test_real": 33,
-      "total_real": 324,
-      "synthetic_count": 250,
-      "augmented": true,
-      "size_group": "small",
-      "subgroup": "small / augmented",
-      "baseline_metrics": {
-        "precision": 0.38461538461538464,
-        "recall": 0.45454545454545453,
-        "f1": 0.41666666666666663,
-        "support": 33,
-        "top3_accuracy": 0.6666666666666666
-      },
-      "augmented_metrics": {
-        "precision": 0.2631578947368421,
-        "recall": 0.15151515151515152,
-        "f1": 0.19230769230769232,
-        "support": 33,
-        "top3_accuracy": 0.696969696969697
-      },
-      "delta_metrics": {
-        "f1": -0.2243589743589743,
-        "precision": -0.12145748987854255,
-        "recall": -0.303030303030303,
-        "top3_accuracy": 0.030303030303030387
-      }
-    },
-    {
-      "sic_label": "manufacturing > paper and allied products > paperboard containers and boxes",
-      "train_real": 782,
-      "val_real": 98,
-      "test_real": 98,
-      "total_real": 978,
+      "sic_label": "manufacturing > paper and allied products > paper and allied products",
+      "train_real": 1950,
+      "val_real": 244,
+      "test_real": 244,
+      "total_real": 2438,
       "synthetic_count": 0,
       "augmented": false,
-      "size_group": "small",
-      "subgroup": "small / not-augmented",
+      "size_group": "large",
+      "subgroup": "large / not-augmented",
       "baseline_metrics": {
-        "precision": 0.620253164556962,
-        "recall": 0.5,
-        "f1": 0.5536723163841808,
-        "support": 98,
-        "top3_accuracy": 0.7959183673469388
+        "precision": 0.5746100091629792,
+        "recall": 0.6530054644808744,
+        "f1": 0.6106402726121036,
+        "support": 244
       },
       "augmented_metrics": {
-        "precision": 0.5086206896551724,
-        "recall": 0.6020408163265306,
-        "f1": 0.5514018691588785,
-        "support": 98,
-        "top3_accuracy": 0.826530612244898
+        "precision": 0.6030174178048863,
+        "recall": 0.662568306010929,
+        "f1": 0.6291878974473503,
+        "support": 244
       },
       "delta_metrics": {
-        "f1": -0.002270447225302341,
-        "precision": -0.11163247490178962,
-        "recall": 0.10204081632653061,
-        "top3_accuracy": 0.030612244897959218
+        "f1": 0.018547624835246634,
+        "precision": 0.02840740864190705,
+        "recall": 0.0095628415300546
       }
     },
     {
@@ -1316,86 +1188,77 @@
       "size_group": "small",
       "subgroup": "small / augmented",
       "baseline_metrics": {
-        "precision": 0.4444444444444444,
-        "recall": 0.16666666666666666,
-        "f1": 0.24242424242424243,
-        "support": 24,
-        "top3_accuracy": 0.4583333333333333
+        "precision": 0.45578312296578555,
+        "recall": 0.38888888888888884,
+        "f1": 0.416282851200605,
+        "support": 24
       },
       "augmented_metrics": {
-        "precision": 0.375,
-        "recall": 0.25,
-        "f1": 0.3,
-        "support": 24,
-        "top3_accuracy": 0.4166666666666667
+        "precision": 0.5390826873385013,
+        "recall": 0.4444444444444445,
+        "f1": 0.45411829740187953,
+        "support": 24
       },
       "delta_metrics": {
-        "f1": 0.05757575757575756,
-        "precision": -0.06944444444444442,
-        "recall": 0.08333333333333334,
-        "top3_accuracy": -0.04166666666666663
+        "f1": 0.03783544620127455,
+        "precision": 0.08329956437271574,
+        "recall": 0.055555555555555636
       }
     },
     {
-      "sic_label": "manufacturing > primary metal industries > primary metal industries",
-      "train_real": 1082,
-      "val_real": 135,
-      "test_real": 135,
-      "total_real": 1352,
-      "synthetic_count": 0,
-      "augmented": false,
-      "size_group": "large",
-      "subgroup": "large / not-augmented",
-      "baseline_metrics": {
-        "precision": 0.5818181818181818,
-        "recall": 0.4740740740740741,
-        "f1": 0.5224489795918367,
-        "support": 135,
-        "top3_accuracy": 0.6666666666666666
-      },
-      "augmented_metrics": {
-        "precision": 0.5510204081632653,
-        "recall": 0.4,
-        "f1": 0.463519313304721,
-        "support": 135,
-        "top3_accuracy": 0.5259259259259259
-      },
-      "delta_metrics": {
-        "f1": -0.058929666287115656,
-        "precision": -0.030797773654916538,
-        "recall": -0.07407407407407407,
-        "top3_accuracy": -0.14074074074074072
-      }
-    },
-    {
-      "sic_label": "manufacturing > primary metal industries > primary smelting and refining of nonferrous",
-      "train_real": 284,
-      "val_real": 35,
-      "test_real": 36,
-      "total_real": 355,
+      "sic_label": "manufacturing > petroleum refining and related industries > petroleum refining",
+      "train_real": 181,
+      "val_real": 22,
+      "test_real": 23,
+      "total_real": 226,
       "synthetic_count": 250,
       "augmented": true,
       "size_group": "small",
       "subgroup": "small / augmented",
       "baseline_metrics": {
-        "precision": 0.3548387096774194,
-        "recall": 0.3055555555555556,
-        "f1": 0.3283582089552239,
-        "support": 36,
-        "top3_accuracy": 0.5555555555555556
+        "precision": 0.047619047619047616,
+        "recall": 0.014492753623188406,
+        "f1": 0.022222222222222223,
+        "support": 23
       },
       "augmented_metrics": {
-        "precision": 0.48,
-        "recall": 0.3333333333333333,
-        "f1": 0.39344262295081966,
-        "support": 36,
-        "top3_accuracy": 0.5
+        "precision": 0.4166666666666667,
+        "recall": 0.014492753623188406,
+        "f1": 0.02469135802469136,
+        "support": 23
       },
       "delta_metrics": {
-        "f1": 0.06508441399559578,
-        "precision": 0.1251612903225806,
-        "recall": 0.027777777777777735,
-        "top3_accuracy": -0.05555555555555558
+        "f1": 0.002469135802469137,
+        "precision": 0.36904761904761907,
+        "recall": 0.0
+      }
+    },
+    {
+      "sic_label": "manufacturing > primary metal industries > primary metal industries",
+      "train_real": 1366,
+      "val_real": 170,
+      "test_real": 171,
+      "total_real": 1707,
+      "synthetic_count": 0,
+      "augmented": false,
+      "size_group": "large",
+      "subgroup": "large / not-augmented",
+      "baseline_metrics": {
+        "precision": 0.5212314975637499,
+        "recall": 0.6042884990253411,
+        "f1": 0.5588215627180545,
+        "support": 171
+      },
+      "augmented_metrics": {
+        "precision": 0.5877500723775851,
+        "recall": 0.5750487329434698,
+        "f1": 0.5808061357674307,
+        "support": 171
+      },
+      "delta_metrics": {
+        "f1": 0.021984573049376177,
+        "precision": 0.06651857481383527,
+        "recall": -0.029239766081871288
       }
     },
     {
@@ -1409,24 +1272,21 @@
       "size_group": "small",
       "subgroup": "small / augmented",
       "baseline_metrics": {
-        "precision": 0.4262295081967213,
-        "recall": 0.3058823529411765,
-        "f1": 0.3561643835616438,
-        "support": 85,
-        "top3_accuracy": 0.49411764705882355
+        "precision": 0.41675184066870047,
+        "recall": 0.49411764705882355,
+        "f1": 0.45177993970709274,
+        "support": 85
       },
       "augmented_metrics": {
-        "precision": 0.4393939393939394,
-        "recall": 0.3411764705882353,
-        "f1": 0.3841059602649007,
-        "support": 85,
-        "top3_accuracy": 0.4823529411764706
+        "precision": 0.44720014615876497,
+        "recall": 0.44313725490196076,
+        "f1": 0.44499506733659117,
+        "support": 85
       },
       "delta_metrics": {
-        "f1": 0.027941576703256865,
-        "precision": 0.013164431197218107,
-        "recall": 0.03529411764705881,
-        "top3_accuracy": -0.011764705882352955
+        "f1": -0.006784872370501571,
+        "precision": 0.030448305490064498,
+        "recall": -0.050980392156862786
       }
     },
     {
@@ -1440,55 +1300,77 @@
       "size_group": "large",
       "subgroup": "large / not-augmented",
       "baseline_metrics": {
-        "precision": 0.6088888888888889,
-        "recall": 0.43217665615141954,
-        "f1": 0.5055350553505534,
-        "support": 317,
-        "top3_accuracy": 0.6876971608832808
+        "precision": 0.6024541057957117,
+        "recall": 0.4921135646687697,
+        "f1": 0.5411610636666698,
+        "support": 317
       },
       "augmented_metrics": {
-        "precision": 0.6359832635983264,
-        "recall": 0.4794952681388013,
-        "f1": 0.5467625899280576,
-        "support": 317,
-        "top3_accuracy": 0.7160883280757098
+        "precision": 0.6087927365363406,
+        "recall": 0.49211356466876977,
+        "f1": 0.5387960904110539,
+        "support": 317
       },
       "delta_metrics": {
-        "f1": 0.041227534577504166,
-        "precision": 0.02709437470943743,
-        "recall": 0.04731861198738174,
-        "top3_accuracy": 0.028391167192428957
+        "f1": -0.0023649732556159098,
+        "precision": 0.006338630740628903,
+        "recall": 5.551115123125783e-17
+      }
+    },
+    {
+      "sic_label": "manufacturing > rubber and miscellaneous plastics products > gaskets, packing, and sealing devices and rubber",
+      "train_real": 46,
+      "val_real": 5,
+      "test_real": 6,
+      "total_real": 57,
+      "synthetic_count": 250,
+      "augmented": true,
+      "size_group": "small",
+      "subgroup": "small / augmented",
+      "baseline_metrics": {
+        "precision": 0.8666666666666667,
+        "recall": 0.16666666666666666,
+        "f1": 0.1818181818181818,
+        "support": 6
+      },
+      "augmented_metrics": {
+        "precision": 0.44285714285714284,
+        "recall": 0.3333333333333333,
+        "f1": 0.35839160839160833,
+        "support": 6
+      },
+      "delta_metrics": {
+        "f1": 0.17657342657342653,
+        "precision": -0.42380952380952386,
+        "recall": 0.16666666666666666
       }
     },
     {
       "sic_label": "manufacturing > rubber and miscellaneous plastics products > rubber and miscellaneous plastics products",
-      "train_real": 2973,
-      "val_real": 371,
-      "test_real": 372,
-      "total_real": 3716,
+      "train_real": 2927,
+      "val_real": 366,
+      "test_real": 366,
+      "total_real": 3659,
       "synthetic_count": 0,
       "augmented": false,
       "size_group": "large",
       "subgroup": "large / not-augmented",
       "baseline_metrics": {
-        "precision": 0.4732824427480916,
-        "recall": 0.5,
-        "f1": 0.48627450980392156,
-        "support": 372,
-        "top3_accuracy": 0.7150537634408602
+        "precision": 0.4508551486513914,
+        "recall": 0.5318761384335154,
+        "f1": 0.48501618034181143,
+        "support": 366
       },
       "augmented_metrics": {
-        "precision": 0.39676840215439857,
-        "recall": 0.5940860215053764,
-        "f1": 0.47578040904198066,
-        "support": 372,
-        "top3_accuracy": 0.7983870967741935
+        "precision": 0.46315802080071994,
+        "recall": 0.540072859744991,
+        "f1": 0.49815943913954036,
+        "support": 366
       },
       "delta_metrics": {
-        "f1": -0.010494100761940905,
-        "precision": -0.07651404059369304,
-        "recall": 0.09408602150537637,
-        "top3_accuracy": 0.08333333333333326
+        "f1": 0.01314325879772893,
+        "precision": 0.012302872149328514,
+        "recall": 0.00819672131147553
       }
     },
     {
@@ -1502,55 +1384,77 @@
       "size_group": "small",
       "subgroup": "small / augmented",
       "baseline_metrics": {
-        "precision": 0.6666666666666666,
-        "recall": 0.10256410256410256,
-        "f1": 0.17777777777777778,
-        "support": 39,
-        "top3_accuracy": 0.28205128205128205
+        "precision": 0.27512254901960786,
+        "recall": 0.2564102564102564,
+        "f1": 0.26418465682138165,
+        "support": 39
       },
       "augmented_metrics": {
-        "precision": 0.26666666666666666,
-        "recall": 0.20512820512820512,
-        "f1": 0.2318840579710145,
-        "support": 39,
-        "top3_accuracy": 0.48717948717948717
+        "precision": 0.3239917976760082,
+        "recall": 0.29914529914529914,
+        "f1": 0.3084421422849763,
+        "support": 39
       },
       "delta_metrics": {
-        "f1": 0.05410628019323671,
-        "precision": -0.39999999999999997,
-        "recall": 0.10256410256410256,
-        "top3_accuracy": 0.20512820512820512
+        "f1": 0.04425748546359465,
+        "precision": 0.048869248656400355,
+        "recall": 0.04273504273504275
       }
     },
     {
-      "sic_label": "manufacturing > stone, clay, glass, and concrete products > pottery and related products",
-      "train_real": 118,
-      "val_real": 15,
-      "test_real": 15,
-      "total_real": 148,
+      "sic_label": "manufacturing > stone, clay, glass, and concrete products > glass products, made of purchased glass",
+      "train_real": 70,
+      "val_real": 9,
+      "test_real": 9,
+      "total_real": 88,
       "synthetic_count": 250,
       "augmented": true,
       "size_group": "small",
       "subgroup": "small / augmented",
       "baseline_metrics": {
-        "precision": 0.2857142857142857,
-        "recall": 0.13333333333333333,
-        "f1": 0.18181818181818182,
-        "support": 15,
-        "top3_accuracy": 0.26666666666666666
+        "precision": 0.2619047619047619,
+        "recall": 0.14814814814814814,
+        "f1": 0.1858974358974359,
+        "support": 9
       },
       "augmented_metrics": {
-        "precision": 0.6666666666666666,
-        "recall": 0.26666666666666666,
-        "f1": 0.3809523809523809,
-        "support": 15,
-        "top3_accuracy": 0.4
+        "precision": 0.38888888888888884,
+        "recall": 0.1851851851851852,
+        "f1": 0.24444444444444446,
+        "support": 9
       },
       "delta_metrics": {
-        "f1": 0.19913419913419905,
-        "precision": 0.38095238095238093,
-        "recall": 0.13333333333333333,
-        "top3_accuracy": 0.13333333333333336
+        "f1": 0.05854700854700856,
+        "precision": 0.12698412698412692,
+        "recall": 0.03703703703703706
+      }
+    },
+    {
+      "sic_label": "manufacturing > stone, clay, glass, and concrete products > stone, clay, glass, and concrete products",
+      "train_real": 1871,
+      "val_real": 234,
+      "test_real": 234,
+      "total_real": 2339,
+      "synthetic_count": 0,
+      "augmented": false,
+      "size_group": "large",
+      "subgroup": "large / not-augmented",
+      "baseline_metrics": {
+        "precision": 0.5972220836637953,
+        "recall": 0.5968660968660969,
+        "f1": 0.5967501939287138,
+        "support": 234
+      },
+      "augmented_metrics": {
+        "precision": 0.5635810963649414,
+        "recall": 0.6353276353276353,
+        "f1": 0.5969847650387105,
+        "support": 234
+      },
+      "delta_metrics": {
+        "f1": 0.00023457110999669517,
+        "precision": -0.0336409872988539,
+        "recall": 0.038461538461538325
       }
     },
     {
@@ -1564,55 +1468,21 @@
       "size_group": "small",
       "subgroup": "small / augmented",
       "baseline_metrics": {
-        "precision": 0.8571428571428571,
-        "recall": 0.25,
-        "f1": 0.3870967741935483,
-        "support": 24,
-        "top3_accuracy": 0.5
+        "precision": 0.3099991357704606,
+        "recall": 0.2638888888888889,
+        "f1": 0.279331501197047,
+        "support": 24
       },
       "augmented_metrics": {
-        "precision": 0.5,
-        "recall": 0.375,
-        "f1": 0.42857142857142855,
-        "support": 24,
-        "top3_accuracy": 0.625
+        "precision": 0.31436678614097974,
+        "recall": 0.2777777777777778,
+        "f1": 0.28845598845598847,
+        "support": 24
       },
       "delta_metrics": {
-        "f1": 0.04147465437788023,
-        "precision": -0.3571428571428571,
-        "recall": 0.125,
-        "top3_accuracy": 0.125
-      }
-    },
-    {
-      "sic_label": "manufacturing > transportation equipment > miscellaneous transportation equipment",
-      "train_real": 70,
-      "val_real": 8,
-      "test_real": 9,
-      "total_real": 87,
-      "synthetic_count": 250,
-      "augmented": true,
-      "size_group": "small",
-      "subgroup": "small / augmented",
-      "baseline_metrics": {
-        "precision": 1.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "support": 9,
-        "top3_accuracy": 0.0
-      },
-      "augmented_metrics": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 1.0,
-        "support": 9,
-        "top3_accuracy": 0.0
-      },
-      "delta_metrics": {
-        "f1": 1.0,
-        "precision": -1.0,
-        "recall": 0.0,
-        "top3_accuracy": 0.0
+        "f1": 0.009124487258941438,
+        "precision": 0.004367650370519116,
+        "recall": 0.013888888888888895
       }
     },
     {
@@ -1626,117 +1496,77 @@
       "size_group": "small",
       "subgroup": "small / augmented",
       "baseline_metrics": {
-        "precision": 0.6,
-        "recall": 0.1875,
-        "f1": 0.2857142857142857,
-        "support": 16,
-        "top3_accuracy": 0.25
+        "precision": 0.6429292929292929,
+        "recall": 0.4375,
+        "f1": 0.51994301994302,
+        "support": 16
       },
       "augmented_metrics": {
-        "precision": 0.5,
-        "recall": 0.25,
-        "f1": 0.3333333333333333,
-        "support": 16,
-        "top3_accuracy": 0.375
+        "precision": 0.6045991045991046,
+        "recall": 0.4583333333333333,
+        "f1": 0.5172413793103449,
+        "support": 16
       },
       "delta_metrics": {
-        "f1": 0.047619047619047616,
-        "precision": -0.09999999999999998,
-        "recall": 0.0625,
-        "top3_accuracy": 0.125
+        "f1": -0.002701640632675084,
+        "precision": -0.03833018833018831,
+        "recall": 0.020833333333333315
       }
     },
     {
       "sic_label": "manufacturing > transportation equipment > transportation equipment",
-      "train_real": 2160,
-      "val_real": 270,
-      "test_real": 270,
-      "total_real": 2700,
+      "train_real": 2230,
+      "val_real": 278,
+      "test_real": 279,
+      "total_real": 2787,
       "synthetic_count": 0,
       "augmented": false,
       "size_group": "large",
       "subgroup": "large / not-augmented",
       "baseline_metrics": {
-        "precision": 0.4394904458598726,
-        "recall": 0.5111111111111111,
-        "f1": 0.47260273972602734,
-        "support": 270,
-        "top3_accuracy": 0.725925925925926
+        "precision": 0.4840640410971934,
+        "recall": 0.48148148148148145,
+        "f1": 0.4826541520237226,
+        "support": 279
       },
       "augmented_metrics": {
-        "precision": 0.4671280276816609,
-        "recall": 0.5,
-        "f1": 0.4830053667262969,
-        "support": 270,
-        "top3_accuracy": 0.6666666666666666
+        "precision": 0.474746768095984,
+        "recall": 0.4551971326164875,
+        "f1": 0.46189753726208704,
+        "support": 279
       },
       "delta_metrics": {
-        "f1": 0.01040262700026956,
-        "precision": 0.02763758182178827,
-        "recall": -0.011111111111111072,
-        "top3_accuracy": -0.059259259259259345
-      }
-    },
-    {
-      "sic_label": "mining > metal mining > metal mining",
-      "train_real": 256,
-      "val_real": 32,
-      "test_real": 32,
-      "total_real": 320,
-      "synthetic_count": 250,
-      "augmented": true,
-      "size_group": "small",
-      "subgroup": "small / augmented",
-      "baseline_metrics": {
-        "precision": 0.46875,
-        "recall": 0.46875,
-        "f1": 0.46875,
-        "support": 32,
-        "top3_accuracy": 0.53125
-      },
-      "augmented_metrics": {
-        "precision": 0.6,
-        "recall": 0.46875,
-        "f1": 0.5263157894736842,
-        "support": 32,
-        "top3_accuracy": 0.53125
-      },
-      "delta_metrics": {
-        "f1": 0.05756578947368418,
-        "precision": 0.13124999999999998,
-        "recall": 0.0,
-        "top3_accuracy": 0.0
+        "f1": -0.02075661476163554,
+        "precision": -0.009317273001209436,
+        "recall": -0.02628434886499398
       }
     },
     {
       "sic_label": "mining > mining > mining",
-      "train_real": 86,
-      "val_real": 10,
-      "test_real": 11,
-      "total_real": 107,
+      "train_real": 1301,
+      "val_real": 162,
+      "test_real": 163,
+      "total_real": 1626,
       "synthetic_count": 0,
       "augmented": false,
-      "size_group": "small",
-      "subgroup": "small / not-augmented",
+      "size_group": "large",
+      "subgroup": "large / not-augmented",
       "baseline_metrics": {
-        "precision": 0.6363636363636364,
-        "recall": 0.6363636363636364,
-        "f1": 0.6363636363636364,
-        "support": 11,
-        "top3_accuracy": 0.6363636363636364
+        "precision": 0.4285265942781386,
+        "recall": 0.4662576687116564,
+        "f1": 0.4436587495120457,
+        "support": 163
       },
       "augmented_metrics": {
-        "precision": 0.6666666666666666,
-        "recall": 0.5454545454545454,
-        "f1": 0.6,
-        "support": 11,
-        "top3_accuracy": 0.6363636363636364
+        "precision": 0.4618309339239572,
+        "recall": 0.5153374233128835,
+        "f1": 0.4855150071665681,
+        "support": 163
       },
       "delta_metrics": {
-        "f1": -0.036363636363636376,
-        "precision": 0.030303030303030276,
-        "recall": -0.09090909090909094,
-        "top3_accuracy": 0.0
+        "f1": 0.04185625765452239,
+        "precision": 0.03330433964581858,
+        "recall": 0.049079754601227044
       }
     },
     {
@@ -1745,29 +1575,26 @@
       "val_real": 56,
       "test_real": 57,
       "total_real": 566,
-      "synthetic_count": 0,
-      "augmented": false,
+      "synthetic_count": 250,
+      "augmented": true,
       "size_group": "small",
-      "subgroup": "small / not-augmented",
+      "subgroup": "small / augmented",
       "baseline_metrics": {
-        "precision": 0.5283018867924528,
+        "precision": 0.46722584653619137,
         "recall": 0.49122807017543857,
-        "f1": 0.509090909090909,
-        "support": 57,
-        "top3_accuracy": 0.6842105263157895
+        "f1": 0.47584289470446334,
+        "support": 57
       },
       "augmented_metrics": {
-        "precision": 0.6571428571428571,
-        "recall": 0.40350877192982454,
-        "f1": 0.5,
-        "support": 57,
-        "top3_accuracy": 0.631578947368421
+        "precision": 0.43681226516371446,
+        "recall": 0.4152046783625731,
+        "f1": 0.42378364884984476,
+        "support": 57
       },
       "delta_metrics": {
-        "f1": -0.009090909090909038,
-        "precision": 0.12884097035040432,
-        "recall": -0.08771929824561403,
-        "top3_accuracy": -0.052631578947368474
+        "f1": -0.052059245854618574,
+        "precision": -0.030413581372476906,
+        "recall": -0.07602339181286549
       }
     },
     {
@@ -1781,24 +1608,21 @@
       "size_group": "small",
       "subgroup": "small / augmented",
       "baseline_metrics": {
-        "precision": 1.0,
+        "precision": 0.6666666666666666,
         "recall": 0.0,
         "f1": 0.0,
-        "support": 11,
-        "top3_accuracy": 0.36363636363636365
+        "support": 11
       },
       "augmented_metrics": {
-        "precision": 0.0,
+        "precision": 0.6666666666666666,
         "recall": 0.0,
-        "f1": 1.0,
-        "support": 11,
-        "top3_accuracy": 0.2727272727272727
+        "f1": 0.0,
+        "support": 11
       },
       "delta_metrics": {
-        "f1": 1.0,
-        "precision": -1.0,
-        "recall": 0.0,
-        "top3_accuracy": -0.09090909090909094
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
       }
     },
     {
@@ -1807,29 +1631,26 @@
       "val_real": 35,
       "test_real": 35,
       "total_real": 351,
-      "synthetic_count": 0,
-      "augmented": false,
+      "synthetic_count": 250,
+      "augmented": true,
       "size_group": "small",
-      "subgroup": "small / not-augmented",
+      "subgroup": "small / augmented",
       "baseline_metrics": {
-        "precision": 0.46938775510204084,
-        "recall": 0.6571428571428571,
-        "f1": 0.5476190476190477,
-        "support": 35,
-        "top3_accuracy": 0.8
+        "precision": 0.4133439659755449,
+        "recall": 0.36190476190476195,
+        "f1": 0.3824371633956578,
+        "support": 35
       },
       "augmented_metrics": {
-        "precision": 0.47368421052631576,
-        "recall": 0.5142857142857142,
-        "f1": 0.4931506849315068,
-        "support": 35,
-        "top3_accuracy": 0.7428571428571429
+        "precision": 0.6428571428571429,
+        "recall": 0.2380952380952381,
+        "f1": 0.2690606297163674,
+        "support": 35
       },
       "delta_metrics": {
-        "f1": -0.05446836268754085,
-        "precision": 0.004296455424274925,
-        "recall": -0.1428571428571429,
-        "top3_accuracy": -0.05714285714285716
+        "f1": -0.1133765336792904,
+        "precision": 0.229513176881598,
+        "recall": -0.12380952380952384
       }
     },
     {
@@ -1844,54 +1665,48 @@
       "subgroup": "small / augmented",
       "baseline_metrics": {
         "precision": 1.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "support": 5,
-        "top3_accuracy": 0.2
+        "recall": 0.4000000000000001,
+        "f1": 0.5515873015873015,
+        "support": 5
       },
       "augmented_metrics": {
-        "precision": 1.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "support": 5,
-        "top3_accuracy": 0.0
+        "precision": 0.6333333333333334,
+        "recall": 0.5333333333333333,
+        "f1": 0.561904761904762,
+        "support": 5
       },
       "delta_metrics": {
-        "f1": 0.0,
-        "precision": 0.0,
-        "recall": 0.0,
-        "top3_accuracy": -0.2
+        "f1": 0.010317460317460503,
+        "precision": -0.3666666666666666,
+        "recall": 0.13333333333333325
       }
     },
     {
       "sic_label": "services > business services > business services",
-      "train_real": 11042,
-      "val_real": 1380,
-      "test_real": 1381,
-      "total_real": 13803,
+      "train_real": 12058,
+      "val_real": 1507,
+      "test_real": 1508,
+      "total_real": 15073,
       "synthetic_count": 0,
       "augmented": false,
       "size_group": "large",
       "subgroup": "large / not-augmented",
       "baseline_metrics": {
-        "precision": 0.4568106312292359,
-        "recall": 0.39826212889210716,
-        "f1": 0.42553191489361697,
-        "support": 1381,
-        "top3_accuracy": 0.8059377262853005
+        "precision": 0.4787122453923802,
+        "recall": 0.42418213969938107,
+        "f1": 0.4489916887150747,
+        "support": 1508
       },
       "augmented_metrics": {
-        "precision": 0.5190525231719877,
-        "recall": 0.36495293265749457,
-        "f1": 0.42857142857142855,
-        "support": 1381,
-        "top3_accuracy": 0.7436640115858074
+        "precision": 0.5119607947056611,
+        "recall": 0.4250663129973475,
+        "f1": 0.4623252352609292,
+        "support": 1508
       },
       "delta_metrics": {
-        "f1": 0.0030395136778115783,
-        "precision": 0.062241891942751815,
-        "recall": -0.03330919623461259,
-        "top3_accuracy": -0.062273714699493055
+        "f1": 0.013333546545854502,
+        "precision": 0.03324854931328092,
+        "recall": 0.0008841732979664174
       }
     },
     {
@@ -1905,117 +1720,49 @@
       "size_group": "large",
       "subgroup": "large / not-augmented",
       "baseline_metrics": {
-        "precision": 0.5510388437217706,
-        "recall": 0.7003444316877153,
-        "f1": 0.6167846309403437,
-        "support": 871,
-        "top3_accuracy": 0.8461538461538461
+        "precision": 0.5960470255702092,
+        "recall": 0.6708763872942978,
+        "f1": 0.6308956074957323,
+        "support": 871
       },
       "augmented_metrics": {
-        "precision": 0.5499092558983666,
-        "recall": 0.695752009184845,
-        "f1": 0.614292954891029,
-        "support": 871,
-        "top3_accuracy": 0.8473019517795637
+        "precision": 0.5938949626100838,
+        "recall": 0.689628779181018,
+        "f1": 0.638014426653369,
+        "support": 871
       },
       "delta_metrics": {
-        "f1": -0.0024916760493147727,
-        "precision": -0.001129587823403999,
-        "recall": -0.004592422502870286,
-        "top3_accuracy": 0.0011481056257175437
+        "f1": 0.007118819157636791,
+        "precision": -0.0021520629601253782,
+        "recall": 0.018752391886720177
       }
     },
     {
-      "sic_label": "services > business services > services to dwellings and other buildings",
-      "train_real": 1016,
-      "val_real": 127,
-      "test_real": 127,
-      "total_real": 1270,
+      "sic_label": "services > educational services > educational services",
+      "train_real": 4412,
+      "val_real": 551,
+      "test_real": 552,
+      "total_real": 5515,
       "synthetic_count": 0,
       "augmented": false,
       "size_group": "large",
       "subgroup": "large / not-augmented",
       "baseline_metrics": {
-        "precision": 0.6296296296296297,
-        "recall": 0.5354330708661418,
-        "f1": 0.5787234042553192,
-        "support": 127,
-        "top3_accuracy": 0.6929133858267716
+        "precision": 0.8262150018554734,
+        "recall": 0.8544685990338164,
+        "f1": 0.8400318373005341,
+        "support": 552
       },
       "augmented_metrics": {
-        "precision": 0.5675675675675675,
-        "recall": 0.6614173228346457,
-        "f1": 0.6109090909090908,
-        "support": 127,
-        "top3_accuracy": 0.7637795275590551
+        "precision": 0.8245953482486007,
+        "recall": 0.83756038647343,
+        "f1": 0.8308163750447223,
+        "support": 552
       },
       "delta_metrics": {
-        "f1": 0.03218568665377164,
-        "precision": -0.06206206206206211,
-        "recall": 0.12598425196850394,
-        "top3_accuracy": 0.07086614173228345
-      }
-    },
-    {
-      "sic_label": "services > educational services > libraries",
-      "train_real": 92,
-      "val_real": 11,
-      "test_real": 12,
-      "total_real": 115,
-      "synthetic_count": 0,
-      "augmented": false,
-      "size_group": "small",
-      "subgroup": "small / not-augmented",
-      "baseline_metrics": {
-        "precision": 0.8888888888888888,
-        "recall": 0.6666666666666666,
-        "f1": 0.761904761904762,
-        "support": 12,
-        "top3_accuracy": 0.75
-      },
-      "augmented_metrics": {
-        "precision": 0.8,
-        "recall": 0.3333333333333333,
-        "f1": 0.47058823529411764,
-        "support": 12,
-        "top3_accuracy": 0.5833333333333334
-      },
-      "delta_metrics": {
-        "f1": -0.29131652661064433,
-        "precision": -0.0888888888888888,
-        "recall": -0.3333333333333333,
-        "top3_accuracy": -0.16666666666666663
-      }
-    },
-    {
-      "sic_label": "services > engineering, accounting, research, management, and related services > research, development, and testing services",
-      "train_real": 1818,
-      "val_real": 227,
-      "test_real": 228,
-      "total_real": 2273,
-      "synthetic_count": 0,
-      "augmented": false,
-      "size_group": "large",
-      "subgroup": "large / not-augmented",
-      "baseline_metrics": {
-        "precision": 0.42127659574468085,
-        "recall": 0.4342105263157895,
-        "f1": 0.42764578833693306,
-        "support": 228,
-        "top3_accuracy": 0.6447368421052632
-      },
-      "augmented_metrics": {
-        "precision": 0.5692307692307692,
-        "recall": 0.32456140350877194,
-        "f1": 0.4134078212290503,
-        "support": 228,
-        "top3_accuracy": 0.5526315789473685
-      },
-      "delta_metrics": {
-        "f1": -0.014237967107882776,
-        "precision": 0.14795417348608836,
-        "recall": -0.10964912280701755,
-        "top3_accuracy": -0.09210526315789469
+        "f1": -0.009215462255811824,
+        "precision": -0.001619653606872662,
+        "recall": -0.016908212560386437
       }
     },
     {
@@ -2029,86 +1776,77 @@
       "size_group": "large",
       "subgroup": "large / not-augmented",
       "baseline_metrics": {
-        "precision": 0.814214463840399,
-        "recall": 0.814214463840399,
-        "f1": 0.814214463840399,
-        "support": 802,
-        "top3_accuracy": 0.9276807980049875
+        "precision": 0.8058640394232723,
+        "recall": 0.8366583541147131,
+        "f1": 0.8202642515751007,
+        "support": 802
       },
       "augmented_metrics": {
-        "precision": 0.7980769230769231,
-        "recall": 0.827930174563591,
-        "f1": 0.8127294981640146,
-        "support": 802,
-        "top3_accuracy": 0.9189526184538653
+        "precision": 0.7862597082784634,
+        "recall": 0.8690773067331671,
+        "f1": 0.8253133363387622,
+        "support": 802
       },
       "delta_metrics": {
-        "f1": -0.0014849656763843422,
-        "precision": -0.016137540763475844,
-        "recall": 0.013715710723191998,
-        "top3_accuracy": -0.00872817955112215
+        "f1": 0.005049084763661504,
+        "precision": -0.019604331144808973,
+        "recall": 0.032418952618453956
       }
     },
     {
-      "sic_label": "services > motion pictures > motion pictures",
-      "train_real": 1212,
-      "val_real": 151,
-      "test_real": 152,
-      "total_real": 1515,
+      "sic_label": "services > miscellaneous repair services > miscellaneous repair services",
+      "train_real": 1449,
+      "val_real": 181,
+      "test_real": 181,
+      "total_real": 1811,
       "synthetic_count": 0,
       "augmented": false,
       "size_group": "large",
       "subgroup": "large / not-augmented",
       "baseline_metrics": {
-        "precision": 0.6470588235294118,
-        "recall": 0.7236842105263158,
-        "f1": 0.6832298136645962,
-        "support": 152,
-        "top3_accuracy": 0.7763157894736842
+        "precision": 0.32823887324973344,
+        "recall": 0.2154696132596685,
+        "f1": 0.2570911023806766,
+        "support": 181
       },
       "augmented_metrics": {
-        "precision": 0.7333333333333333,
-        "recall": 0.6513157894736842,
-        "f1": 0.6898954703832753,
-        "support": 152,
-        "top3_accuracy": 0.7368421052631579
+        "precision": 0.3574114342053727,
+        "recall": 0.22467771639042358,
+        "f1": 0.2755249248837381,
+        "support": 181
       },
       "delta_metrics": {
-        "f1": 0.006665656718679025,
-        "precision": 0.08627450980392148,
-        "recall": -0.07236842105263164,
-        "top3_accuracy": -0.03947368421052633
+        "f1": 0.01843382250306147,
+        "precision": 0.02917256095563925,
+        "recall": 0.009208103130755069
       }
     },
     {
       "sic_label": "services > services > services",
-      "train_real": 19178,
-      "val_real": 2397,
-      "test_real": 2397,
-      "total_real": 23972,
+      "train_real": 24908,
+      "val_real": 3113,
+      "test_real": 3114,
+      "total_real": 31135,
       "synthetic_count": 0,
       "augmented": false,
       "size_group": "large",
       "subgroup": "large / not-augmented",
       "baseline_metrics": {
-        "precision": 0.692176143651133,
-        "recall": 0.6754276178556529,
-        "f1": 0.6836993243243242,
-        "support": 2397,
-        "top3_accuracy": 0.8811013767209012
+        "precision": 0.6273842765059409,
+        "recall": 0.6774780560907728,
+        "f1": 0.6508482551141466,
+        "support": 3114
       },
       "augmented_metrics": {
-        "precision": 0.6712774613506917,
-        "recall": 0.688360450563204,
-        "f1": 0.6797116374871267,
-        "support": 2397,
-        "top3_accuracy": 0.8685857321652065
+        "precision": 0.6623124621173043,
+        "recall": 0.6495397131235282,
+        "f1": 0.6555981313795728,
+        "support": 3114
       },
       "delta_metrics": {
-        "f1": -0.003987686837197524,
-        "precision": -0.02089868230044134,
-        "recall": 0.01293283270755119,
-        "top3_accuracy": -0.01251564455569465
+        "f1": 0.004749876265426223,
+        "precision": 0.03492818561136346,
+        "recall": -0.027938342967244623
       }
     },
     {
@@ -2122,24 +1860,21 @@
       "size_group": "large",
       "subgroup": "large / not-augmented",
       "baseline_metrics": {
-        "precision": 0.5792682926829268,
-        "recall": 0.5080213903743316,
-        "f1": 0.5413105413105412,
-        "support": 187,
-        "top3_accuracy": 0.7540106951871658
+        "precision": 0.5588675701741028,
+        "recall": 0.5989304812834225,
+        "f1": 0.5781806089082503,
+        "support": 187
       },
       "augmented_metrics": {
-        "precision": 0.5631578947368421,
-        "recall": 0.5721925133689839,
-        "f1": 0.5676392572944298,
-        "support": 187,
-        "top3_accuracy": 0.7272727272727273
+        "precision": 0.5874779664920464,
+        "recall": 0.5935828877005348,
+        "f1": 0.5875871954132824,
+        "support": 187
       },
       "delta_metrics": {
-        "f1": 0.02632871598388853,
-        "precision": -0.01611039794608471,
-        "recall": 0.06417112299465233,
-        "top3_accuracy": -0.0267379679144385
+        "f1": 0.009406586505032122,
+        "precision": 0.0286103963179436,
+        "recall": -0.005347593582887722
       }
     },
     {
@@ -2153,24 +1888,21 @@
       "size_group": "large",
       "subgroup": "large / not-augmented",
       "baseline_metrics": {
-        "precision": 0.705229793977813,
-        "recall": 0.7491582491582491,
-        "f1": 0.726530612244898,
-        "support": 594,
-        "top3_accuracy": 0.8484848484848485
+        "precision": 0.7095797307837582,
+        "recall": 0.7053872053872053,
+        "f1": 0.7056465621065939,
+        "support": 594
       },
       "augmented_metrics": {
-        "precision": 0.6998394863563403,
-        "recall": 0.734006734006734,
-        "f1": 0.7165160230073953,
-        "support": 594,
-        "top3_accuracy": 0.8316498316498316
+        "precision": 0.6875437257088223,
+        "recall": 0.7312008978675646,
+        "f1": 0.7077874893255993,
+        "support": 594
       },
       "delta_metrics": {
-        "f1": -0.010014589237502758,
-        "precision": -0.005390307621472745,
-        "recall": -0.015151515151515138,
-        "top3_accuracy": -0.01683501683501687
+        "f1": 0.002140927219005384,
+        "precision": -0.02203600507493597,
+        "recall": 0.02581369248035925
       }
     },
     {
@@ -2184,24 +1916,21 @@
       "size_group": "small",
       "subgroup": "small / augmented",
       "baseline_metrics": {
-        "precision": 0.4782608695652174,
-        "recall": 0.3055555555555556,
-        "f1": 0.3728813559322034,
-        "support": 36,
-        "top3_accuracy": 0.6388888888888888
+        "precision": 0.564516129032258,
+        "recall": 0.5555555555555555,
+        "f1": 0.5551510738987986,
+        "support": 36
       },
       "augmented_metrics": {
-        "precision": 0.5238095238095238,
-        "recall": 0.3055555555555556,
-        "f1": 0.3859649122807018,
-        "support": 36,
-        "top3_accuracy": 0.6388888888888888
+        "precision": 0.6433502467985227,
+        "recall": 0.49074074074074076,
+        "f1": 0.5448984636199249,
+        "support": 36
       },
       "delta_metrics": {
-        "f1": 0.013083556348498393,
-        "precision": 0.04554865424430643,
-        "recall": 0.0,
-        "top3_accuracy": 0.0
+        "f1": -0.010252610278873697,
+        "precision": 0.0788341177662647,
+        "recall": -0.06481481481481471
       }
     },
     {
@@ -2215,24 +1944,21 @@
       "size_group": "large",
       "subgroup": "large / not-augmented",
       "baseline_metrics": {
-        "precision": 0.7922077922077922,
-        "recall": 0.6354166666666666,
-        "f1": 0.7052023121387284,
-        "support": 192,
-        "top3_accuracy": 0.78125
+        "precision": 0.7386893129138093,
+        "recall": 0.6597222222222222,
+        "f1": 0.6964418472417423,
+        "support": 192
       },
       "augmented_metrics": {
-        "precision": 0.7875,
-        "recall": 0.65625,
-        "f1": 0.7159090909090907,
-        "support": 192,
-        "top3_accuracy": 0.8229166666666666
+        "precision": 0.6973846181458324,
+        "recall": 0.6736111111111112,
+        "f1": 0.6816371662766469,
+        "support": 192
       },
       "delta_metrics": {
-        "f1": 0.010706778770362302,
-        "precision": -0.004707792207792272,
-        "recall": 0.02083333333333337,
-        "top3_accuracy": 0.04166666666666663
+        "f1": -0.014804680965095351,
+        "precision": -0.041304694767976935,
+        "recall": 0.01388888888888895
       }
     },
     {
@@ -2246,24 +1972,21 @@
       "size_group": "small",
       "subgroup": "small / augmented",
       "baseline_metrics": {
-        "precision": 0.43478260869565216,
-        "recall": 0.4,
-        "f1": 0.41666666666666663,
-        "support": 25,
-        "top3_accuracy": 0.56
+        "precision": 0.41307687170239765,
+        "recall": 0.41333333333333333,
+        "f1": 0.4101966873706004,
+        "support": 25
       },
       "augmented_metrics": {
-        "precision": 0.4117647058823529,
-        "recall": 0.28,
-        "f1": 0.3333333333333333,
-        "support": 25,
-        "top3_accuracy": 0.6
+        "precision": 0.4366959064327485,
+        "recall": 0.4266666666666667,
+        "f1": 0.4283858998144712,
+        "support": 25
       },
       "delta_metrics": {
-        "f1": -0.08333333333333331,
-        "precision": -0.02301790281329924,
-        "recall": -0.12,
-        "top3_accuracy": 0.039999999999999925
+        "f1": 0.01818921244387084,
+        "precision": 0.023619034730350874,
+        "recall": 0.013333333333333364
       }
     },
     {
@@ -2277,24 +2000,21 @@
       "size_group": "large",
       "subgroup": "large / not-augmented",
       "baseline_metrics": {
-        "precision": 0.868766404199475,
-        "recall": 0.7195652173913043,
-        "f1": 0.7871581450653982,
-        "support": 1380,
-        "top3_accuracy": 0.8188405797101449
+        "precision": 0.7965703910292689,
+        "recall": 0.758695652173913,
+        "f1": 0.7769136946988784,
+        "support": 1380
       },
       "augmented_metrics": {
-        "precision": 0.796309963099631,
-        "recall": 0.7818840579710145,
-        "f1": 0.7890310786106032,
-        "support": 1380,
-        "top3_accuracy": 0.8659420289855072
+        "precision": 0.7635451471820849,
+        "recall": 0.7830917874396134,
+        "f1": 0.7731089265295092,
+        "support": 1380
       },
       "delta_metrics": {
-        "f1": 0.0018729335452050133,
-        "precision": -0.07245644109984406,
-        "recall": 0.062318840579710155,
-        "top3_accuracy": 0.047101449275362306
+        "f1": -0.0038047681693691437,
+        "precision": -0.03302524384718397,
+        "recall": 0.02439613526570039
       }
     }
   ]
