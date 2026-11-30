@@ -1,39 +1,142 @@
 {
   "metadata": {
-    "f1_threshold": 0.5,
-    "total_classes": 81,
-    "underperforming_classes": 47,
-    "matched_to_cpc": 81,
-    "division_expanded": 6,
-    "source_f1_file": "data/classification_data/testing_stats_perclass.json",
+    "f1_threshold": null,
+    "total_classes": 71,
+    "underperforming_classes": 71,
+    "matched_to_cpc": 71,
+    "division_expanded": 5,
+    "source_f1_file": null,
     "source_mapping_file": "data/mapping_data/cpc_to_sic_map.json",
     "source_sic_codes_file": "data/sic-codes.csv"
   },
   "classes": [
     {
-      "sic_label": "Manufacturing > Apparel And Other Finished Products Made From Fabrics And Similar Materials > Girls', Children's, And Infants' Outerwear",
-      "sic_label_normalized": "manufacturing > apparel and other finished products made from fabrics and similar materials > girls', children's, and infants' outerwear",
-      "f1_score": 0.0,
+      "sic_label": "Construction > Construction > Construction",
+      "sic_label_normalized": "construction > construction > construction",
+      "f1_score": null,
       "sic_codes": [
-        "236"
+        "1521",
+        "1522",
+        "1531",
+        "1541",
+        "1542",
+        "1611",
+        "1622",
+        "1623",
+        "1629",
+        "1711",
+        "1721",
+        "1731",
+        "1741",
+        "1742",
+        "1743",
+        "1751",
+        "1752",
+        "1761",
+        "1771",
+        "1781",
+        "1791",
+        "1793",
+        "1794",
+        "1795",
+        "1796",
+        "1799"
       ],
-      "sic_code_original": "236",
+      "sic_code_original": "C",
       "cpc_codes": [
-        "A44B"
+        "E",
+        "F16S"
+      ],
+      "is_underperforming": true,
+      "is_division_expanded": true
+    },
+    {
+      "sic_label": "Construction > Construction Special Trade Contractors > Carpentry And Floor Work",
+      "sic_label_normalized": "construction > construction special trade contractors > carpentry and floor work",
+      "f1_score": null,
+      "sic_codes": [
+        "175"
+      ],
+      "sic_code_original": "175",
+      "cpc_codes": [
+        "A47B"
       ],
       "is_underperforming": true,
       "is_division_expanded": false
     },
     {
-      "sic_label": "Manufacturing > Apparel And Other Finished Products Made From Fabrics And Similar Materials > Hats, Caps, And Millinery",
-      "sic_label_normalized": "manufacturing > apparel and other finished products made from fabrics and similar materials > hats, caps, and millinery",
-      "f1_score": 0.0,
+      "sic_label": "Construction > Construction Special Trade Contractors > Electrical Work",
+      "sic_label_normalized": "construction > construction special trade contractors > electrical work",
+      "f1_score": null,
       "sic_codes": [
-        "235"
+        "173"
       ],
-      "sic_code_original": "235",
+      "sic_code_original": "173",
       "cpc_codes": [
-        "A42C"
+        "H02G",
+        "H02N"
+      ],
+      "is_underperforming": true,
+      "is_division_expanded": false
+    },
+    {
+      "sic_label": "Construction > Construction Special Trade Contractors > Plumbing, Heating And Air-conditioning",
+      "sic_label_normalized": "construction > construction special trade contractors > plumbing, heating and air-conditioning",
+      "f1_score": null,
+      "sic_codes": [
+        "171"
+      ],
+      "sic_code_original": "171",
+      "cpc_codes": [
+        "F24",
+        "F25B",
+        "F28C",
+        "F28D",
+        "F28F",
+        "F28G"
+      ],
+      "is_underperforming": true,
+      "is_division_expanded": false
+    },
+    {
+      "sic_label": "Construction > Heavy Construction Other Than Building Construction Contractors > Heavy Construction Other Than Building Construction Contractors",
+      "sic_label_normalized": "construction > heavy construction other than building construction contractors > heavy construction other than building construction contractors",
+      "f1_score": null,
+      "sic_codes": [
+        "16"
+      ],
+      "sic_code_original": "16",
+      "cpc_codes": [
+        "B66"
+      ],
+      "is_underperforming": true,
+      "is_division_expanded": false
+    },
+    {
+      "sic_label": "Manufacturing > Apparel And Other Finished Products Made From Fabrics And Similar Materials > Apparel And Other Finished Products Made From Fabrics And Similar Materials",
+      "sic_label_normalized": "manufacturing > apparel and other finished products made from fabrics and similar materials > apparel and other finished products made from fabrics and similar materials",
+      "f1_score": null,
+      "sic_codes": [
+        "23"
+      ],
+      "sic_code_original": "23",
+      "cpc_codes": [
+        "A41",
+        "A42B"
+      ],
+      "is_underperforming": true,
+      "is_division_expanded": false
+    },
+    {
+      "sic_label": "Manufacturing > Apparel And Other Finished Products Made From Fabrics And Similar Materials > Men's And Boys' Furnishings, Work Clothing, And Allied Garments",
+      "sic_label_normalized": "manufacturing > apparel and other finished products made from fabrics and similar materials > men's and boys' furnishings, work clothing, and allied garments",
+      "f1_score": null,
+      "sic_codes": [
+        "232"
+      ],
+      "sic_code_original": "232",
+      "cpc_codes": [
+        "A43"
       ],
       "is_underperforming": true,
       "is_division_expanded": false
@@ -41,13 +144,180 @@
     {
       "sic_label": "Manufacturing > Apparel And Other Finished Products Made From Fabrics And Similar Materials > Miscellaneous Apparel And Accessories",
       "sic_label_normalized": "manufacturing > apparel and other finished products made from fabrics and similar materials > miscellaneous apparel and accessories",
-      "f1_score": 0.0,
+      "f1_score": null,
       "sic_codes": [
         "238"
       ],
       "sic_code_original": "238",
       "cpc_codes": [
+        "A44B",
         "A45B"
+      ],
+      "is_underperforming": true,
+      "is_division_expanded": false
+    },
+    {
+      "sic_label": "Manufacturing > Chemicals And Allied Products > Agricultural Chemicals",
+      "sic_label_normalized": "manufacturing > chemicals and allied products > agricultural chemicals",
+      "f1_score": null,
+      "sic_codes": [
+        "287"
+      ],
+      "sic_code_original": "287",
+      "cpc_codes": [
+        "A01P"
+      ],
+      "is_underperforming": true,
+      "is_division_expanded": false
+    },
+    {
+      "sic_label": "Manufacturing > Chemicals And Allied Products > Chemicals And Allied Products",
+      "sic_label_normalized": "manufacturing > chemicals and allied products > chemicals and allied products",
+      "f1_score": null,
+      "sic_codes": [
+        "28"
+      ],
+      "sic_code_original": "28",
+      "cpc_codes": [
+        "A62C",
+        "A62D"
+      ],
+      "is_underperforming": true,
+      "is_division_expanded": false
+    },
+    {
+      "sic_label": "Manufacturing > Chemicals And Allied Products > Drugs",
+      "sic_label_normalized": "manufacturing > chemicals and allied products > drugs",
+      "f1_score": null,
+      "sic_codes": [
+        "283"
+      ],
+      "sic_code_original": "283",
+      "cpc_codes": [
+        "A61P"
+      ],
+      "is_underperforming": true,
+      "is_division_expanded": false
+    },
+    {
+      "sic_label": "Manufacturing > Chemicals And Allied Products > Miscellaneous Chemical Products",
+      "sic_label_normalized": "manufacturing > chemicals and allied products > miscellaneous chemical products",
+      "f1_score": null,
+      "sic_codes": [
+        "289"
+      ],
+      "sic_code_original": "289",
+      "cpc_codes": [
+        "B01L"
+      ],
+      "is_underperforming": true,
+      "is_division_expanded": false
+    },
+    {
+      "sic_label": "Manufacturing > Chemicals And Allied Products > Paints, Varnishes, Lacquers, Enamels, And Allied",
+      "sic_label_normalized": "manufacturing > chemicals and allied products > paints, varnishes, lacquers, enamels, and allied",
+      "f1_score": null,
+      "sic_codes": [
+        "285"
+      ],
+      "sic_code_original": "285",
+      "cpc_codes": [
+        "B44D"
+      ],
+      "is_underperforming": true,
+      "is_division_expanded": false
+    },
+    {
+      "sic_label": "Manufacturing > Chemicals And Allied Products > Soap, Detergents, And Cleaning Preparations; Perfumes, Cosmetics, and Other Toilet Preparations",
+      "sic_label_normalized": "manufacturing > chemicals and allied products > soap, detergents, and cleaning preparations; perfumes, cosmetics, and other toilet preparations",
+      "f1_score": null,
+      "sic_codes": [
+        "284"
+      ],
+      "sic_code_original": "284",
+      "cpc_codes": [
+        "A61Q",
+        "A61K"
+      ],
+      "is_underperforming": true,
+      "is_division_expanded": false
+    },
+    {
+      "sic_label": "Manufacturing > Electronic And Other Electrical Equipment And Components, Except Computer Equipment > Communications Equipment",
+      "sic_label_normalized": "manufacturing > electronic and other electrical equipment and components, except computer equipment > communications equipment",
+      "f1_score": null,
+      "sic_codes": [
+        "366"
+      ],
+      "sic_code_original": "366",
+      "cpc_codes": [
+        "H04M",
+        "G08B",
+        "H04L",
+        "G09G"
+      ],
+      "is_underperforming": true,
+      "is_division_expanded": false
+    },
+    {
+      "sic_label": "Manufacturing > Electronic And Other Electrical Equipment And Components, Except Computer Equipment > Electric Lighting And Wiring Equipment",
+      "sic_label_normalized": "manufacturing > electronic and other electrical equipment and components, except computer equipment > electric lighting and wiring equipment",
+      "f1_score": null,
+      "sic_codes": [
+        "364"
+      ],
+      "sic_code_original": "364",
+      "cpc_codes": [
+        "H05B",
+        "G02F"
+      ],
+      "is_underperforming": true,
+      "is_division_expanded": false
+    },
+    {
+      "sic_label": "Manufacturing > Electronic And Other Electrical Equipment And Components, Except Computer Equipment > Electric Transmission And Distribution Equipment",
+      "sic_label_normalized": "manufacturing > electronic and other electrical equipment and components, except computer equipment > electric transmission and distribution equipment",
+      "f1_score": null,
+      "sic_codes": [
+        "361"
+      ],
+      "sic_code_original": "361",
+      "cpc_codes": [
+        "H02"
+      ],
+      "is_underperforming": true,
+      "is_division_expanded": false
+    },
+    {
+      "sic_label": "Manufacturing > Electronic And Other Electrical Equipment And Components, Except Computer Equipment > Electronic And Other Electrical Equipment And Components, Except Computer Equipment",
+      "sic_label_normalized": "manufacturing > electronic and other electrical equipment and components, except computer equipment > electronic and other electrical equipment and components, except computer equipment",
+      "f1_score": null,
+      "sic_codes": [
+        "36"
+      ],
+      "sic_code_original": "36",
+      "cpc_codes": [
+        "H01",
+        "G07",
+        "H05K",
+        "G05F",
+        "G12B",
+        "Y04S"
+      ],
+      "is_underperforming": true,
+      "is_division_expanded": false
+    },
+    {
+      "sic_label": "Manufacturing > Electronic And Other Electrical Equipment And Components, Except Computer Equipment > Electronic Components And Accessories",
+      "sic_label_normalized": "manufacturing > electronic and other electrical equipment and components, except computer equipment > electronic components and accessories",
+      "f1_score": null,
+      "sic_codes": [
+        "367"
+      ],
+      "sic_code_original": "367",
+      "cpc_codes": [
+        "G04G",
+        "G11C"
       ],
       "is_underperforming": true,
       "is_division_expanded": false
@@ -55,125 +325,138 @@
     {
       "sic_label": "Manufacturing > Electronic And Other Electrical Equipment And Components, Except Computer Equipment > Household Audio And Video Equipment, And Audio",
       "sic_label_normalized": "manufacturing > electronic and other electrical equipment and components, except computer equipment > household audio and video equipment, and audio",
-      "f1_score": 0.0,
+      "f1_score": null,
       "sic_codes": [
         "365"
       ],
       "sic_code_original": "365",
       "cpc_codes": [
-        "H03F"
+        "H03F",
+        "G11B"
       ],
       "is_underperforming": true,
       "is_division_expanded": false
     },
     {
-      "sic_label": "Manufacturing > Furniture And Fixtures > Public Building And Related Furniture",
-      "sic_label_normalized": "manufacturing > furniture and fixtures > public building and related furniture",
-      "f1_score": 0.0,
+      "sic_label": "Manufacturing > Electronic And Other Electrical Equipment And Components, Except Computer Equipment > Miscellaneous Electrical Machinery, Equipment, and Supplies",
+      "sic_label_normalized": "manufacturing > electronic and other electrical equipment and components, except computer equipment > miscellaneous electrical machinery, equipment, and supplies",
+      "f1_score": null,
       "sic_codes": [
-        "253"
+        "369"
       ],
-      "sic_code_original": "253",
+      "sic_code_original": "369",
       "cpc_codes": [
-        "A63J"
+        "G09B"
       ],
       "is_underperforming": true,
       "is_division_expanded": false
     },
     {
-      "sic_label": "Manufacturing > Miscellaneous Manufacturing Industries > Pens, Pencils, And Other Artists Materials",
-      "sic_label_normalized": "manufacturing > miscellaneous manufacturing industries > pens, pencils, and other artists materials",
-      "f1_score": 0.0,
+      "sic_label": "Manufacturing > Fabricated Metal Products, Except Machinery And Transportation Equipment > Cutlery, Handtools, And General Hardware",
+      "sic_label_normalized": "manufacturing > fabricated metal products, except machinery and transportation equipment > cutlery, handtools, and general hardware",
+      "f1_score": null,
       "sic_codes": [
-        "395"
+        "342"
       ],
-      "sic_code_original": "395",
+      "sic_code_original": "342",
       "cpc_codes": [
-        "A46"
+        "A46",
+        "F41",
+        "B25F",
+        "B25G",
+        "A45D"
       ],
       "is_underperforming": true,
       "is_division_expanded": false
     },
     {
-      "sic_label": "Manufacturing > Paper And Allied Products > Paperboard Mills",
-      "sic_label_normalized": "manufacturing > paper and allied products > paperboard mills",
-      "f1_score": 0.0,
+      "sic_label": "Manufacturing > Fabricated Metal Products, Except Machinery And Transportation Equipment > Fabricated Metal Products, Except Machinery And Transportation Equipment",
+      "sic_label_normalized": "manufacturing > fabricated metal products, except machinery and transportation equipment > fabricated metal products, except machinery and transportation equipment",
+      "f1_score": null,
       "sic_codes": [
-        "263"
+        "34"
       ],
-      "sic_code_original": "263",
+      "sic_code_original": "34",
       "cpc_codes": [
-        "B31F"
+        "B23",
+        "F16B",
+        "F23M",
+        "F41C",
+        "B25B",
+        "B21C"
       ],
       "is_underperforming": true,
       "is_division_expanded": false
     },
     {
-      "sic_label": "Manufacturing > Transportation Equipment > Miscellaneous Transportation Equipment",
-      "sic_label_normalized": "manufacturing > transportation equipment > miscellaneous transportation equipment",
-      "f1_score": 0.0,
+      "sic_label": "Manufacturing > Fabricated Metal Products, Except Machinery And Transportation Equipment > Metal Forgings And Stampings",
+      "sic_label_normalized": "manufacturing > fabricated metal products, except machinery and transportation equipment > metal forgings and stampings",
+      "f1_score": null,
       "sic_codes": [
-        "379"
+        "346"
       ],
-      "sic_code_original": "379",
+      "sic_code_original": "346",
       "cpc_codes": [
-        "A45C"
+        "B21K"
       ],
       "is_underperforming": true,
       "is_division_expanded": false
     },
     {
-      "sic_label": "Mining > Mining And Quarrying Of Nonmetallic Minerals, Except Fuels > Clay, Ceramic, And Refractory Minerals",
-      "sic_label_normalized": "mining > mining and quarrying of nonmetallic minerals, except fuels > clay, ceramic, and refractory minerals",
-      "f1_score": 0.0,
+      "sic_label": "Manufacturing > Fabricated Metal Products, Except Machinery And Transportation Equipment > Miscellaneous Fabricated Metal Products",
+      "sic_label_normalized": "manufacturing > fabricated metal products, except machinery and transportation equipment > miscellaneous fabricated metal products",
+      "f1_score": null,
       "sic_codes": [
-        "145"
+        "349"
       ],
-      "sic_code_original": "145",
+      "sic_code_original": "349",
       "cpc_codes": [
-        "B22C"
+        "B21G"
       ],
       "is_underperforming": true,
       "is_division_expanded": false
     },
     {
-      "sic_label": "Mining > Mining And Quarrying Of Nonmetallic Minerals, Except Fuels > Miscellaneous Nonmetallic Minerals, Except",
-      "sic_label_normalized": "mining > mining and quarrying of nonmetallic minerals, except fuels > miscellaneous nonmetallic minerals, except",
-      "f1_score": 0.0,
+      "sic_label": "Manufacturing > Food And Kindred Products > Fats And Oils",
+      "sic_label_normalized": "manufacturing > food and kindred products > fats and oils",
+      "f1_score": null,
       "sic_codes": [
-        "149"
+        "207"
       ],
-      "sic_code_original": "149",
+      "sic_code_original": "207",
       "cpc_codes": [
-        "C03"
+        "F16N"
       ],
       "is_underperforming": true,
       "is_division_expanded": false
     },
     {
-      "sic_label": "Mining > Oil And Gas Extraction > Natural Gas Liquids",
-      "sic_label_normalized": "mining > oil and gas extraction > natural gas liquids",
-      "f1_score": 0.0,
+      "sic_label": "Manufacturing > Food And Kindred Products > Food And Kindred Products",
+      "sic_label_normalized": "manufacturing > food and kindred products > food and kindred products",
+      "f1_score": null,
       "sic_codes": [
-        "132"
+        "20"
       ],
-      "sic_code_original": "132",
+      "sic_code_original": "20",
       "cpc_codes": [
-        "F02M"
+        "C13",
+        "A21",
+        "A23C",
+        "A23"
       ],
       "is_underperforming": true,
       "is_division_expanded": false
     },
     {
-      "sic_label": "Public Administration > Administration Of Economic Programs > Regulation And Administration Of",
-      "sic_label_normalized": "public administration > administration of economic programs > regulation and administration of",
-      "f1_score": 0.0,
+      "sic_label": "Manufacturing > Food And Kindred Products > Grain Mill Products",
+      "sic_label_normalized": "manufacturing > food and kindred products > grain mill products",
+      "f1_score": null,
       "sic_codes": [
-        "963"
+        "204"
       ],
-      "sic_code_original": "963",
+      "sic_code_original": "204",
       "cpc_codes": [
-        "G05"
+        "B02"
       ],
       "is_underperforming": true,
       "is_division_expanded": false
@@ -181,7 +464,7 @@
     {
       "sic_label": "Manufacturing > Industrial And Commercial Machinery And Computer Equipment > Computer And Office Equipment",
       "sic_label_normalized": "manufacturing > industrial and commercial machinery and computer equipment > computer and office equipment",
-      "f1_score": 0.04081632653061225,
+      "f1_score": null,
       "sic_codes": [
         "357"
       ],
@@ -198,193 +481,43 @@
       "is_division_expanded": false
     },
     {
-      "sic_label": "Manufacturing > Measuring, Analyzing, And Controlling Instruments; Photographic, Medical And Optical Goods; Watches And Clocks > Laboratory Apparatus And Analytical, Optical, Measuring, and Controlling Instruments",
-      "sic_label_normalized": "manufacturing > measuring, analyzing, and controlling instruments; photographic, medical and optical goods; watches and clocks > laboratory apparatus and analytical, optical, measuring, and controlling instruments",
-      "f1_score": 0.10909090909090909,
+      "sic_label": "Manufacturing > Industrial And Commercial Machinery And Computer Equipment > Farm And Garden Machinery And Equipment",
+      "sic_label_normalized": "manufacturing > industrial and commercial machinery and computer equipment > farm and garden machinery and equipment",
+      "f1_score": null,
       "sic_codes": [
-        "382"
+        "352"
       ],
-      "sic_code_original": "382",
+      "sic_code_original": "352",
       "cpc_codes": [
-        "B01L"
+        "A01C"
       ],
       "is_underperforming": true,
       "is_division_expanded": false
     },
     {
-      "sic_label": "Manufacturing > Apparel And Other Finished Products Made From Fabrics And Similar Materials > Apparel And Other Finished Products Made From Fabrics And Similar Materials",
-      "sic_label_normalized": "manufacturing > apparel and other finished products made from fabrics and similar materials > apparel and other finished products made from fabrics and similar materials",
-      "f1_score": 0.11363636363636363,
+      "sic_label": "Manufacturing > Industrial And Commercial Machinery And Computer Equipment > Industrial And Commercial Machinery And Computer Equipment",
+      "sic_label_normalized": "manufacturing > industrial and commercial machinery and computer equipment > industrial and commercial machinery and computer equipment",
+      "f1_score": null,
       "sic_codes": [
-        "23"
+        "35"
       ],
-      "sic_code_original": "23",
+      "sic_code_original": "35",
       "cpc_codes": [
-        "A41",
-        "A42B",
-        "C14"
+        "G07C"
       ],
       "is_underperforming": true,
       "is_division_expanded": false
     },
     {
-      "sic_label": "Manufacturing > Stone, Clay, Glass, And Concrete Products > Abrasive, Asbestos, And Miscellaneous",
-      "sic_label_normalized": "manufacturing > stone, clay, glass, and concrete products > abrasive, asbestos, and miscellaneous",
-      "f1_score": 0.12765957446808512,
+      "sic_label": "Manufacturing > Industrial And Commercial Machinery And Computer Equipment > Metalworking Machinery And Equipment",
+      "sic_label_normalized": "manufacturing > industrial and commercial machinery and computer equipment > metalworking machinery and equipment",
+      "f1_score": null,
       "sic_codes": [
-        "329"
+        "354"
       ],
-      "sic_code_original": "329",
+      "sic_code_original": "354",
       "cpc_codes": [
-        "B24C"
-      ],
-      "is_underperforming": true,
-      "is_division_expanded": false
-    },
-    {
-      "sic_label": "Manufacturing > Industrial And Commercial Machinery And Computer Equipment > Refrigeration And Service Industry Machinery",
-      "sic_label_normalized": "manufacturing > industrial and commercial machinery and computer equipment > refrigeration and service industry machinery",
-      "f1_score": 0.18181818181818182,
-      "sic_codes": [
-        "358"
-      ],
-      "sic_code_original": "358",
-      "cpc_codes": [
-        "B04"
-      ],
-      "is_underperforming": true,
-      "is_division_expanded": false
-    },
-    {
-      "sic_label": "Manufacturing > Stone, Clay, Glass, And Concrete Products > Pottery And Related Products",
-      "sic_label_normalized": "manufacturing > stone, clay, glass, and concrete products > pottery and related products",
-      "f1_score": 0.18181818181818182,
-      "sic_codes": [
-        "326"
-      ],
-      "sic_code_original": "326",
-      "cpc_codes": [
-        "F27"
-      ],
-      "is_underperforming": true,
-      "is_division_expanded": false
-    },
-    {
-      "sic_label": "Manufacturing > Electronic And Other Electrical Equipment And Components, Except Computer Equipment > Communications Equipment",
-      "sic_label_normalized": "manufacturing > electronic and other electrical equipment and components, except computer equipment > communications equipment",
-      "f1_score": 0.1891891891891892,
-      "sic_codes": [
-        "366"
-      ],
-      "sic_code_original": "366",
-      "cpc_codes": [
-        "G08B"
-      ],
-      "is_underperforming": true,
-      "is_division_expanded": false
-    },
-    {
-      "sic_label": "Manufacturing > Fabricated Metal Products, Except Machinery And Transportation Equipment > Metal Forgings And Stampings",
-      "sic_label_normalized": "manufacturing > fabricated metal products, except machinery and transportation equipment > metal forgings and stampings",
-      "f1_score": 0.25757575757575757,
-      "sic_codes": [
-        "346"
-      ],
-      "sic_code_original": "346",
-      "cpc_codes": [
-        "B21K"
-      ],
-      "is_underperforming": true,
-      "is_division_expanded": false
-    },
-    {
-      "sic_label": "Manufacturing > Miscellaneous Manufacturing Industries > Miscellaneous Manufacturing Industries",
-      "sic_label_normalized": "manufacturing > miscellaneous manufacturing industries > miscellaneous manufacturing industries",
-      "f1_score": 0.26519337016574585,
-      "sic_codes": [
-        "39"
-      ],
-      "sic_code_original": "39",
-      "cpc_codes": [
-        "B33",
-        "A44",
-        "G10",
-        "B43"
-      ],
-      "is_underperforming": true,
-      "is_division_expanded": false
-    },
-    {
-      "sic_label": "Manufacturing > Petroleum Refining And Related Industries > Miscellaneous Products Of Petroleum And Coal",
-      "sic_label_normalized": "manufacturing > petroleum refining and related industries > miscellaneous products of petroleum and coal",
-      "f1_score": 0.30434782608695654,
-      "sic_codes": [
-        "299"
-      ],
-      "sic_code_original": "299",
-      "cpc_codes": [
-        "F02",
-        "F03H",
-        "F23B",
-        "F23C",
-        "F23K"
-      ],
-      "is_underperforming": true,
-      "is_division_expanded": false
-    },
-    {
-      "sic_label": "Construction > Construction Special Trade Contractors > Carpentry And Floor Work",
-      "sic_label_normalized": "construction > construction special trade contractors > carpentry and floor work",
-      "f1_score": 0.3222222222222222,
-      "sic_codes": [
-        "175"
-      ],
-      "sic_code_original": "175",
-      "cpc_codes": [
-        "A47B"
-      ],
-      "is_underperforming": true,
-      "is_division_expanded": false
-    },
-    {
-      "sic_label": "Transportation, Communications, Electric, Gas, And Sanitary Services > Railroad Transportation > Railroad Transportation",
-      "sic_label_normalized": "transportation, communications, electric, gas, and sanitary services > railroad transportation > railroad transportation",
-      "f1_score": 0.3272727272727273,
-      "sic_codes": [
-        "40"
-      ],
-      "sic_code_original": "40",
-      "cpc_codes": [
-        "G08G",
-        "G09D"
-      ],
-      "is_underperforming": true,
-      "is_division_expanded": false
-    },
-    {
-      "sic_label": "Manufacturing > Primary Metal Industries > Primary Smelting And Refining Of Nonferrous",
-      "sic_label_normalized": "manufacturing > primary metal industries > primary smelting and refining of nonferrous",
-      "f1_score": 0.3278688524590164,
-      "sic_codes": [
-        "333"
-      ],
-      "sic_code_original": "333",
-      "cpc_codes": [
-        "F23J"
-      ],
-      "is_underperforming": true,
-      "is_division_expanded": false
-    },
-    {
-      "sic_label": "Public Administration > National Security And International Affairs > National Security",
-      "sic_label_normalized": "public administration > national security and international affairs > national security",
-      "f1_score": 0.33333333333333337,
-      "sic_codes": [
-        "971"
-      ],
-      "sic_code_original": "971",
-      "cpc_codes": [
-        "G21"
+        "G05G"
       ],
       "is_underperforming": true,
       "is_division_expanded": false
@@ -392,7 +525,7 @@
     {
       "sic_label": "Manufacturing > Leather And Leather Products > Luggage",
       "sic_label_normalized": "manufacturing > leather and leather products > luggage",
-      "f1_score": 0.3529411764705882,
+      "f1_score": null,
       "sic_codes": [
         "316"
       ],
@@ -404,136 +537,543 @@
       "is_division_expanded": false
     },
     {
-      "sic_label": "Manufacturing > Paper And Allied Products > Paper Mills",
-      "sic_label_normalized": "manufacturing > paper and allied products > paper mills",
-      "f1_score": 0.36666666666666664,
+      "sic_label": "Manufacturing > Lumber And Wood Products, Except Furniture > Miscellaneous Wood Products",
+      "sic_label_normalized": "manufacturing > lumber and wood products, except furniture > miscellaneous wood products",
+      "f1_score": null,
       "sic_codes": [
-        "262"
+        "249"
       ],
-      "sic_code_original": "262",
+      "sic_code_original": "249",
       "cpc_codes": [
-        "F16H"
+        "G10"
       ],
       "is_underperforming": true,
       "is_division_expanded": false
     },
     {
-      "sic_label": "Manufacturing > Fabricated Metal Products, Except Machinery And Transportation Equipment > Cutlery, Handtools, And General Hardware",
-      "sic_label_normalized": "manufacturing > fabricated metal products, except machinery and transportation equipment > cutlery, handtools, and general hardware",
-      "f1_score": 0.36799999999999994,
+      "sic_label": "Manufacturing > Manufacturing > Manufacturing",
+      "sic_label_normalized": "manufacturing > manufacturing > manufacturing",
+      "f1_score": null,
       "sic_codes": [
-        "342"
+        "2011",
+        "2013",
+        "2015",
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2026",
+        "2032",
+        "2033",
+        "2034",
+        "2035",
+        "2037",
+        "2038",
+        "2041",
+        "2043",
+        "2044",
+        "2045",
+        "2046",
+        "2047",
+        "2048",
+        "2051",
+        "2052",
+        "2053",
+        "2061",
+        "2062",
+        "2063",
+        "2064",
+        "2066",
+        "2067",
+        "2068",
+        "2074",
+        "2075",
+        "2076",
+        "2077",
+        "2079",
+        "2082",
+        "2083",
+        "2084",
+        "2085",
+        "2086",
+        "2087",
+        "2091",
+        "2092",
+        "2095",
+        "2096",
+        "2097",
+        "2098",
+        "2099",
+        "2111",
+        "2121",
+        "2131",
+        "2141",
+        "2211",
+        "2221",
+        "2231",
+        "2241",
+        "2251",
+        "2252",
+        "2253",
+        "2254",
+        "2257",
+        "2258",
+        "2259",
+        "2261",
+        "2262",
+        "2269",
+        "2273",
+        "2281",
+        "2282",
+        "2284",
+        "2295",
+        "2296",
+        "2297",
+        "2298",
+        "2299",
+        "2311",
+        "2321",
+        "2322",
+        "2323",
+        "2325",
+        "2326",
+        "2329",
+        "2331",
+        "2335",
+        "2337",
+        "2339",
+        "2341",
+        "2342",
+        "2353",
+        "2361",
+        "2369",
+        "2371",
+        "2381",
+        "2384",
+        "2385",
+        "2386",
+        "2387",
+        "2389",
+        "2391",
+        "2392",
+        "2393",
+        "2394",
+        "2395",
+        "2396",
+        "2397",
+        "2399",
+        "2411",
+        "2421",
+        "2426",
+        "2429",
+        "2431",
+        "2434",
+        "2435",
+        "2436",
+        "2439",
+        "2441",
+        "2448",
+        "2449",
+        "2451",
+        "2452",
+        "2491",
+        "2493",
+        "2499",
+        "2511",
+        "2512",
+        "2514",
+        "2515",
+        "2517",
+        "2519",
+        "2521",
+        "2522",
+        "2531",
+        "2541",
+        "2542",
+        "2591",
+        "2599",
+        "2611",
+        "2621",
+        "2631",
+        "2652",
+        "2653",
+        "2655",
+        "2656",
+        "2657",
+        "2671",
+        "2672",
+        "2673",
+        "2674",
+        "2675",
+        "2676",
+        "2677",
+        "2678",
+        "2679",
+        "2711",
+        "2721",
+        "2731",
+        "2732",
+        "2741",
+        "2752",
+        "2754",
+        "2759",
+        "2761",
+        "2771",
+        "2782",
+        "2789",
+        "2791",
+        "2796",
+        "2812",
+        "2813",
+        "2816",
+        "2819",
+        "2821",
+        "2822",
+        "2823",
+        "2824",
+        "2833",
+        "2834",
+        "2835",
+        "2836",
+        "2841",
+        "2842",
+        "2843",
+        "2844",
+        "2851",
+        "2861",
+        "2865",
+        "2869",
+        "2873",
+        "2874",
+        "2875",
+        "2879",
+        "2891",
+        "2892",
+        "2893",
+        "2895",
+        "2899",
+        "2911",
+        "2951",
+        "2952",
+        "2992",
+        "2999",
+        "3011",
+        "3021",
+        "3052",
+        "3053",
+        "3061",
+        "3069",
+        "3081",
+        "3082",
+        "3083",
+        "3084",
+        "3085",
+        "3086",
+        "3087",
+        "3088",
+        "3089",
+        "3111",
+        "3131",
+        "3142",
+        "3143",
+        "3144",
+        "3149",
+        "3151",
+        "3161",
+        "3171",
+        "3172",
+        "3199",
+        "3211",
+        "3221",
+        "3229",
+        "3231",
+        "3241",
+        "3251",
+        "3253",
+        "3255",
+        "3259",
+        "3261",
+        "3262",
+        "3263",
+        "3264",
+        "3269",
+        "3271",
+        "3272",
+        "3273",
+        "3274",
+        "3275",
+        "3281",
+        "3291",
+        "3292",
+        "3295",
+        "3296",
+        "3297",
+        "3299",
+        "3312",
+        "3313",
+        "3315",
+        "3316",
+        "3317",
+        "3321",
+        "3322",
+        "3324",
+        "3325",
+        "3331",
+        "3334",
+        "3339",
+        "3341",
+        "3351",
+        "3353",
+        "3354",
+        "3355",
+        "3356",
+        "3357",
+        "3363",
+        "3364",
+        "3365",
+        "3366",
+        "3369",
+        "3398",
+        "3399",
+        "3411",
+        "3412",
+        "3421",
+        "3423",
+        "3425",
+        "3429",
+        "3431",
+        "3432",
+        "3433",
+        "3441",
+        "3442",
+        "3443",
+        "3444",
+        "3446",
+        "3448",
+        "3449",
+        "3451",
+        "3452",
+        "3462",
+        "3463",
+        "3465",
+        "3466",
+        "3469",
+        "3471",
+        "3479",
+        "3482",
+        "3483",
+        "3484",
+        "3489",
+        "3491",
+        "3492",
+        "3493",
+        "3494",
+        "3495",
+        "3496",
+        "3497",
+        "3498",
+        "3499",
+        "3511",
+        "3519",
+        "3523",
+        "3524",
+        "3531",
+        "3532",
+        "3533",
+        "3534",
+        "3535",
+        "3536",
+        "3537",
+        "3541",
+        "3542",
+        "3543",
+        "3544",
+        "3545",
+        "3546",
+        "3547",
+        "3548",
+        "3549",
+        "3552",
+        "3553",
+        "3554",
+        "3555",
+        "3556",
+        "3559",
+        "3561",
+        "3562",
+        "3563",
+        "3564",
+        "3565",
+        "3566",
+        "3567",
+        "3568",
+        "3569",
+        "3571",
+        "3572",
+        "3575",
+        "3577",
+        "3578",
+        "3579",
+        "3581",
+        "3582",
+        "3585",
+        "3586",
+        "3589",
+        "3592",
+        "3593",
+        "3594",
+        "3596",
+        "3599",
+        "3612",
+        "3613",
+        "3621",
+        "3624",
+        "3625",
+        "3629",
+        "3631",
+        "3632",
+        "3633",
+        "3634",
+        "3635",
+        "3639",
+        "3641",
+        "3643",
+        "3644",
+        "3645",
+        "3646",
+        "3647",
+        "3648",
+        "3651",
+        "3652",
+        "3661",
+        "3663",
+        "3669",
+        "3671",
+        "3672",
+        "3674",
+        "3675",
+        "3676",
+        "3677",
+        "3678",
+        "3679",
+        "3691",
+        "3692",
+        "3694",
+        "3695",
+        "3699",
+        "3711",
+        "3713",
+        "3714",
+        "3715",
+        "3716",
+        "3721",
+        "3724",
+        "3728",
+        "3731",
+        "3732",
+        "3743",
+        "3751",
+        "3761",
+        "3764",
+        "3769",
+        "3792",
+        "3795",
+        "3799",
+        "3812",
+        "3821",
+        "3822",
+        "3823",
+        "3824",
+        "3825",
+        "3826",
+        "3827",
+        "3829",
+        "3841",
+        "3842",
+        "3843",
+        "3844",
+        "3845",
+        "3851",
+        "3861",
+        "3873",
+        "3911",
+        "3914",
+        "3915",
+        "3931",
+        "3942",
+        "3944",
+        "3949",
+        "3951",
+        "3952",
+        "3953",
+        "3955",
+        "3961",
+        "3965",
+        "3991",
+        "3993",
+        "3995",
+        "3996",
+        "3999"
       ],
-      "sic_code_original": "342",
+      "sic_code_original": "D",
       "cpc_codes": [
-        "B25",
-        "A45D"
+        "A24",
+        "D",
+        "A47",
+        "B65",
+        "C",
+        "B29",
+        "F",
+        "G05B",
+        "B60"
+      ],
+      "is_underperforming": true,
+      "is_division_expanded": true
+    },
+    {
+      "sic_label": "Manufacturing > Measuring, Analyzing, And Controlling Instruments; Photographic, Medical And Optical Goods; Watches And Clocks > Laboratory Apparatus And Analytical, Optical, Measuring, and Controlling Instruments",
+      "sic_label_normalized": "manufacturing > measuring, analyzing, and controlling instruments; photographic, medical and optical goods; watches and clocks > laboratory apparatus and analytical, optical, measuring, and controlling instruments",
+      "f1_score": null,
+      "sic_codes": [
+        "382"
+      ],
+      "sic_code_original": "382",
+      "cpc_codes": [
+        "G02B"
       ],
       "is_underperforming": true,
       "is_division_expanded": false
     },
     {
-      "sic_label": "Construction > Heavy Construction Other Than Building Construction Contractors > Heavy Construction Other Than Building Construction Contractors",
-      "sic_label_normalized": "construction > heavy construction other than building construction contractors > heavy construction other than building construction contractors",
-      "f1_score": 0.3685800604229607,
+      "sic_label": "Manufacturing > Measuring, Analyzing, And Controlling Instruments; Photographic, Medical And Optical Goods; Watches And Clocks > Measuring, Analyzing, And Controlling Instruments; Photographic, Medical And Optical Goods; Watches And Clocks",
+      "sic_label_normalized": "manufacturing > measuring, analyzing, and controlling instruments; photographic, medical and optical goods; watches and clocks > measuring, analyzing, and controlling instruments; photographic, medical and optical goods; watches and clocks",
+      "f1_score": null,
       "sic_codes": [
-        "16"
+        "38"
       ],
-      "sic_code_original": "16",
+      "sic_code_original": "38",
       "cpc_codes": [
-        "B66"
+        "G01",
+        "G04D",
+        "G03B",
+        "G06M",
+        "A62B",
+        "G03C"
       ],
       "is_underperforming": true,
       "is_division_expanded": false
     },
     {
-      "sic_label": "Manufacturing > Apparel And Other Finished Products Made From Fabrics And Similar Materials > Men's And Boys' Furnishings, Work Clothing, And Allied Garments",
-      "sic_label_normalized": "manufacturing > apparel and other finished products made from fabrics and similar materials > men's and boys' furnishings, work clothing, and allied garments",
-      "f1_score": 0.36879432624113473,
+      "sic_label": "Manufacturing > Measuring, Analyzing, And Controlling Instruments; Photographic, Medical And Optical Goods; Watches And Clocks > Search, Detection, Navigation, Guidance, Aeronautical, and Nautical Systems, Instruments, and Equipment",
+      "sic_label_normalized": "manufacturing > measuring, analyzing, and controlling instruments; photographic, medical and optical goods; watches and clocks > search, detection, navigation, guidance, aeronautical, and nautical systems, instruments, and equipment",
+      "f1_score": null,
       "sic_codes": [
-        "232"
+        "381"
       ],
-      "sic_code_original": "232",
+      "sic_code_original": "381",
       "cpc_codes": [
-        "A43"
-      ],
-      "is_underperforming": true,
-      "is_division_expanded": false
-    },
-    {
-      "sic_label": "Manufacturing > Transportation Equipment > Motorcycles, Bicycles, And Parts",
-      "sic_label_normalized": "manufacturing > transportation equipment > motorcycles, bicycles, and parts",
-      "f1_score": 0.3703703703703703,
-      "sic_codes": [
-        "375"
-      ],
-      "sic_code_original": "375",
-      "cpc_codes": [
-        "B62J"
-      ],
-      "is_underperforming": true,
-      "is_division_expanded": false
-    },
-    {
-      "sic_label": "Transportation, Communications, Electric, Gas, And Sanitary Services > Electric, Gas, And Sanitary Services > Gas Production And Distribution",
-      "sic_label_normalized": "transportation, communications, electric, gas, and sanitary services > electric, gas, and sanitary services > gas production and distribution",
-      "f1_score": 0.3773584905660377,
-      "sic_codes": [
-        "492"
-      ],
-      "sic_code_original": "492",
-      "cpc_codes": [
-        "Y02E"
-      ],
-      "is_underperforming": true,
-      "is_division_expanded": false
-    },
-    {
-      "sic_label": "Manufacturing > Tobacco Products > Tobacco Products",
-      "sic_label_normalized": "manufacturing > tobacco products > tobacco products",
-      "f1_score": 0.38888888888888895,
-      "sic_codes": [
-        "21"
-      ],
-      "sic_code_original": "21",
-      "cpc_codes": [
-        "F23Q"
-      ],
-      "is_underperforming": true,
-      "is_division_expanded": false
-    },
-    {
-      "sic_label": "Manufacturing > Primary Metal Industries > Steel Works, Blast Furnaces, And Rolling And Finishing Mills",
-      "sic_label_normalized": "manufacturing > primary metal industries > steel works, blast furnaces, and rolling and finishing mills",
-      "f1_score": 0.39306358381502887,
-      "sic_codes": [
-        "331"
-      ],
-      "sic_code_original": "331",
-      "cpc_codes": [
-        "B21H",
-        "F23N"
-      ],
-      "is_underperforming": true,
-      "is_division_expanded": false
-    },
-    {
-      "sic_label": "Manufacturing > Electronic And Other Electrical Equipment And Components, Except Computer Equipment > Electronic And Other Electrical Equipment And Components, Except Computer Equipment",
-      "sic_label_normalized": "manufacturing > electronic and other electrical equipment and components, except computer equipment > electronic and other electrical equipment and components, except computer equipment",
-      "f1_score": 0.3956521739130434,
-      "sic_codes": [
-        "36"
-      ],
-      "sic_code_original": "36",
-      "cpc_codes": [
-        "H01",
-        "G07",
-        "H05K",
-        "G09B",
-        "H02",
-        "G08C",
-        "Y04S",
-        "H04"
+        "G06V",
+        "G08C"
       ],
       "is_underperforming": true,
       "is_division_expanded": false
@@ -541,7 +1081,7 @@
     {
       "sic_label": "Manufacturing > Miscellaneous Manufacturing Industries > Dolls, Toys, Games And Sporting And Athletic",
       "sic_label_normalized": "manufacturing > miscellaneous manufacturing industries > dolls, toys, games and sporting and athletic",
-      "f1_score": 0.4067796610169491,
+      "f1_score": null,
       "sic_codes": [
         "394"
       ],
@@ -554,126 +1094,212 @@
       "is_division_expanded": false
     },
     {
-      "sic_label": "Manufacturing > Fabricated Metal Products, Except Machinery And Transportation Equipment > Miscellaneous Fabricated Metal Products",
-      "sic_label_normalized": "manufacturing > fabricated metal products, except machinery and transportation equipment > miscellaneous fabricated metal products",
-      "f1_score": 0.4073033707865169,
+      "sic_label": "Manufacturing > Miscellaneous Manufacturing Industries > Miscellaneous Manufacturing Industries",
+      "sic_label_normalized": "manufacturing > miscellaneous manufacturing industries > miscellaneous manufacturing industries",
+      "f1_score": null,
       "sic_codes": [
-        "349"
+        "39"
       ],
-      "sic_code_original": "349",
+      "sic_code_original": "39",
       "cpc_codes": [
-        "B21G"
+        "A44",
+        "B43",
+        "B33"
       ],
       "is_underperforming": true,
       "is_division_expanded": false
     },
     {
-      "sic_label": "Manufacturing > Paper And Allied Products > Converted Paper And Paperboard Products, Except",
-      "sic_label_normalized": "manufacturing > paper and allied products > converted paper and paperboard products, except",
-      "f1_score": 0.41379310344827586,
+      "sic_label": "Manufacturing > Paper And Allied Products > Paper And Allied Products",
+      "sic_label_normalized": "manufacturing > paper and allied products > paper and allied products",
+      "f1_score": null,
       "sic_codes": [
-        "267"
+        "26"
       ],
-      "sic_code_original": "267",
+      "sic_code_original": "26",
       "cpc_codes": [
-        "B31D"
+        "B30",
+        "B31B"
       ],
       "is_underperforming": true,
       "is_division_expanded": false
     },
     {
-      "sic_label": "Manufacturing > Electronic And Other Electrical Equipment And Components, Except Computer Equipment > Electronic Components And Accessories",
-      "sic_label_normalized": "manufacturing > electronic and other electrical equipment and components, except computer equipment > electronic components and accessories",
-      "f1_score": 0.41595441595441596,
+      "sic_label": "Manufacturing > Petroleum Refining And Related Industries > Miscellaneous Products Of Petroleum And Coal",
+      "sic_label_normalized": "manufacturing > petroleum refining and related industries > miscellaneous products of petroleum and coal",
+      "f1_score": null,
       "sic_codes": [
-        "367"
+        "299"
       ],
-      "sic_code_original": "367",
+      "sic_code_original": "299",
       "cpc_codes": [
-        "G04G"
+        "F02",
+        "F23B",
+        "F23C",
+        "F23J",
+        "F23K",
+        "F23R"
       ],
       "is_underperforming": true,
       "is_division_expanded": false
     },
     {
-      "sic_label": "Mining > Metal Mining > Metal Mining",
-      "sic_label_normalized": "mining > metal mining > metal mining",
-      "f1_score": 0.4166666666666667,
+      "sic_label": "Manufacturing > Petroleum Refining And Related Industries > Petroleum Refining",
+      "sic_label_normalized": "manufacturing > petroleum refining and related industries > petroleum refining",
+      "f1_score": null,
       "sic_codes": [
-        "10"
+        "291"
       ],
-      "sic_code_original": "10",
+      "sic_code_original": "291",
       "cpc_codes": [
-        "C22B",
-        "C22"
+        "F02M"
       ],
       "is_underperforming": true,
       "is_division_expanded": false
     },
     {
-      "sic_label": "Services > Engineering, Accounting, Research, Management, And Related Services > Research, Development, And Testing Services",
-      "sic_label_normalized": "services > engineering, accounting, research, management, and related services > research, development, and testing services",
-      "f1_score": 0.41784037558685444,
+      "sic_label": "Manufacturing > Primary Metal Industries > Primary Metal Industries",
+      "sic_label_normalized": "manufacturing > primary metal industries > primary metal industries",
+      "f1_score": null,
       "sic_codes": [
-        "873"
+        "33"
       ],
-      "sic_code_original": "873",
+      "sic_code_original": "33",
       "cpc_codes": [
-        "Y02"
+        "B22"
       ],
       "is_underperforming": true,
       "is_division_expanded": false
     },
     {
-      "sic_label": "Manufacturing > Fabricated Metal Products, Except Machinery And Transportation Equipment > Fabricated Metal Products, Except Machinery And Transportation Equipment",
-      "sic_label_normalized": "manufacturing > fabricated metal products, except machinery and transportation equipment > fabricated metal products, except machinery and transportation equipment",
-      "f1_score": 0.4219725343320848,
+      "sic_label": "Manufacturing > Primary Metal Industries > Steel Works, Blast Furnaces, And Rolling And Finishing Mills",
+      "sic_label_normalized": "manufacturing > primary metal industries > steel works, blast furnaces, and rolling and finishing mills",
+      "f1_score": null,
       "sic_codes": [
-        "34"
+        "331"
       ],
-      "sic_code_original": "34",
+      "sic_code_original": "331",
       "cpc_codes": [
-        "B23P",
-        "F16B",
-        "F23M",
-        "F41C",
-        "B21C"
+        "B21H",
+        "F23N"
       ],
       "is_underperforming": true,
       "is_division_expanded": false
     },
     {
-      "sic_label": "Services > Business Services > Business Services",
-      "sic_label_normalized": "services > business services > business services",
-      "f1_score": 0.44789037143887483,
+      "sic_label": "Manufacturing > Printing, Publishing, And Allied Industries > Printing, Publishing, And Allied Industries",
+      "sic_label_normalized": "manufacturing > printing, publishing, and allied industries > printing, publishing, and allied industries",
+      "f1_score": null,
       "sic_codes": [
-        "73"
+        "27"
       ],
-      "sic_code_original": "73",
+      "sic_code_original": "27",
       "cpc_codes": [
-        "G09F"
+        "B41",
+        "G03D",
+        "G03F",
+        "G03G",
+        "G06T",
+        "B42"
       ],
       "is_underperforming": true,
       "is_division_expanded": false
     },
     {
-      "sic_label": "Manufacturing > Measuring, Analyzing, And Controlling Instruments; Photographic, Medical And Optical Goods; Watches And Clocks > Measuring, Analyzing, And Controlling Instruments; Photographic, Medical And Optical Goods; Watches And Clocks",
-      "sic_label_normalized": "manufacturing > measuring, analyzing, and controlling instruments; photographic, medical and optical goods; watches and clocks > measuring, analyzing, and controlling instruments; photographic, medical and optical goods; watches and clocks",
-      "f1_score": 0.46070460704607047,
+      "sic_label": "Manufacturing > Rubber And Miscellaneous Plastics Products > Gaskets, Packing, And Sealing Devices And Rubber",
+      "sic_label_normalized": "manufacturing > rubber and miscellaneous plastics products > gaskets, packing, and sealing devices and rubber",
+      "f1_score": null,
       "sic_codes": [
-        "38"
+        "305"
       ],
-      "sic_code_original": "38",
+      "sic_code_original": "305",
       "cpc_codes": [
-        "G01",
-        "G04D",
-        "G02B",
-        "G04F",
-        "G06M",
-        "G09G",
-        "G12",
-        "G02",
-        "G04"
+        "F16T"
+      ],
+      "is_underperforming": true,
+      "is_division_expanded": false
+    },
+    {
+      "sic_label": "Manufacturing > Rubber And Miscellaneous Plastics Products > Rubber And Miscellaneous Plastics Products",
+      "sic_label_normalized": "manufacturing > rubber and miscellaneous plastics products > rubber and miscellaneous plastics products",
+      "f1_score": null,
+      "sic_codes": [
+        "30"
+      ],
+      "sic_code_original": "30",
+      "cpc_codes": [
+        "B60C",
+        "F16L"
+      ],
+      "is_underperforming": true,
+      "is_division_expanded": false
+    },
+    {
+      "sic_label": "Manufacturing > Stone, Clay, Glass, And Concrete Products > Abrasive, Asbestos, And Miscellaneous",
+      "sic_label_normalized": "manufacturing > stone, clay, glass, and concrete products > abrasive, asbestos, and miscellaneous",
+      "f1_score": null,
+      "sic_codes": [
+        "329"
+      ],
+      "sic_code_original": "329",
+      "cpc_codes": [
+        "B24C"
+      ],
+      "is_underperforming": true,
+      "is_division_expanded": false
+    },
+    {
+      "sic_label": "Manufacturing > Stone, Clay, Glass, And Concrete Products > Glass Products, Made Of Purchased Glass",
+      "sic_label_normalized": "manufacturing > stone, clay, glass, and concrete products > glass products, made of purchased glass",
+      "f1_score": null,
+      "sic_codes": [
+        "323"
+      ],
+      "sic_code_original": "323",
+      "cpc_codes": [
+        "G02C"
+      ],
+      "is_underperforming": true,
+      "is_division_expanded": false
+    },
+    {
+      "sic_label": "Manufacturing > Stone, Clay, Glass, And Concrete Products > Stone, Clay, Glass, And Concrete Products",
+      "sic_label_normalized": "manufacturing > stone, clay, glass, and concrete products > stone, clay, glass, and concrete products",
+      "f1_score": null,
+      "sic_codes": [
+        "32"
+      ],
+      "sic_code_original": "32",
+      "cpc_codes": [
+        "F27"
+      ],
+      "is_underperforming": true,
+      "is_division_expanded": false
+    },
+    {
+      "sic_label": "Manufacturing > Tobacco Products > Tobacco Products",
+      "sic_label_normalized": "manufacturing > tobacco products > tobacco products",
+      "f1_score": null,
+      "sic_codes": [
+        "21"
+      ],
+      "sic_code_original": "21",
+      "cpc_codes": [
+        "F26"
+      ],
+      "is_underperforming": true,
+      "is_division_expanded": false
+    },
+    {
+      "sic_label": "Manufacturing > Transportation Equipment > Motorcycles, Bicycles, And Parts",
+      "sic_label_normalized": "manufacturing > transportation equipment > motorcycles, bicycles, and parts",
+      "f1_score": null,
+      "sic_codes": [
+        "375"
+      ],
+      "sic_code_original": "375",
+      "cpc_codes": [
+        "B62J"
       ],
       "is_underperforming": true,
       "is_division_expanded": false
@@ -681,7 +1307,7 @@
     {
       "sic_label": "Manufacturing > Transportation Equipment > Transportation Equipment",
       "sic_label_normalized": "manufacturing > transportation equipment > transportation equipment",
-      "f1_score": 0.4700315457413249,
+      "f1_score": null,
       "sic_codes": [
         "37"
       ],
@@ -696,18 +1322,493 @@
       "is_division_expanded": false
     },
     {
-      "sic_label": "Manufacturing > Rubber And Miscellaneous Plastics Products > Rubber And Miscellaneous Plastics Products",
-      "sic_label_normalized": "manufacturing > rubber and miscellaneous plastics products > rubber and miscellaneous plastics products",
-      "f1_score": 0.4908835904628331,
+      "sic_label": "Mining > Mining > Mining",
+      "sic_label_normalized": "mining > mining > mining",
+      "f1_score": null,
       "sic_codes": [
-        "30"
+        "1011",
+        "1021",
+        "1031",
+        "1041",
+        "1044",
+        "1061",
+        "1081",
+        "1094",
+        "1099",
+        "1221",
+        "1222",
+        "1231",
+        "1241",
+        "1311",
+        "1321",
+        "1381",
+        "1382",
+        "1389",
+        "1411",
+        "1422",
+        "1423",
+        "1429",
+        "1442",
+        "1446",
+        "1455",
+        "1459",
+        "1474",
+        "1475",
+        "1479",
+        "1481",
+        "1499"
       ],
-      "sic_code_original": "30",
+      "sic_code_original": "B",
       "cpc_codes": [
-        "B60C"
+        "E21"
+      ],
+      "is_underperforming": true,
+      "is_division_expanded": true
+    },
+    {
+      "sic_label": "Mining > Mining And Quarrying Of Nonmetallic Minerals, Except Fuels > Mining And Quarrying Of Nonmetallic Minerals, Except Fuels",
+      "sic_label_normalized": "mining > mining and quarrying of nonmetallic minerals, except fuels > mining and quarrying of nonmetallic minerals, except fuels",
+      "f1_score": null,
+      "sic_codes": [
+        "14"
+      ],
+      "sic_code_original": "14",
+      "cpc_codes": [
+        "B28",
+        "C04"
       ],
       "is_underperforming": true,
       "is_division_expanded": false
+    },
+    {
+      "sic_label": "Mining > Mining And Quarrying Of Nonmetallic Minerals, Except Fuels > Miscellaneous Nonmetallic Minerals, Except",
+      "sic_label_normalized": "mining > mining and quarrying of nonmetallic minerals, except fuels > miscellaneous nonmetallic minerals, except",
+      "f1_score": null,
+      "sic_codes": [
+        "149"
+      ],
+      "sic_code_original": "149",
+      "cpc_codes": [
+        "C03"
+      ],
+      "is_underperforming": true,
+      "is_division_expanded": false
+    },
+    {
+      "sic_label": "Mining > Oil And Gas Extraction > Crude Petroleum And Natural Gas",
+      "sic_label_normalized": "mining > oil and gas extraction > crude petroleum and natural gas",
+      "f1_score": null,
+      "sic_codes": [
+        "131"
+      ],
+      "sic_code_original": "131",
+      "cpc_codes": [
+        "C10B"
+      ],
+      "is_underperforming": true,
+      "is_division_expanded": false
+    },
+    {
+      "sic_label": "Public Administration > National Security And International Affairs > National Security",
+      "sic_label_normalized": "public administration > national security and international affairs > national security",
+      "f1_score": null,
+      "sic_codes": [
+        "971"
+      ],
+      "sic_code_original": "971",
+      "cpc_codes": [
+        "G21"
+      ],
+      "is_underperforming": true,
+      "is_division_expanded": false
+    },
+    {
+      "sic_label": "Services > Business Services > Business Services",
+      "sic_label_normalized": "services > business services > business services",
+      "f1_score": null,
+      "sic_codes": [
+        "73"
+      ],
+      "sic_code_original": "73",
+      "cpc_codes": [
+        "G09F"
+      ],
+      "is_underperforming": true,
+      "is_division_expanded": false
+    },
+    {
+      "sic_label": "Services > Business Services > Computer Programming, Data Processing, And Other Computer Related Services",
+      "sic_label_normalized": "services > business services > computer programming, data processing, and other computer related services",
+      "f1_score": null,
+      "sic_codes": [
+        "737"
+      ],
+      "sic_code_original": "737",
+      "cpc_codes": [
+        "G06F",
+        "G06K",
+        "G06N"
+      ],
+      "is_underperforming": true,
+      "is_division_expanded": false
+    },
+    {
+      "sic_label": "Services > Educational Services > Educational Services",
+      "sic_label_normalized": "services > educational services > educational services",
+      "f1_score": null,
+      "sic_codes": [
+        "82"
+      ],
+      "sic_code_original": "82",
+      "cpc_codes": [
+        "G16"
+      ],
+      "is_underperforming": true,
+      "is_division_expanded": false
+    },
+    {
+      "sic_label": "Services > Health Services > Health Services",
+      "sic_label_normalized": "services > health services > health services",
+      "f1_score": null,
+      "sic_codes": [
+        "80"
+      ],
+      "sic_code_original": "80",
+      "cpc_codes": [
+        "G16H"
+      ],
+      "is_underperforming": true,
+      "is_division_expanded": false
+    },
+    {
+      "sic_label": "Services > Miscellaneous Repair Services > Miscellaneous Repair Services",
+      "sic_label_normalized": "services > miscellaneous repair services > miscellaneous repair services",
+      "f1_score": null,
+      "sic_codes": [
+        "76"
+      ],
+      "sic_code_original": "76",
+      "cpc_codes": [
+        "G04"
+      ],
+      "is_underperforming": true,
+      "is_division_expanded": false
+    },
+    {
+      "sic_label": "Services > Services > Services",
+      "sic_label_normalized": "services > services > services",
+      "f1_score": null,
+      "sic_codes": [
+        "7011",
+        "7021",
+        "7032",
+        "7033",
+        "7041",
+        "7211",
+        "7212",
+        "7213",
+        "7215",
+        "7216",
+        "7217",
+        "7218",
+        "7219",
+        "7221",
+        "7231",
+        "7241",
+        "7251",
+        "7261",
+        "7291",
+        "7299",
+        "7311",
+        "7312",
+        "7313",
+        "7319",
+        "7322",
+        "7323",
+        "7331",
+        "7334",
+        "7335",
+        "7336",
+        "7338",
+        "7342",
+        "7349",
+        "7352",
+        "7353",
+        "7359",
+        "7361",
+        "7363",
+        "7371",
+        "7372",
+        "7373",
+        "7374",
+        "7375",
+        "7376",
+        "7377",
+        "7378",
+        "7379",
+        "7381",
+        "7382",
+        "7383",
+        "7384",
+        "7389",
+        "7513",
+        "7514",
+        "7515",
+        "7519",
+        "7521",
+        "7532",
+        "7533",
+        "7534",
+        "7536",
+        "7537",
+        "7538",
+        "7539",
+        "7542",
+        "7549",
+        "7622",
+        "7623",
+        "7629",
+        "7631",
+        "7641",
+        "7692",
+        "7694",
+        "7699",
+        "7812",
+        "7819",
+        "7822",
+        "7829",
+        "7832",
+        "7833",
+        "7841",
+        "7911",
+        "7922",
+        "7929",
+        "7933",
+        "7941",
+        "7948",
+        "7991",
+        "7992",
+        "7993",
+        "7996",
+        "7997",
+        "7999",
+        "8011",
+        "8021",
+        "8031",
+        "8041",
+        "8042",
+        "8043",
+        "8049",
+        "8051",
+        "8052",
+        "8059",
+        "8062",
+        "8063",
+        "8069",
+        "8071",
+        "8072",
+        "8082",
+        "8092",
+        "8093",
+        "8099",
+        "8111",
+        "8211",
+        "8221",
+        "8222",
+        "8231",
+        "8243",
+        "8244",
+        "8249",
+        "8299",
+        "8322",
+        "8331",
+        "8351",
+        "8361",
+        "8399",
+        "8412",
+        "8422",
+        "8611",
+        "8621",
+        "8631",
+        "8641",
+        "8651",
+        "8661",
+        "8699",
+        "8711",
+        "8712",
+        "8713",
+        "8721",
+        "8731",
+        "8732",
+        "8733",
+        "8734",
+        "8741",
+        "8742",
+        "8743",
+        "8744",
+        "8748",
+        "8811",
+        "8999"
+      ],
+      "sic_code_original": "I",
+      "cpc_codes": [
+        "A63",
+        "A61"
+      ],
+      "is_underperforming": true,
+      "is_division_expanded": true
+    },
+    {
+      "sic_label": "Transportation, Communications, Electric, Gas, And Sanitary Services > Communications > Communications",
+      "sic_label_normalized": "transportation, communications, electric, gas, and sanitary services > communications > communications",
+      "f1_score": null,
+      "sic_codes": [
+        "48"
+      ],
+      "sic_code_original": "48",
+      "cpc_codes": [
+        "H04",
+        "G08",
+        "Y02D"
+      ],
+      "is_underperforming": true,
+      "is_division_expanded": false
+    },
+    {
+      "sic_label": "Transportation, Communications, Electric, Gas, And Sanitary Services > Electric, Gas, And Sanitary Services > Electric, Gas, And Sanitary Services",
+      "sic_label_normalized": "transportation, communications, electric, gas, and sanitary services > electric, gas, and sanitary services > electric, gas, and sanitary services",
+      "f1_score": null,
+      "sic_codes": [
+        "49"
+      ],
+      "sic_code_original": "49",
+      "cpc_codes": [
+        "H"
+      ],
+      "is_underperforming": true,
+      "is_division_expanded": false
+    },
+    {
+      "sic_label": "Transportation, Communications, Electric, Gas, And Sanitary Services > Electric, Gas, And Sanitary Services > Gas Production And Distribution",
+      "sic_label_normalized": "transportation, communications, electric, gas, and sanitary services > electric, gas, and sanitary services > gas production and distribution",
+      "f1_score": null,
+      "sic_codes": [
+        "492"
+      ],
+      "sic_code_original": "492",
+      "cpc_codes": [
+        "Y02E"
+      ],
+      "is_underperforming": true,
+      "is_division_expanded": false
+    },
+    {
+      "sic_label": "Transportation, Communications, Electric, Gas, And Sanitary Services > Local And Suburban Transit And Interurban Highway Passenger Transportation > Local And Suburban Transit And Interurban Highway Passenger Transportation",
+      "sic_label_normalized": "transportation, communications, electric, gas, and sanitary services > local and suburban transit and interurban highway passenger transportation > local and suburban transit and interurban highway passenger transportation",
+      "f1_score": null,
+      "sic_codes": [
+        "41"
+      ],
+      "sic_code_original": "41",
+      "cpc_codes": [
+        "Y02T"
+      ],
+      "is_underperforming": true,
+      "is_division_expanded": false
+    },
+    {
+      "sic_label": "Transportation, Communications, Electric, Gas, And Sanitary Services > Railroad Transportation > Railroad Transportation",
+      "sic_label_normalized": "transportation, communications, electric, gas, and sanitary services > railroad transportation > railroad transportation",
+      "f1_score": null,
+      "sic_codes": [
+        "40"
+      ],
+      "sic_code_original": "40",
+      "cpc_codes": [
+        "G08G"
+      ],
+      "is_underperforming": true,
+      "is_division_expanded": false
+    },
+    {
+      "sic_label": "Transportation, Communications, Electric, Gas, And Sanitary Services > Transportation, Communications, Electric, Gas, And Sanitary Services > Transportation, Communications, Electric, Gas, And Sanitary Services",
+      "sic_label_normalized": "transportation, communications, electric, gas, and sanitary services > transportation, communications, electric, gas, and sanitary services > transportation, communications, electric, gas, and sanitary services",
+      "f1_score": null,
+      "sic_codes": [
+        "4011",
+        "4013",
+        "4111",
+        "4119",
+        "4121",
+        "4131",
+        "4141",
+        "4142",
+        "4151",
+        "4173",
+        "4212",
+        "4213",
+        "4214",
+        "4215",
+        "4221",
+        "4222",
+        "4225",
+        "4226",
+        "4231",
+        "4311",
+        "4412",
+        "4424",
+        "4432",
+        "4449",
+        "4481",
+        "4482",
+        "4489",
+        "4491",
+        "4492",
+        "4493",
+        "4499",
+        "4512",
+        "4513",
+        "4522",
+        "4581",
+        "4612",
+        "4613",
+        "4619",
+        "4724",
+        "4725",
+        "4729",
+        "4731",
+        "4741",
+        "4783",
+        "4785",
+        "4789",
+        "4812",
+        "4813",
+        "4822",
+        "4832",
+        "4833",
+        "4841",
+        "4899",
+        "4911",
+        "4922",
+        "4923",
+        "4924",
+        "4925",
+        "4931",
+        "4932",
+        "4939",
+        "4941",
+        "4952",
+        "4953",
+        "4959",
+        "4961",
+        "4971"
+      ],
+      "sic_code_original": "E",
+      "cpc_codes": [
+        "B"
+      ],
+      "is_underperforming": true,
+      "is_division_expanded": true
     }
   ]
 }
