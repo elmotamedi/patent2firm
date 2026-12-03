@@ -1,0 +1,3658 @@
+{
+    "A": {
+        "label": "Agriculture, Forestry, And Fishing",
+        "children": {
+            "01": {
+                "label": "Agricultural Production Crops",
+                "children": {
+                    "011": {
+                        "label": "Cash Grains",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "01"
+                    },
+                    "013": {
+                        "label": "Field Crops, Except Cash Grains",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "01"
+                    },
+                    "016": {
+                        "label": "Vegetables And Melons",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "01"
+                    },
+                    "017": {
+                        "label": "Fruits And Tree Nuts",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "01"
+                    },
+                    "018": {
+                        "label": "Horticultural Specialties",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "01"
+                    },
+                    "019": {
+                        "label": "General Farms, Primarily Crop",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "01"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "A"
+            },
+            "02": {
+                "label": "Agriculture production livestock and animal specialties",
+                "children": {
+                    "021": {
+                        "label": "Livestock, Except Dairy And Poultry",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "02"
+                    },
+                    "024": {
+                        "label": "Dairy Farms",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "02"
+                    },
+                    "025": {
+                        "label": "Poultry And Eggs",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "02"
+                    },
+                    "027": {
+                        "label": "Animal Specialties",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "02"
+                    },
+                    "029": {
+                        "label": "General Farms, Primarily Livestock And Animal",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "02"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "A"
+            },
+            "07": {
+                "label": "Agricultural Services",
+                "children": {
+                    "071": {
+                        "label": "Soil Preparation Services",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "07"
+                    },
+                    "072": {
+                        "label": "Crop Services",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "07"
+                    },
+                    "074": {
+                        "label": "Veterinary Services",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "07"
+                    },
+                    "075": {
+                        "label": "Animal Services, Except Veterinary",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "07"
+                    },
+                    "076": {
+                        "label": "Farm Labor And Management Services",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "07"
+                    },
+                    "078": {
+                        "label": "Landscape And Horticultural Services",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "07"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "A"
+            },
+            "08": {
+                "label": "Forestry",
+                "children": {
+                    "081": {
+                        "label": "Timber Tracts",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "08"
+                    },
+                    "083": {
+                        "label": "Forest Nurseries And Gathering Of Forest",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "08"
+                    },
+                    "085": {
+                        "label": "Forestry Services",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "08"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "A"
+            },
+            "09": {
+                "label": "Fishing hunting and trapping",
+                "children": {
+                    "091": {
+                        "label": "Commercial Fishing",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "09"
+                    },
+                    "092": {
+                        "label": "Fish Hatcheries And Preserves",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "09"
+                    },
+                    "097": {
+                        "label": "Hunting And Trapping, And Game Propagation",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "09"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "A"
+            }
+        },
+        "count": 0,
+        "threshold": 0,
+        "parent_code": ""
+    },
+    "B": {
+        "label": "Mining",
+        "children": {
+            "10": {
+                "label": "Metal Mining",
+                "children": {
+                    "101": {
+                        "label": "Iron Ores",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "10"
+                    },
+                    "102": {
+                        "label": "Copper Ores",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "10"
+                    },
+                    "103": {
+                        "label": "Lead And Zinc Ores",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "10"
+                    },
+                    "104": {
+                        "label": "Gold And Silver Ores",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "10"
+                    },
+                    "106": {
+                        "label": "Ferroalloy Ores, Except Vanadium",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "10"
+                    },
+                    "108": {
+                        "label": "Metal Mining Services",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "10"
+                    },
+                    "109": {
+                        "label": "Miscellaneous Metal Ores",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "10"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "B"
+            },
+            "12": {
+                "label": "Coal Mining",
+                "children": {
+                    "122": {
+                        "label": "Bituminous Coal And Lignite Mining",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "12"
+                    },
+                    "123": {
+                        "label": "Anthracite Mining",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "12"
+                    },
+                    "124": {
+                        "label": "Coal Mining Services",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "12"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "B"
+            },
+            "13": {
+                "label": "Oil And Gas Extraction",
+                "children": {
+                    "131": {
+                        "label": "Crude Petroleum And Natural Gas",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "13"
+                    },
+                    "132": {
+                        "label": "Natural Gas Liquids",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "13"
+                    },
+                    "138": {
+                        "label": "Oil And Gas Field Services",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "13"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "B"
+            },
+            "14": {
+                "label": "Mining And Quarrying Of Nonmetallic Minerals, Except Fuels",
+                "children": {
+                    "141": {
+                        "label": "Dimension Stone",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "14"
+                    },
+                    "142": {
+                        "label": "Crushed And Broken Stone, Including Riprap",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "14"
+                    },
+                    "144": {
+                        "label": "Sand And Gravel",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "14"
+                    },
+                    "145": {
+                        "label": "Clay, Ceramic, And Refractory Minerals",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "14"
+                    },
+                    "147": {
+                        "label": "Chemical And Fertilizer Mineral Mining",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "14"
+                    },
+                    "148": {
+                        "label": "Nonmetallic Minerals Services, Except Fuels",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "14"
+                    },
+                    "149": {
+                        "label": "Miscellaneous Nonmetallic Minerals, Except",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "14"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "B"
+            }
+        },
+        "count": 0,
+        "threshold": 0,
+        "parent_code": ""
+    },
+    "C": {
+        "label": "Construction",
+        "children": {
+            "15": {
+                "label": "Building Construction General Contractors And Operative Builders",
+                "children": {
+                    "152": {
+                        "label": "General Building Contractors-residential",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "15"
+                    },
+                    "153": {
+                        "label": "Operative Builders",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "15"
+                    },
+                    "154": {
+                        "label": "General Building Contractors-nonresidential",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "15"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "C"
+            },
+            "16": {
+                "label": "Heavy Construction Other Than Building Construction Contractors",
+                "children": {
+                    "161": {
+                        "label": "Highway And Street Construction, Except",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "16"
+                    },
+                    "162": {
+                        "label": "Heavy Construction, Except Highway And Street",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "16"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "C"
+            },
+            "17": {
+                "label": "Construction Special Trade Contractors",
+                "children": {
+                    "171": {
+                        "label": "Plumbing, Heating And Air-conditioning",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "17"
+                    },
+                    "172": {
+                        "label": "Painting And Paper Hanging",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "17"
+                    },
+                    "173": {
+                        "label": "Electrical Work",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "17"
+                    },
+                    "174": {
+                        "label": "Masonry, Stonework, Tile Setting, And Plastering",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "17"
+                    },
+                    "175": {
+                        "label": "Carpentry And Floor Work",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "17"
+                    },
+                    "176": {
+                        "label": "Roofing, Siding, And Sheet Metal Work",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "17"
+                    },
+                    "177": {
+                        "label": "Concrete Work",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "17"
+                    },
+                    "178": {
+                        "label": "Water Well Drilling",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "17"
+                    },
+                    "179": {
+                        "label": "Miscellaneous Special Trade Contractors",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "17"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "C"
+            }
+        },
+        "count": 0,
+        "threshold": 0,
+        "parent_code": ""
+    },
+    "D": {
+        "label": "Manufacturing",
+        "children": {
+            "20": {
+                "label": "Food And Kindred Products",
+                "children": {
+                    "201": {
+                        "label": "Meat Products",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "20"
+                    },
+                    "202": {
+                        "label": "Dairy Products",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "20"
+                    },
+                    "203": {
+                        "label": "Canned, Frozen, And Preserved Fruits, Vegetables, and Food Specialties",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "20"
+                    },
+                    "204": {
+                        "label": "Grain Mill Products",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "20"
+                    },
+                    "205": {
+                        "label": "Bakery Products",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "20"
+                    },
+                    "206": {
+                        "label": "Sugar And Confectionery Products",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "20"
+                    },
+                    "207": {
+                        "label": "Fats And Oils",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "20"
+                    },
+                    "208": {
+                        "label": "Beverages",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "20"
+                    },
+                    "209": {
+                        "label": "Miscellaneous Food Preparations And Kindred",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "20"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "D"
+            },
+            "21": {
+                "label": "Tobacco Products",
+                "children": {
+                    "211": {
+                        "label": "Cigarettes",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "21"
+                    },
+                    "212": {
+                        "label": "Cigars",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "21"
+                    },
+                    "213": {
+                        "label": "Chewing And Smoking Tobacco And Snuff",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "21"
+                    },
+                    "214": {
+                        "label": "Tobacco Stemming And Redrying",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "21"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "D"
+            },
+            "22": {
+                "label": "Textile Mill Products",
+                "children": {
+                    "221": {
+                        "label": "Broadwoven Fabric Mills, Cotton",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "22"
+                    },
+                    "222": {
+                        "label": "Broadwoven Fabric Mills, Manmade Fiber And Silk",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "22"
+                    },
+                    "223": {
+                        "label": "Broadwoven Fabric Mills, Wool (including Dyeing and Finishing)",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "22"
+                    },
+                    "224": {
+                        "label": "Narrow Fabric And Other Smallwares Mills, Cotton, Wool, Silk, and Manmade Fiber",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "22"
+                    },
+                    "225": {
+                        "label": "Knitting Mills",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "22"
+                    },
+                    "226": {
+                        "label": "Dyeing And Finishing Textiles, Except Wool Fabrics",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "22"
+                    },
+                    "227": {
+                        "label": "Carpets And Rugs",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "22"
+                    },
+                    "228": {
+                        "label": "Yarn And Thread Mills",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "22"
+                    },
+                    "229": {
+                        "label": "Miscellaneous Textile Goods",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "22"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "D"
+            },
+            "23": {
+                "label": "Apparel And Other Finished Products Made From Fabrics And Similar Materials",
+                "children": {
+                    "231": {
+                        "label": "Men's And Boys' Suits, Coats, And Overcoats",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "23"
+                    },
+                    "232": {
+                        "label": "Men's And Boys' Furnishings, Work Clothing, And Allied Garments",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "23"
+                    },
+                    "233": {
+                        "label": "Women's, Misses', And Juniors' Outerwear",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "23"
+                    },
+                    "234": {
+                        "label": "Women's, Misses', Children's, And Infants'",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "23"
+                    },
+                    "235": {
+                        "label": "Hats, Caps, And Millinery",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "23"
+                    },
+                    "236": {
+                        "label": "Girls', Children's, And Infants' Outerwear",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "23"
+                    },
+                    "237": {
+                        "label": "Fur Goods",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "23"
+                    },
+                    "238": {
+                        "label": "Miscellaneous Apparel And Accessories",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "23"
+                    },
+                    "239": {
+                        "label": "Miscellaneous Fabricated Textile Products",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "23"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "D"
+            },
+            "24": {
+                "label": "Lumber And Wood Products, Except Furniture",
+                "children": {
+                    "241": {
+                        "label": "Logging",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "24"
+                    },
+                    "242": {
+                        "label": "Sawmills And Planing Mills",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "24"
+                    },
+                    "243": {
+                        "label": "Millwork, Veneer, Plywood, And Structural Wood",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "24"
+                    },
+                    "244": {
+                        "label": "Wood Containers",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "24"
+                    },
+                    "245": {
+                        "label": "Wood Buildings And Mobile Homes",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "24"
+                    },
+                    "249": {
+                        "label": "Miscellaneous Wood Products",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "24"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "D"
+            },
+            "25": {
+                "label": "Furniture And Fixtures",
+                "children": {
+                    "251": {
+                        "label": "Household Furniture",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "25"
+                    },
+                    "252": {
+                        "label": "Office Furniture",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "25"
+                    },
+                    "253": {
+                        "label": "Public Building And Related Furniture",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "25"
+                    },
+                    "254": {
+                        "label": "Partitions, Shelving, Lockers, And Office And",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "25"
+                    },
+                    "259": {
+                        "label": "Miscellaneous Furniture And Fixtures",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "25"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "D"
+            },
+            "26": {
+                "label": "Paper And Allied Products",
+                "children": {
+                    "261": {
+                        "label": "Pulp Mills",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "26"
+                    },
+                    "262": {
+                        "label": "Paper Mills",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "26"
+                    },
+                    "263": {
+                        "label": "Paperboard Mills",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "26"
+                    },
+                    "265": {
+                        "label": "Paperboard Containers And Boxes",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "26"
+                    },
+                    "267": {
+                        "label": "Converted Paper And Paperboard Products, Except",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "26"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "D"
+            },
+            "27": {
+                "label": "Printing, Publishing, And Allied Industries",
+                "children": {
+                    "271": {
+                        "label": "Newspaper",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "27"
+                    },
+                    "272": {
+                        "label": "Periodical",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "27"
+                    },
+                    "273": {
+                        "label": "Books",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "27"
+                    },
+                    "274": {
+                        "label": "Miscellaneous Publishing",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "27"
+                    },
+                    "275": {
+                        "label": "Commercial Printing",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "27"
+                    },
+                    "276": {
+                        "label": "Manifold Business Forms",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "27"
+                    },
+                    "277": {
+                        "label": "Greeting Cards",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "27"
+                    },
+                    "278": {
+                        "label": "Blankbooks, Looseleaf Binders, And Bookbinding",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "27"
+                    },
+                    "279": {
+                        "label": "Service Industries For The Printing Trade",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "27"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "D"
+            },
+            "28": {
+                "label": "Chemicals And Allied Products",
+                "children": {
+                    "281": {
+                        "label": "Industrial Inorganic Chemicals",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "28"
+                    },
+                    "282": {
+                        "label": "Plastics Materials And Synthetic Resins, Synthetic",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "28"
+                    },
+                    "283": {
+                        "label": "Drugs",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "28"
+                    },
+                    "284": {
+                        "label": "Soap, Detergents, And Cleaning Preparations; Perfumes, Cosmetics, and Other Toilet Preparations",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "28"
+                    },
+                    "285": {
+                        "label": "Paints, Varnishes, Lacquers, Enamels, And Allied",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "28"
+                    },
+                    "286": {
+                        "label": "Industrial Organic Chemicals",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "28"
+                    },
+                    "287": {
+                        "label": "Agricultural Chemicals",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "28"
+                    },
+                    "289": {
+                        "label": "Miscellaneous Chemical Products",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "28"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "D"
+            },
+            "29": {
+                "label": "Petroleum Refining And Related Industries",
+                "children": {
+                    "291": {
+                        "label": "Petroleum Refining",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "29"
+                    },
+                    "295": {
+                        "label": "Asphalt Paving And Roofing Materials",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "29"
+                    },
+                    "299": {
+                        "label": "Miscellaneous Products Of Petroleum And Coal",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "29"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "D"
+            },
+            "30": {
+                "label": "Rubber And Miscellaneous Plastics Products",
+                "children": {
+                    "301": {
+                        "label": "Tires And Inner Tubes",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "30"
+                    },
+                    "302": {
+                        "label": "Rubber And Plastics Footwear",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "30"
+                    },
+                    "305": {
+                        "label": "Gaskets, Packing, And Sealing Devices And Rubber",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "30"
+                    },
+                    "306": {
+                        "label": "Fabricated Rubber Products, Not Elsewhere",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "30"
+                    },
+                    "308": {
+                        "label": "Miscellaneous Plastics Products",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "30"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "D"
+            },
+            "31": {
+                "label": "Leather And Leather Products",
+                "children": {
+                    "311": {
+                        "label": "Leather Tanning And Finishing",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "31"
+                    },
+                    "313": {
+                        "label": "Boot And Shoe Cut Stock And Findings",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "31"
+                    },
+                    "314": {
+                        "label": "Footwear, Except Rubber",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "31"
+                    },
+                    "315": {
+                        "label": "Leather Gloves And Mittens",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "31"
+                    },
+                    "316": {
+                        "label": "Luggage",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "31"
+                    },
+                    "317": {
+                        "label": "Handbags And Other Personal Leather Goods",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "31"
+                    },
+                    "319": {
+                        "label": "Leather Goods, Not Elsewhere Classified",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "31"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "D"
+            },
+            "32": {
+                "label": "Stone, Clay, Glass, And Concrete Products",
+                "children": {
+                    "321": {
+                        "label": "Flat Glass",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "32"
+                    },
+                    "322": {
+                        "label": "Glass And Glassware, Pressed Or Blown",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "32"
+                    },
+                    "323": {
+                        "label": "Glass Products, Made Of Purchased Glass",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "32"
+                    },
+                    "324": {
+                        "label": "Cement, Hydraulic",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "32"
+                    },
+                    "325": {
+                        "label": "Structural Clay Products",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "32"
+                    },
+                    "326": {
+                        "label": "Pottery And Related Products",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "32"
+                    },
+                    "327": {
+                        "label": "Concrete, Gypsum, And Plaster Products",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "32"
+                    },
+                    "328": {
+                        "label": "Cut Stone And Stone Products",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "32"
+                    },
+                    "329": {
+                        "label": "Abrasive, Asbestos, And Miscellaneous",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "32"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "D"
+            },
+            "33": {
+                "label": "Primary Metal Industries",
+                "children": {
+                    "331": {
+                        "label": "Steel Works, Blast Furnaces, And Rolling And Finishing Mills",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "33"
+                    },
+                    "332": {
+                        "label": "Iron And Steel Foundries",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "33"
+                    },
+                    "333": {
+                        "label": "Primary Smelting And Refining Of Nonferrous",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "33"
+                    },
+                    "334": {
+                        "label": "Secondary Smelting And Refining Of Nonferrous",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "33"
+                    },
+                    "335": {
+                        "label": "Rolling, Drawing, And Extruding Of Nonferrous",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "33"
+                    },
+                    "336": {
+                        "label": "Nonferrous Foundries (castings)",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "33"
+                    },
+                    "339": {
+                        "label": "Miscellaneous Primary Metal Products",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "33"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "D"
+            },
+            "34": {
+                "label": "Fabricated Metal Products, Except Machinery And Transportation Equipment",
+                "children": {
+                    "341": {
+                        "label": "Metal Cans And Shipping Containers",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "34"
+                    },
+                    "342": {
+                        "label": "Cutlery, Handtools, And General Hardware",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "34"
+                    },
+                    "343": {
+                        "label": "Heating Equipment, Except Electric And Warm Air;",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "34"
+                    },
+                    "344": {
+                        "label": "Fabricated Structural Metal Products",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "34"
+                    },
+                    "345": {
+                        "label": "Screw Machine Products, And Bolts, Nuts, Screws, Rivets, And Washers",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "34"
+                    },
+                    "346": {
+                        "label": "Metal Forgings And Stampings",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "34"
+                    },
+                    "347": {
+                        "label": "Coating, Engraving, And Allied Services",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "34"
+                    },
+                    "348": {
+                        "label": "Ordnance And Accessories, Except Vehicles And Guided Missiles",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "34"
+                    },
+                    "349": {
+                        "label": "Miscellaneous Fabricated Metal Products",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "34"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "D"
+            },
+            "35": {
+                "label": "Industrial And Commercial Machinery And Computer Equipment",
+                "children": {
+                    "351": {
+                        "label": "Engines And Turbines",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "35"
+                    },
+                    "352": {
+                        "label": "Farm And Garden Machinery And Equipment",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "35"
+                    },
+                    "353": {
+                        "label": "Construction, Mining, And Materials Handling",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "35"
+                    },
+                    "354": {
+                        "label": "Metalworking Machinery And Equipment",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "35"
+                    },
+                    "355": {
+                        "label": "Special Industry Machinery, Except Metalworking",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "35"
+                    },
+                    "356": {
+                        "label": "General Industrial Machinery And Equipment",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "35"
+                    },
+                    "357": {
+                        "label": "Computer And Office Equipment",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "35"
+                    },
+                    "358": {
+                        "label": "Refrigeration And Service Industry Machinery",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "35"
+                    },
+                    "359": {
+                        "label": "Miscellaneous Industrial And Commercial",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "35"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "D"
+            },
+            "36": {
+                "label": "Electronic And Other Electrical Equipment And Components, Except Computer Equipment",
+                "children": {
+                    "361": {
+                        "label": "Electric Transmission And Distribution Equipment",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "36"
+                    },
+                    "362": {
+                        "label": "Electrical Industrial Apparatus",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "36"
+                    },
+                    "363": {
+                        "label": "Household Appliances",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "36"
+                    },
+                    "364": {
+                        "label": "Electric Lighting And Wiring Equipment",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "36"
+                    },
+                    "365": {
+                        "label": "Household Audio And Video Equipment, And Audio",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "36"
+                    },
+                    "366": {
+                        "label": "Communications Equipment",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "36"
+                    },
+                    "367": {
+                        "label": "Electronic Components And Accessories",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "36"
+                    },
+                    "369": {
+                        "label": "Miscellaneous Electrical Machinery, Equipment, and Supplies",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "36"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "D"
+            },
+            "37": {
+                "label": "Transportation Equipment",
+                "children": {
+                    "371": {
+                        "label": "Motor Vehicles And Motor Vehicle Equipment",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "37"
+                    },
+                    "372": {
+                        "label": "Aircraft And Parts",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "37"
+                    },
+                    "373": {
+                        "label": "Ship And Boat Building And Repairing",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "37"
+                    },
+                    "374": {
+                        "label": "Railroad Equipment",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "37"
+                    },
+                    "375": {
+                        "label": "Motorcycles, Bicycles, And Parts",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "37"
+                    },
+                    "376": {
+                        "label": "Guided Missiles And Space Vehicles And Parts",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "37"
+                    },
+                    "379": {
+                        "label": "Miscellaneous Transportation Equipment",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "37"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "D"
+            },
+            "38": {
+                "label": "Measuring, Analyzing, And Controlling Instruments; Photographic, Medical And Optical Goods; Watches And Clocks",
+                "children": {
+                    "381": {
+                        "label": "Search, Detection, Navigation, Guidance, Aeronautical, and Nautical Systems, Instruments, and Equipment",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "38"
+                    },
+                    "382": {
+                        "label": "Laboratory Apparatus And Analytical, Optical, Measuring, and Controlling Instruments",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "38"
+                    },
+                    "384": {
+                        "label": "Surgical, Medical, And Dental Instruments And Supplies",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "38"
+                    },
+                    "385": {
+                        "label": "Ophthalmic Goods",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "38"
+                    },
+                    "386": {
+                        "label": "Photographic Equipment And Supplies",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "38"
+                    },
+                    "387": {
+                        "label": "Watches, Clocks, Clockwork Operated Devices, and Parts",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "38"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "D"
+            },
+            "39": {
+                "label": "Miscellaneous Manufacturing Industries",
+                "children": {
+                    "391": {
+                        "label": "Jewelry, Silverware, And Plated Ware",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "39"
+                    },
+                    "393": {
+                        "label": "Musical Instruments",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "39"
+                    },
+                    "394": {
+                        "label": "Dolls, Toys, Games And Sporting And Athletic",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "39"
+                    },
+                    "395": {
+                        "label": "Pens, Pencils, And Other Artists Materials",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "39"
+                    },
+                    "396": {
+                        "label": "Costume Jewelry, Costume Novelties, Buttons, And Miscellaneous Notions, Ecept Precious Metal",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "39"
+                    },
+                    "399": {
+                        "label": "Miscellaneous Manufacturing Industries",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "39"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "D"
+            }
+        },
+        "count": 0,
+        "threshold": 0,
+        "parent_code": ""
+    },
+    "E": {
+        "label": "Transportation, Communications, Electric, Gas, And Sanitary Services",
+        "children": {
+            "40": {
+                "label": "Railroad Transportation",
+                "children": {
+                    "401": {
+                        "label": "Railroads",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "40"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "E"
+            },
+            "41": {
+                "label": "Local And Suburban Transit And Interurban Highway Passenger Transportation",
+                "children": {
+                    "411": {
+                        "label": "Local And Suburban Passenger Transportation",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "41"
+                    },
+                    "412": {
+                        "label": "Taxicabs",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "41"
+                    },
+                    "413": {
+                        "label": "Intercity And Rural Bus Transportation",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "41"
+                    },
+                    "414": {
+                        "label": "Bus Charter Service",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "41"
+                    },
+                    "415": {
+                        "label": "School Buses",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "41"
+                    },
+                    "417": {
+                        "label": "Terminal And Service Facilities For Motor Vehicle",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "41"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "E"
+            },
+            "42": {
+                "label": "Motor Freight Transportation And Warehousing",
+                "children": {
+                    "421": {
+                        "label": "Trucking And Courier Services, Except Air",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "42"
+                    },
+                    "422": {
+                        "label": "Public Warehousing And Storage",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "42"
+                    },
+                    "423": {
+                        "label": "Terminal And Joint Terminal Maintenance",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "42"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "E"
+            },
+            "43": {
+                "label": "United States Postal Service",
+                "children": {
+                    "431": {
+                        "label": "United States Postal Service",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "43"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "E"
+            },
+            "44": {
+                "label": "Water Transportation",
+                "children": {
+                    "441": {
+                        "label": "Deep Sea Foreign Transportation Of Freight",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "44"
+                    },
+                    "442": {
+                        "label": "Deep Sea Domestic Transportation Of Freight",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "44"
+                    },
+                    "443": {
+                        "label": "Freight Transportation On The Great Lakes-st.",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "44"
+                    },
+                    "444": {
+                        "label": "Water Transportation Of Freight, Not Elsewhere",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "44"
+                    },
+                    "448": {
+                        "label": "Water Transportation Of Passengers",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "44"
+                    },
+                    "449": {
+                        "label": "Services Incidental To Water Transportation",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "44"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "E"
+            },
+            "45": {
+                "label": "Transportation By Air",
+                "children": {
+                    "451": {
+                        "label": "Air Transportation, Scheduled, And Air Courier",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "45"
+                    },
+                    "452": {
+                        "label": "Air Transportation, Nonscheduled",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "45"
+                    },
+                    "458": {
+                        "label": "Airports, Flying Fields, And Airport Terminal",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "45"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "E"
+            },
+            "46": {
+                "label": "Pipelines, Except Natural Gas",
+                "children": {
+                    "461": {
+                        "label": "Pipelines, Except Natural Gas",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "46"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "E"
+            },
+            "47": {
+                "label": "Transportation Services",
+                "children": {
+                    "472": {
+                        "label": "Arrangement Of Passenger Transportation",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "47"
+                    },
+                    "473": {
+                        "label": "Arrangement Of Transportation Of Freight And Cargo",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "47"
+                    },
+                    "474": {
+                        "label": "Rental Of Railroad Cars",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "47"
+                    },
+                    "478": {
+                        "label": "Miscellaneous Services Incidental To Transportation",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "47"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "E"
+            },
+            "48": {
+                "label": "Communications",
+                "children": {
+                    "481": {
+                        "label": "Telephone Communications",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "48"
+                    },
+                    "482": {
+                        "label": "Telegraph And Other Message Communications",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "48"
+                    },
+                    "483": {
+                        "label": "Radio And Television Broadcasting Stations",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "48"
+                    },
+                    "484": {
+                        "label": "Cable And Other Pay Television Services",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "48"
+                    },
+                    "489": {
+                        "label": "Communications Services, Not Elsewhere",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "48"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "E"
+            },
+            "49": {
+                "label": "Electric, Gas, And Sanitary Services",
+                "children": {
+                    "491": {
+                        "label": "Electric Services",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "49"
+                    },
+                    "492": {
+                        "label": "Gas Production And Distribution",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "49"
+                    },
+                    "493": {
+                        "label": "Combination Electric And Gas, And Other Utility",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "49"
+                    },
+                    "494": {
+                        "label": "Water Supply",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "49"
+                    },
+                    "495": {
+                        "label": "Sanitary Services",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "49"
+                    },
+                    "496": {
+                        "label": "Steam And Air-conditioning Supply",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "49"
+                    },
+                    "497": {
+                        "label": "Irrigation Systems",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "49"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "E"
+            }
+        },
+        "count": 0,
+        "threshold": 0,
+        "parent_code": ""
+    },
+    "F": {
+        "label": "Wholesale Trade",
+        "children": {
+            "50": {
+                "label": "Wholesale Trade-durable Goods",
+                "children": {
+                    "501": {
+                        "label": "Motor Vehicles And Motor Vehicle Parts And Supplies",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "50"
+                    },
+                    "502": {
+                        "label": "Furniture And Home Furnishings",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "50"
+                    },
+                    "503": {
+                        "label": "Lumber And Other Construction Materials",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "50"
+                    },
+                    "504": {
+                        "label": "Professional And Commercial Equipment And Supplies",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "50"
+                    },
+                    "505": {
+                        "label": "Metals And Minerals, Except Petroleum",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "50"
+                    },
+                    "506": {
+                        "label": "Electrical Goods",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "50"
+                    },
+                    "507": {
+                        "label": "Hardware, And Plumbing And Heating Equipment",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "50"
+                    },
+                    "508": {
+                        "label": "Machinery, Equipment, And Supplies",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "50"
+                    },
+                    "509": {
+                        "label": "Miscellaneous Durable Goods",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "50"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "F"
+            },
+            "51": {
+                "label": "Wholesale Trade-non-durable Goods",
+                "children": {
+                    "511": {
+                        "label": "Paper And Paper Products",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "51"
+                    },
+                    "512": {
+                        "label": "Drugs, Drug Proprietaries, And Druggists' Sundries",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "51"
+                    },
+                    "513": {
+                        "label": "Apparel, Piece Goods, And Notions",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "51"
+                    },
+                    "514": {
+                        "label": "Groceries And Related Products",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "51"
+                    },
+                    "515": {
+                        "label": "Farm-product Raw Materials",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "51"
+                    },
+                    "516": {
+                        "label": "Chemicals And Allied Products",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "51"
+                    },
+                    "517": {
+                        "label": "Petroleum And Petroleum Products",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "51"
+                    },
+                    "518": {
+                        "label": "Beer, Wine, And Distilled Alcoholic Beverages",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "51"
+                    },
+                    "519": {
+                        "label": "Miscellaneous Non-durable Goods",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "51"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "F"
+            }
+        },
+        "count": 0,
+        "threshold": 0,
+        "parent_code": ""
+    },
+    "G": {
+        "label": "Retail Trade",
+        "children": {
+            "52": {
+                "label": "Building Materials, Hardware, Garden Supply, And Mobile Home Dealers",
+                "children": {
+                    "521": {
+                        "label": "Lumber And Other Building Materials Dealers",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "52"
+                    },
+                    "523": {
+                        "label": "Paint, Glass And Wallpaper Stores",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "52"
+                    },
+                    "525": {
+                        "label": "Hardware Stores",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "52"
+                    },
+                    "526": {
+                        "label": "Retail Nurseries, Lawn And Garden Supply Stores",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "52"
+                    },
+                    "527": {
+                        "label": "Mobile Home Dealers",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "52"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "G"
+            },
+            "53": {
+                "label": "General Merchandise Stores",
+                "children": {
+                    "531": {
+                        "label": "Department Stores",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "53"
+                    },
+                    "533": {
+                        "label": "Variety Stores",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "53"
+                    },
+                    "539": {
+                        "label": "Miscellaneous General Merchandise Stores",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "53"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "G"
+            },
+            "54": {
+                "label": "Food Stores",
+                "children": {
+                    "541": {
+                        "label": "Grocery Stores",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "54"
+                    },
+                    "542": {
+                        "label": "Meat And Fish (seafood) Markets, Including",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "54"
+                    },
+                    "543": {
+                        "label": "Fruit And Vegetable Markets",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "54"
+                    },
+                    "544": {
+                        "label": "Candy, Nut, And Confectionery Stores",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "54"
+                    },
+                    "545": {
+                        "label": "Dairy Products Stores",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "54"
+                    },
+                    "546": {
+                        "label": "Retail Bakeries",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "54"
+                    },
+                    "549": {
+                        "label": "Miscellaneous Food Stores",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "54"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "G"
+            },
+            "55": {
+                "label": "Automotive Dealers And Gasoline Service Stations",
+                "children": {
+                    "551": {
+                        "label": "Motor Vehicle Dealers (new And Used)",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "55"
+                    },
+                    "552": {
+                        "label": "Motor Vehicle Dealers (used Only)",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "55"
+                    },
+                    "553": {
+                        "label": "Auto And Home Supply Stores",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "55"
+                    },
+                    "554": {
+                        "label": "Gasoline Service Stations",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "55"
+                    },
+                    "555": {
+                        "label": "Boat Dealers",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "55"
+                    },
+                    "556": {
+                        "label": "Recreational Vehicle Dealers",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "55"
+                    },
+                    "557": {
+                        "label": "Motorcycle Dealers",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "55"
+                    },
+                    "559": {
+                        "label": "Automotive Dealers, Not Elsewhere Classified",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "55"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "G"
+            },
+            "56": {
+                "label": "Apparel And Accessory Stores",
+                "children": {
+                    "561": {
+                        "label": "Men's And Boys' Clothing And Accessory Stores",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "56"
+                    },
+                    "562": {
+                        "label": "Women's Clothing Stores",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "56"
+                    },
+                    "563": {
+                        "label": "Women's Accessory And Specialty Stores",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "56"
+                    },
+                    "564": {
+                        "label": "Children's And Infants' Wear Stores",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "56"
+                    },
+                    "565": {
+                        "label": "Family Clothing Stores",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "56"
+                    },
+                    "566": {
+                        "label": "Shoe Stores",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "56"
+                    },
+                    "569": {
+                        "label": "Miscellaneous Apparel And Accessory Stores",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "56"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "G"
+            },
+            "57": {
+                "label": "Home Furniture, Furnishings, And Equipment Stores",
+                "children": {
+                    "571": {
+                        "label": "Home Furniture And Furnishings Stores",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "57"
+                    },
+                    "572": {
+                        "label": "Household Appliance Stores",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "57"
+                    },
+                    "573": {
+                        "label": "Radio, Television, Consumer Electronics, And Music Stores",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "57"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "G"
+            },
+            "58": {
+                "label": "Eating And Drinking Places",
+                "children": {
+                    "581": {
+                        "label": "Eating And Drinking Places",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "58"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "G"
+            },
+            "59": {
+                "label": "Miscellaneous Retail",
+                "children": {
+                    "591": {
+                        "label": "Drug Stores And Proprietary Stores",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "59"
+                    },
+                    "592": {
+                        "label": "Liquor Stores",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "59"
+                    },
+                    "593": {
+                        "label": "Used Merchandise Stores",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "59"
+                    },
+                    "594": {
+                        "label": "Miscellaneous Shopping Goods Stores",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "59"
+                    },
+                    "596": {
+                        "label": "Nonstore Retailers",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "59"
+                    },
+                    "598": {
+                        "label": "Fuel Dealers",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "59"
+                    },
+                    "599": {
+                        "label": "Retail Stores, Not Elsewhere Classified",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "59"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "G"
+            }
+        },
+        "count": 0,
+        "threshold": 0,
+        "parent_code": ""
+    },
+    "H": {
+        "label": "Finance, Insurance, And Real Estate",
+        "children": {
+            "60": {
+                "label": "Depository Institutions",
+                "children": {
+                    "601": {
+                        "label": "Central Reserve Depository Institutions",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "60"
+                    },
+                    "602": {
+                        "label": "Commercial Banks",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "60"
+                    },
+                    "603": {
+                        "label": "Savings Institutions",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "60"
+                    },
+                    "606": {
+                        "label": "Credit Unions",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "60"
+                    },
+                    "608": {
+                        "label": "Foreign Banking And Branches And Agencies Of",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "60"
+                    },
+                    "609": {
+                        "label": "Functions Related To Depository Banking",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "60"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "H"
+            },
+            "61": {
+                "label": "Non-depository Credit Institutions",
+                "children": {
+                    "611": {
+                        "label": "Federal And Federally-sponsored Credit Agencies",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "61"
+                    },
+                    "614": {
+                        "label": "Personal Credit Institutions",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "61"
+                    },
+                    "615": {
+                        "label": "Business Credit Institutions",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "61"
+                    },
+                    "616": {
+                        "label": "Mortgage Bankers And Brokers",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "61"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "H"
+            },
+            "62": {
+                "label": "Security And Commodity Brokers, Dealers, Exchanges, And Services",
+                "children": {
+                    "621": {
+                        "label": "Security Brokers, Dealers, And Flotation",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "62"
+                    },
+                    "622": {
+                        "label": "Commodity Contracts Brokers And Dealers",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "62"
+                    },
+                    "623": {
+                        "label": "Security And Commodity Exchanges",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "62"
+                    },
+                    "628": {
+                        "label": "Services Allied With The Exchange Of Securities",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "62"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "H"
+            },
+            "63": {
+                "label": "Insurance Carriers",
+                "children": {
+                    "631": {
+                        "label": "Life Insurance",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "63"
+                    },
+                    "632": {
+                        "label": "Accident And Health Insurance And Medical",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "63"
+                    },
+                    "633": {
+                        "label": "Fire, Marine, And Casualty Insurance",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "63"
+                    },
+                    "635": {
+                        "label": "Surety Insurance",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "63"
+                    },
+                    "636": {
+                        "label": "Title Insurance",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "63"
+                    },
+                    "637": {
+                        "label": "Pension, Health, And Welfare Funds",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "63"
+                    },
+                    "639": {
+                        "label": "Insurance Carriers, Not Elsewhere Classified",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "63"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "H"
+            },
+            "64": {
+                "label": "Insurance Agents, Brokers, And Service",
+                "children": {
+                    "641": {
+                        "label": "Insurance Agents, Brokers, And Service",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "64"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "H"
+            },
+            "65": {
+                "label": "Real Estate",
+                "children": {
+                    "651": {
+                        "label": "Real Estate Operators (except Developers) And Lessors",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "65"
+                    },
+                    "653": {
+                        "label": "Real Estate Agents And Managers",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "65"
+                    },
+                    "654": {
+                        "label": "Title Abstract Offices",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "65"
+                    },
+                    "655": {
+                        "label": "Land Subdividers And Developers",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "65"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "H"
+            },
+            "67": {
+                "label": "Holding And Other Investment Offices",
+                "children": {
+                    "671": {
+                        "label": "Holding Offices",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "67"
+                    },
+                    "672": {
+                        "label": "Investment Offices",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "67"
+                    },
+                    "673": {
+                        "label": "Trusts",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "67"
+                    },
+                    "679": {
+                        "label": "Miscellaneous Investing",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "67"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "H"
+            }
+        },
+        "count": 0,
+        "threshold": 0,
+        "parent_code": ""
+    },
+    "I": {
+        "label": "Services",
+        "children": {
+            "70": {
+                "label": "Hotels, Rooming Houses, Camps, And Other Lodging Places",
+                "children": {
+                    "701": {
+                        "label": "Hotels And Motels",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "70"
+                    },
+                    "702": {
+                        "label": "Rooming And Boarding Houses",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "70"
+                    },
+                    "703": {
+                        "label": "Camps And Recreational Vehicle Parks",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "70"
+                    },
+                    "704": {
+                        "label": "Organization Hotels And Lodging Houses, On",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "70"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "I"
+            },
+            "72": {
+                "label": "Personal Services",
+                "children": {
+                    "721": {
+                        "label": "Laundry, Cleaning, And Garment Services",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "72"
+                    },
+                    "722": {
+                        "label": "Photographic Studios, Portrait",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "72"
+                    },
+                    "723": {
+                        "label": "Beauty Shops",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "72"
+                    },
+                    "724": {
+                        "label": "Barber Shops",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "72"
+                    },
+                    "725": {
+                        "label": "Shoe Repair Shops And Shoeshine Parlors",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "72"
+                    },
+                    "726": {
+                        "label": "Funeral Service And Crematories",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "72"
+                    },
+                    "729": {
+                        "label": "Miscellaneous Personal Services",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "72"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "I"
+            },
+            "73": {
+                "label": "Business Services",
+                "children": {
+                    "731": {
+                        "label": "Advertising",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "73"
+                    },
+                    "732": {
+                        "label": "Consumer Credit Reporting Agencies, Mercantile",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "73"
+                    },
+                    "733": {
+                        "label": "Mailing, Reproduction, Commercial Art And Photography, and Stenographic Services",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "73"
+                    },
+                    "734": {
+                        "label": "Services To Dwellings And Other Buildings",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "73"
+                    },
+                    "735": {
+                        "label": "Miscellaneous Equipment Rental And Leasing",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "73"
+                    },
+                    "736": {
+                        "label": "Personnel Supply Services",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "73"
+                    },
+                    "737": {
+                        "label": "Computer Programming, Data Processing, And Other Computer Related Services",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "73"
+                    },
+                    "738": {
+                        "label": "Miscellaneous Business Services",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "73"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "I"
+            },
+            "75": {
+                "label": "Automotive Repair, Services, And Parking",
+                "children": {
+                    "751": {
+                        "label": "Automotive Rental And Leasing, Without Drivers",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "75"
+                    },
+                    "752": {
+                        "label": "Automobile Parking",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "75"
+                    },
+                    "753": {
+                        "label": "Automotive Repair Shops",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "75"
+                    },
+                    "754": {
+                        "label": "Automotive Services, Except Repair",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "75"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "I"
+            },
+            "76": {
+                "label": "Miscellaneous Repair Services",
+                "children": {
+                    "762": {
+                        "label": "Electrical Repair Shops",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "76"
+                    },
+                    "763": {
+                        "label": "Watch, Clock, And Jewelry Repair",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "76"
+                    },
+                    "764": {
+                        "label": "Reupholstery And Furniture Repair",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "76"
+                    },
+                    "769": {
+                        "label": "Miscellaneous Repair Shops And Related Services",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "76"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "I"
+            },
+            "78": {
+                "label": "Motion Pictures",
+                "children": {
+                    "781": {
+                        "label": "Motion Picture Production And Allied Services",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "78"
+                    },
+                    "782": {
+                        "label": "Motion Picture Distribution And Allied Services",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "78"
+                    },
+                    "783": {
+                        "label": "Motion Picture Theaters",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "78"
+                    },
+                    "784": {
+                        "label": "Video Tape Rental",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "78"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "I"
+            },
+            "79": {
+                "label": "Amusement And Recreation Services",
+                "children": {
+                    "791": {
+                        "label": "Dance Studios, Schools, And Halls",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "79"
+                    },
+                    "792": {
+                        "label": "Theatrical Producers (except Motion Picture),",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "79"
+                    },
+                    "793": {
+                        "label": "Bowling Centers",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "79"
+                    },
+                    "794": {
+                        "label": "Commercial Sports",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "79"
+                    },
+                    "799": {
+                        "label": "Miscellaneous Amusement And Recreation",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "79"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "I"
+            },
+            "80": {
+                "label": "Health Services",
+                "children": {
+                    "801": {
+                        "label": "Offices And Clinics Of Doctors Of Medicine",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "80"
+                    },
+                    "802": {
+                        "label": "Offices And Clinics Of Dentists",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "80"
+                    },
+                    "803": {
+                        "label": "Offices And Clinics Of Doctors Of Osteopathy",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "80"
+                    },
+                    "804": {
+                        "label": "Offices And Clinics Of Other Health Practitioners",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "80"
+                    },
+                    "805": {
+                        "label": "Nursing And Personal Care Facilities",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "80"
+                    },
+                    "806": {
+                        "label": "Hospitals",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "80"
+                    },
+                    "807": {
+                        "label": "Medical And Dental Laboratories",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "80"
+                    },
+                    "808": {
+                        "label": "Home Health Care Services",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "80"
+                    },
+                    "809": {
+                        "label": "Miscellaneous Health And Allied Services, Not",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "80"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "I"
+            },
+            "81": {
+                "label": "Legal Services",
+                "children": {
+                    "811": {
+                        "label": "Legal Services",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "81"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "I"
+            },
+            "82": {
+                "label": "Educational Services",
+                "children": {
+                    "821": {
+                        "label": "Elementary And Secondary Schools",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "82"
+                    },
+                    "822": {
+                        "label": "Colleges, Universities, Professional Schools, And",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "82"
+                    },
+                    "823": {
+                        "label": "Libraries",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "82"
+                    },
+                    "824": {
+                        "label": "Vocational Schools",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "82"
+                    },
+                    "829": {
+                        "label": "Schools And Educational Services, Not Elsewhere",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "82"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "I"
+            },
+            "83": {
+                "label": "Social Services",
+                "children": {
+                    "832": {
+                        "label": "Individual And Family Social Services",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "83"
+                    },
+                    "833": {
+                        "label": "Job Training And Vocational Rehabilitation",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "83"
+                    },
+                    "835": {
+                        "label": "Child Day Care Services",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "83"
+                    },
+                    "836": {
+                        "label": "Residential Care",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "83"
+                    },
+                    "839": {
+                        "label": "Social Services, Not Elsewhere Classified",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "83"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "I"
+            },
+            "84": {
+                "label": "Museums, Art Galleries, And Botanical And Zoological Gardens",
+                "children": {
+                    "841": {
+                        "label": "Museums And Art Galleries",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "84"
+                    },
+                    "842": {
+                        "label": "Arboreta And Botanical Or Zoological Gardens",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "84"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "I"
+            },
+            "86": {
+                "label": "Membership Organizations",
+                "children": {
+                    "861": {
+                        "label": "Business Associations",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "86"
+                    },
+                    "862": {
+                        "label": "Professional Membership Organizations",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "86"
+                    },
+                    "863": {
+                        "label": "Labor Unions And Similar Labor Organizations",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "86"
+                    },
+                    "864": {
+                        "label": "Civic, Social, And Fraternal Associations",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "86"
+                    },
+                    "865": {
+                        "label": "Political Organizations",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "86"
+                    },
+                    "866": {
+                        "label": "Religious Organizations",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "86"
+                    },
+                    "869": {
+                        "label": "Membership Organizations, Not Elsewhere",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "86"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "I"
+            },
+            "87": {
+                "label": "Engineering, Accounting, Research, Management, And Related Services",
+                "children": {
+                    "871": {
+                        "label": "Engineering, Architectural, And Surveying",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "87"
+                    },
+                    "872": {
+                        "label": "Accounting, Auditing, And Bookkeeping Services",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "87"
+                    },
+                    "873": {
+                        "label": "Research, Development, And Testing Services",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "87"
+                    },
+                    "874": {
+                        "label": "Management And Public Relations Services",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "87"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "I"
+            },
+            "88": {
+                "label": "Private Households",
+                "children": {
+                    "881": {
+                        "label": "Private Households",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "88"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "I"
+            },
+            "89": {
+                "label": "Miscellaneous Services",
+                "children": {
+                    "899": {
+                        "label": "Miscellaneous Services",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "89"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "I"
+            }
+        },
+        "count": 0,
+        "threshold": 0,
+        "parent_code": ""
+    },
+    "J": {
+        "label": "Public Administration",
+        "children": {
+            "91": {
+                "label": "Executive, Legislative, And General Government, Except Finance",
+                "children": {
+                    "911": {
+                        "label": "Executive Offices",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "91"
+                    },
+                    "912": {
+                        "label": "Legislative Bodies",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "91"
+                    },
+                    "913": {
+                        "label": "Executive And Legislative Offices Combined",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "91"
+                    },
+                    "919": {
+                        "label": "General Government, Not Elsewhere Classified",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "91"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "J"
+            },
+            "92": {
+                "label": "Justice, Public Order, And Safety",
+                "children": {
+                    "921": {
+                        "label": "Courts",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "92"
+                    },
+                    "922": {
+                        "label": "Public Order And Safety",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "92"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "J"
+            },
+            "93": {
+                "label": "Public Finance, Taxation, And Monetary Policy",
+                "children": {
+                    "931": {
+                        "label": "Public Finance, Taxation, And Monetary Policy",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "93"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "J"
+            },
+            "94": {
+                "label": "Administration Of Human Resource Programs",
+                "children": {
+                    "941": {
+                        "label": "Administration Of Educational Programs",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "94"
+                    },
+                    "943": {
+                        "label": "Administration Of Public Health Programs",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "94"
+                    },
+                    "944": {
+                        "label": "Administration Of Social, Human Resource And",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "94"
+                    },
+                    "945": {
+                        "label": "Administration Of Veteran's Affairs, Except",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "94"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "J"
+            },
+            "95": {
+                "label": "Administration Of Environmental Quality And Housing Programs",
+                "children": {
+                    "951": {
+                        "label": "Administration Of Environmental Quality",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "95"
+                    },
+                    "953": {
+                        "label": "Administration Of Housing And Urban",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "95"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "J"
+            },
+            "96": {
+                "label": "Administration Of Economic Programs",
+                "children": {
+                    "961": {
+                        "label": "Administration Of General Economic Programs",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "96"
+                    },
+                    "962": {
+                        "label": "Regulation And Administration Of Transportation",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "96"
+                    },
+                    "963": {
+                        "label": "Regulation And Administration Of",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "96"
+                    },
+                    "964": {
+                        "label": "Regulation Of Agricultural Marketing And",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "96"
+                    },
+                    "965": {
+                        "label": "Regulation, Licensing, And Inspection Of",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "96"
+                    },
+                    "966": {
+                        "label": "Space Research And Technology",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "96"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "J"
+            },
+            "97": {
+                "label": "National Security And International Affairs",
+                "children": {
+                    "971": {
+                        "label": "National Security",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "97"
+                    },
+                    "972": {
+                        "label": "International Affairs",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "97"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "J"
+            },
+            "99": {
+                "label": "Nonclassifiable Establishments",
+                "children": {
+                    "999": {
+                        "label": "Nonclassifiable Establishments",
+                        "children": {},
+                        "count": 0,
+                        "threshold": 0,
+                        "parent_code": "99"
+                    }
+                },
+                "count": 0,
+                "threshold": 0,
+                "parent_code": "J"
+            }
+        },
+        "count": 0,
+        "threshold": 0,
+        "parent_code": ""
+    }
+}
