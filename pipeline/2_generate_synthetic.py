@@ -4,7 +4,7 @@ import os
 import time
 import re
 import random
-from datetime import datetime, timedelta
+from datetime import timedelta
 import pandas as pd
 import numpy as np
 from typing import Dict, List, Optional, Tuple, Set
@@ -15,7 +15,6 @@ from prompts import (
     PROMPT_TEMPLATE_V3,
     PROMPT_TEMPLATE_V3_SICONLY,
     PROMPT_TEMPLATE_V3_LABELONLY,
-    PROMPT_RENAME_COMPANY,
 )
 
 load_dotenv()
@@ -116,131 +115,6 @@ def check_name_similarity(new_name: str, existing_names: Set[str], threshold: fl
         if ratio > threshold:
             return 'sim'
     return ''
-
-
-def extract_location_from_description(description: str) -> Optional[str]:
-    patterns = [
-        r'(?:based|headquartered|located|founded|established)\s+in\s+([A-Z][a-z]+(?:\s+[A-Z][a-z]+)?(?:,\s*[A-Z]{2})?)',
-        r'(?:from|in)\s+([A-Z][a-z]+(?:,\s*[A-Z]{2}))',
-        r'([A-Z][a-z]+(?:,\s*[A-Z]{2})?)-based',
-        r'serves\s+(?:the\s+)?([A-Z][a-z]+(?:\s+[A-Z][a-z]+)?)\s+(?:area|region|market)',
-    ]
-
-    for pattern in patterns:
-        match = re.search(pattern, description)
-        if match:
-            location = match.group(1).strip()
-            location = re.sub(r'[,.\s]+$', '', location)
-            if len(location) > 2:
-                return location
-
-    us_locations = [
-        'New York', 'Los Angeles', 'Chicago', 'Houston', 'Phoenix', 'Philadelphia',
-        'San Antonio', 'San Diego', 'Dallas', 'San Jose', 'Austin', 'Jacksonville',
-        'San Francisco', 'Seattle', 'Denver', 'Boston', 'Detroit', 'Portland',
-        'California', 'Texas', 'Florida', 'New Jersey', 'Pennsylvania', 'Ohio',
-        'Illinois', 'Georgia', 'Michigan', 'Arizona', 'Massachusetts', 'Colorado'
-    ]
-
-    for loc in us_locations:
-        if loc in description:
-            return loc
-
-    return None
-
-
-def extract_year_from_description(description: str) -> Optional[str]:
-    patterns = [
-        r'(?:founded|established|since|started)\s+(?:in\s+)?(\d{4})',
-        r'(\d{4})\s+(?:founding|establishment)',
-        r'(?:over|more than)\s+(\d+)\s+years',
-    ]
-
-    for i, pattern in enumerate(patterns):
-        match = re.search(pattern, description, re.IGNORECASE)
-        if match:
-            if i == 2:
-                years_ago = int(match.group(1))
-                from datetime import datetime
-                approx_year = datetime.now().year - years_ago
-                return str(approx_year)
-            else:
-                year = match.group(1)
-                if 1800 <= int(year) <= 2025:
-                    return year
-
-    return None
-
-
-def generate_alternative_names(client: OpenAI, original_name: str, sic_label: str,
-                               location: Optional[str], year: Optional[str],
-                               description: str) -> List[str]:
-    prompt = PROMPT_RENAME_COMPANY.format(
-        original_name=original_name,
-        sic_label=sic_label,
-        location=location or "Unknown",
-        year_established=year or "Unknown",
-        description=description[:500]
-    )
-
-    try:
-        response = client.chat.completions.create(
-            model=MODEL_NAME,
-            messages=[{"role": "user", "content": prompt}],
-            temperature=0.8,
-            max_tokens=350
-        )
-        if response.choices and len(response.choices) > 0:
-            response_text = response.choices[0].message.content.strip()
-            try:
-                data = json.loads(response_text)
-                names = []
-                for key in ['name_1', 'name_2', 'name_3', 'name_4', 'name_5', 'name_6', 'name_7']:
-                    if key in data and data[key]:
-                        names.append(data[key])
-                return names
-            except json.JSONDecodeError:
-                pass
-    except Exception as e:
-        print(f"[RENAME ERROR: {e}]", end=" ", flush=True)
-
-    return []
-
-
-def make_name_unique(company_name: str, location: Optional[str], year: Optional[str],
-                     description: str, existing_names: Set[str], threshold: float = 0.5,
-                     client: Optional[OpenAI] = None, sic_label: str = "") -> Optional[str]:
-    loc = location if location else extract_location_from_description(description)
-    yr = year if year else extract_year_from_description(description)
-
-    if client and (loc or yr):
-        alternative_names = generate_alternative_names(
-            client, company_name, sic_label, loc, yr, description
-        )
-        for alt_name in alternative_names:
-            similarity = check_name_similarity(alt_name, existing_names, threshold)
-            if not similarity:
-                return alt_name
-
-    if loc:
-        new_name = f"{company_name} of {loc}"
-        similarity = check_name_similarity(new_name, existing_names, threshold)
-        if not similarity:
-            return new_name
-
-    if yr:
-        new_name = f"{company_name} ({yr})"
-        similarity = check_name_similarity(new_name, existing_names, threshold)
-        if not similarity:
-            return new_name
-
-        if loc:
-            new_name = f"{company_name} of {loc} ({yr})"
-            similarity = check_name_similarity(new_name, existing_names, threshold)
-            if not similarity:
-                return new_name
-
-    return None
 
 
 def get_sic_label_normalized(sic_label_col):
